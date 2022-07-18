@@ -1,4 +1,4 @@
-# * Descripción del análisis de datos
+# Descripción del análisis de datos
 
 ## Análisis descriptivo
 El análisis descriptivo ayuda a responder preguntas sobre lo que ha sucedido, en función de datos históricos. Las técnicas de análisis descriptivo resumen grandes conjuntos de datos para describir resultados para las partes interesadas.
