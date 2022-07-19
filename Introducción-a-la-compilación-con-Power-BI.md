@@ -106,6 +106,13 @@ La pestaña Conjuntos de datos está seleccionada en la página Configuración q
 
 ![image](https://user-images.githubusercontent.com/11634026/179833127-03a2b0d6-c2ab-445c-8c89-d386c9c44dc8.png)
 
+# Prueba de conocimientos: Introducción a Power BI
+
+![image](https://user-images.githubusercontent.com/11634026/179833555-e4490f73-2046-4560-a131-5b467215dd3b.png)
+
+![image](https://user-images.githubusercontent.com/11634026/179833577-c0d4da61-5530-446a-bce6-f7d4562544b6.png)
+
+![image](https://user-images.githubusercontent.com/11634026/179833607-1df18451-63c2-4cec-995e-527bf0d29830.png)
 
 
 
