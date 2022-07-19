@@ -55,6 +55,33 @@ Trabaja con las partes interesadas para identificar e implementar las directivas
 Un administrador de bases de datos supervisa y administra el estado general de una base de datos y el hardware en el que se encuentra.
 El administrador de bases de datos también es responsable de administrar la seguridad general de los datos, y de conceder y restringir el acceso y los privilegios de los usuarios a los datos en función de las necesidades y los requisitos empresariales.
 
+# Tareas de un analista de datos
+Un analista de datos es uno de los distintos roles críticos de una organización, que ayuda a descubrir y a comprender la información necesaria para mantener el equilibrio y el funcionamiento eficaz de la empresa.
+
+## Preparación
+Como analista de datos, probablemente pasará la mayor parte del tiempo entre las tareas de preparación y modelado. 
+Los datos imprecisos o incorrectos pueden tener un gran impacto y generar informes no válidos, una pérdida de confianza y un efecto negativo en las decisiones empresariales, lo que puede conducir a la pérdida de ingresos, un impacto empresarial negativo y mucho más.
+Antes de que se pueda crear un informe, es necesario preparar los datos. 
+La preparación de datos es el proceso de generación de perfiles y de limpieza y transformación de los datos para prepararlos para el modelado y la visualización.
+La preparación de datos consiste en tomar datos sin procesar y convertirlos en información de confianza y comprensible. 
+Implica, entre otras cosas, garantizar la integridad de los datos, corregir datos incorrectos o inexactos, identificar los datos que falten, convertir datos de una estructura a otra o de un tipo a otro, o incluso una tarea tan sencilla como hacer que los datos sean más legibles.
+La preparación de datos también implica comprender cómo va a obtener los datos y a conectarse a ellos, y conocer las implicaciones de rendimiento de las decisiones. Al conectarse a los datos, necesita tomar decisiones para asegurarse de que los modelos y los informes cumplen y llevan a cabo las expectativas y los requisitos confirmados.
+Las garantías de privacidad y seguridad también son importantes. Estas pueden incluir la anonimización de los datos para evitar que se compartan en exceso o impedir que los usuarios vean información de identificación personal cuando no es necesario. Ayudar a garantizar que la privacidad y la seguridad también puede implicar la eliminación completa de los datos si no se ajustan a la historia que está intentando narrar.
+
+## Modelado
+Cuando los datos están en un estado correcto, están listos para modelarse. 
+El modelado de datos es el proceso de determinar cómo se relacionan las tablas entre sí. Este proceso se realiza mediante la definición y creación de relaciones entre las tablas. A partir de ahí, puede mejorar el modelo si define métricas y agrega cálculos personalizados para enriquecer los datos.
+La creación de un modelo de datos eficaz y adecuado es un paso esencial para ayudar a las organizaciones a comprender y obtener conclusiones valiosas sobre los datos. Un modelo de datos eficaz hace que los informes sean más precisos, permite que los datos se exploren de manera más rápida y eficaz, reduce la duración del proceso de creación de informes y simplifica el mantenimiento futuro del informe.
+El modelo es otro componente importante que tiene un efecto directo en el rendimiento del informe y el análisis de datos global. Un modelo mal diseñado puede tener un impacto drásticamente negativo en la precisión general y el rendimiento del informe. Por el contrario, un modelo bien diseñado con datos bien preparados garantizará un informe eficaz y de confianza. Esto es incluso más importante cuando se trabaja con datos a escala.
+Desde una perspectiva de Power BI, si el informe funciona con lentitud o las actualizaciones tardan mucho tiempo en completarse, probablemente tendrá que volver a revisar las tareas de preparación y modelado de datos para optimizar el informe.
+El proceso de preparación y modelado de datos es iterativo. La preparación de datos es la primera tarea en el análisis de datos. Comprender y preparar los datos antes de modelarlos hará que el paso de modelado sea mucho más fácil.
+
+
+
+
+
+
+
 
 
 
