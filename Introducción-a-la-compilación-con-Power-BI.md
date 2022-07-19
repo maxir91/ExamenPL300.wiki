@@ -1,0 +1,3 @@
+# Introducción
+Microsoft Power BI es una colección de servicios de software, aplicaciones y conectores que funcionan conjuntamente para convertir orígenes de datos sin relación entre sí en información coherente, interactiva y atractiva visualmente. Tanto si se trata de un sencillo libro de Microsoft Excel como de una colección de almacenes de datos híbridos locales o basados en la nube, Power BI le permite conectar fácilmente los orígenes de datos, visualizar o descubrir lo más importante y compartirlo con quien quiera.
+![image](https://user-images.githubusercontent.com/11634026/179829978-1197eb17-43aa-4944-ac22-2b1e9114cac3.png)
