@@ -71,6 +71,47 @@ Si ve o usa un panel o informe, lo que significa que no es el autor ni el propie
 Power BI es una colección de servicios, aplicaciones y conectores que le permiten conectarse a sus datos, donde quiera que residan, filtrarlos si es necesario y, después, llevarlos a Power BI para crear atractivas visualizaciones que puede compartir con otros usuarios.
 Ahora que conoce los bloques de creación básicos de Power BI, debe quedar claro que puede crear conjuntos de datos que tengan sentido para usted, así como crear informes visualmente atractivos que cuenten su historia.
 
+# Paseo por el servicio Power BI y uso
+Como hemos visto en la unidad anterior, el flujo de trabajo habitual de Microsoft Power BI es crear un informe en Power BI Desktop, publicarlo en el servicio Power BI y, después, compartirlo con otros usuarios para que puedan verlo en el servicio o en una aplicación móvil.
+Una aplicación es una colección de objetos visuales e informes configurados previamente y listos para su uso que se comparten con toda la organización. 
+
+# Creación de paneles listos para usar con servicios en la nube
+Con Power BI, es muy fácil conectarse a los datos. Desde el servicio Power BI, puede seleccionar simplemente el botón Obtener datos en la esquina inferior izquierda de la página principal.
+
+![image](https://user-images.githubusercontent.com/11634026/179832640-53b459a4-09cb-4c9b-9aaa-103dfe07cf97.png)
+
+El lienzo (el área que se encuentra en el centro del servicio Power BI) muestra los orígenes de datos disponibles en el servicio Power BI. Además de los orígenes de datos habituales, como los archivos de Microsoft Excel, las bases de datos o los datos de Microsoft Azure, Power BI puede conectarse con la misma facilidad a una gran variedad de servicios de software, también conocidos como proveedores de SaaS o servicios en la nube: Salesforce, Facebook, Google Analytics y muchos más.
+
+![image](https://user-images.githubusercontent.com/11634026/179832716-8562c939-bf3b-43fc-8482-1c131166ce49.png)
+
+Para nuestros fines, elegiremos GitHub. Tenga en cuenta que la aplicación GitHub requiere Power BI Pro. GitHub es una aplicación de control de código fuente en línea. Cuando selecciona el botón Obtener ahora en el cuadro de la aplicación GitHub, aparece el cuadro de diálogo Conectarse a GitHub. Tenga en cuenta que GitHub no admite Internet Explorer, de modo que conviene asegurarse de estar utilizando otro explorador.
+Hay aplicaciones para todo tipo de servicios en línea. En la siguiente imagen se muestra una página de aplicaciones que están disponibles para los distintos servicios en línea, en orden alfabético. Esta página se muestra al seleccionar el botón Obtener del cuadro Servicios (mostrado en la imagen anterior). Como puede ver en la imagen siguiente, hay muchas aplicaciones para elegir.
+
+![image](https://user-images.githubusercontent.com/11634026/179832917-df303e77-eb37-4121-bd68-f464fb3bc3fe.png)
+
+Una vez cargados los datos, aparece el panel de la aplicación de GitHub predefinido.
+
+![image](https://user-images.githubusercontent.com/11634026/179832955-f8259ded-b29c-46c0-b8c3-56b4b3a58a98.png)
+
+Además del panel de la aplicación, también está disponible el informe que se generó (como parte de la aplicación de GitHub) y se usó para crear el panel, así como el conjunto de datos (la colección de datos extraídos de GitHub) que se creó durante la importación de datos y se utilizó para crear el informe de GitHub.
+
+![image](https://user-images.githubusercontent.com/11634026/179832995-3fe75a9d-f085-44e1-ae49-99ccd946308b.png)
+
+# Actualizar datos en el servicio Power BI
+También puede actualizar el conjunto de datos de una aplicación u otros datos que se utilicen en Power BI. Para definir la configuración de la actualización, seleccione el icono de programación de la actualización del conjunto de datos que desea actualizar y después use el menú que aparece. También puede seleccionar el icono de actualización (el círculo con una flecha) situado junto al icono de programación de la actualización para actualizar el conjunto de datos inmediatamente.
+
+![image](https://user-images.githubusercontent.com/11634026/179833101-b419b286-5231-43b4-97f0-4fd85be4b4fa.png)
+
+La pestaña Conjuntos de datos está seleccionada en la página Configuración que aparece. En el panel derecho, seleccione la flecha situada junto a Programar actualización para expandir esa sección. El cuadro de diálogo Configuración aparece en el lienzo, lo que le permite establecer la configuración de actualización que mejor se adapte a sus necesidades.
+
+![image](https://user-images.githubusercontent.com/11634026/179833127-03a2b0d6-c2ab-445c-8c89-d386c9c44dc8.png)
+
+
+
+
+
+
+
 
 
 
