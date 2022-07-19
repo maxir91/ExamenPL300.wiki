@@ -12,6 +12,22 @@ Power BI consta de una aplicación de escritorio de Microsoft Windows denominada
 Un flujo de trabajo habitual de Power BI comienza en Power BI Desktop, donde se crea un informe. Luego, ese informe se publica en el servicio Power BI y, por último, se comparte para que los usuarios de las aplicaciones de Power BI Mobile puedan usar la información.
 
 # Uso de Power BI
+Las actividades y los análisis que aprenderá con Power BI suelen seguir un flujo común. El flujo habitual de actividad presenta un aspecto similar al siguiente
+1) Integrar datos en Power BI Desktop y crear un informe.
+2) Publicarlo en el servicio Power BI, donde podrá crear nuevas visualizaciones o compilar paneles.
+3) Compartir los paneles con otros usuarios, especialmente con personas que se estén desplazando.
+4) Ver informes y paneles compartidos e interactuar con ellos en aplicaciones de Power BI Mobile.
+
+![image](https://user-images.githubusercontent.com/11634026/179830629-b8d3d7bd-e513-4cf4-bb3c-d6800669944c.png)
+
+# Bloques de creación de Power BI
+Bloques de creación básicos de Power BI:
+* Visualizaciones
+* Conjuntos de datos
+* Informes
+* Paneles
+* Iconos
+
 
 
 
