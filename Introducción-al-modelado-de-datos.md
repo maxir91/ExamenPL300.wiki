@@ -82,6 +82,39 @@ Para crear una tabla calculada, vaya a Vista de datos en Power BI Desktop, en el
 
 Una vez creada la tabla calculada, puede usarla como cualquier otra tabla en las relaciones, las fórmulas y los informes.
 
+# Exploración de datos basados en tiempo
+Analizar datos basados en tiempo con Power BI es fácil. Las herramientas de modelado de Power BI Desktop generan automáticamente campos que permiten explorar en profundidad los períodos de tiempo.
+
+![image](https://user-images.githubusercontent.com/11634026/181115090-ca991046-72e8-4beb-8752-9b6a5d1c8166.png)
+
+Al crear una visualización de tabla en el informe mediante un campo de fecha, Power BI Desktop incluye automáticamente los desgloses por período de tiempo. Por ejemplo, Power BI ha divido automáticamente el campo de fecha único de la tabla Fecha en año, trimestre, mes y día.
+
+![image](https://user-images.githubusercontent.com/11634026/181115131-e298ef1c-2fb3-451f-b4ed-573410bd8536.png)
+
+Los objetos visuales muestran datos en el nivel de año de forma predeterminada, pero este comportamiento se puede cambiar activando Explorar en profundidad en la esquina superior derecha del objeto visual.
+
+![image](https://user-images.githubusercontent.com/11634026/181115163-eac5b946-4e78-4abb-a016-ff8771303cb5.png)
+
+Al seleccionar las barras o líneas del gráfico, el sistema explorará en profundidad hasta el siguiente nivel de jerarquía de tiempo, por ejemplo, de años a trimestres. Puede seguir explorando en profundidad hasta alcanzar el nivel más granular de la jerarquía: días. Para retroceder en la jerarquía de tiempo, seleccione Explorar agrupando datos en la esquina superior izquierda del objeto visual.
+
+![image](https://user-images.githubusercontent.com/11634026/181115196-33e5189b-c461-45f5-9fa4-91289b51f3ce.png)
+
+También puede explorar en profundidad todos los datos que se muestran en el objeto visual, en lugar de hacerlo a través de un período seleccionado. Para ello, use el icono de flecha doble Ir al siguiente nivel de la jerarquía.
+
+![image](https://user-images.githubusercontent.com/11634026/181115228-95670bf1-3a71-4bfa-820a-fce17a4c258a.png)
+
+Siempre que el modelo tenga un campo de fecha, Power BI generará automáticamente distintas vistas correspondientes cada jerarquía de tiempo.
+
+![image](https://user-images.githubusercontent.com/11634026/181115572-ff670ffc-8b5f-4c4a-9300-b5772e48bcdf.png)
+
+![image](https://user-images.githubusercontent.com/11634026/181115621-3c9e8e6a-dc5a-4cd6-b736-808e7b9ebe29.png)
+
+
+
+
+
+
+
 
 
 
