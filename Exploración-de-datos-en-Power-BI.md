@@ -80,6 +80,53 @@ Para compartir un panel, ábralo en el servicio Power BI y seleccione el víncul
 
 En la página Compartir panel, seleccione la sección Compartir. En el campo Dirección de correo electrónico, escriba los nombres de las personas a las que quiere conceder acceso al panel. También puede copiar y pegar las direcciones de correo electrónico en este campo, o usar una lista de distribución, un grupo de seguridad o un grupo de Microsoft 365.
 
+![image](https://user-images.githubusercontent.com/11634026/181122718-7b5419c8-8127-44c2-98d9-1a6553ac8bb0.png)
+
+# Visualización de objetos visuales e iconos en pantalla completa
+Al examinar paneles o informes en el servicio Power BI, puede resultar útil expandir y centrarse en un gráfico u objeto visual concreto. Puede hacerlo de dos maneras diferentes.
+
+Mantenga el puntero sobre un icono del panel y seleccione los puntos suspensivos para ver las posibles acciones del icono. Seleccione Abrir en modo de enfoque para expandir el icono y abarcar el espacio completo del panel.
+
+![image](https://user-images.githubusercontent.com/11634026/181122906-45190b7e-6a12-4b56-ab6c-48e5db558211.png)
+
+El modo de enfoque permite ver con más detalle los objetos visuales y las leyendas. Por ejemplo, es posible que algunas de las columnas no se muestren debido al espacio que está disponible en el icono.
+
+# Edición de los detalles del icono y adición de widgets
+
+![image](https://user-images.githubusercontent.com/11634026/181123016-16b12fee-10bf-49a6-a7ed-bef8c4c39c15.png)
+
+En este panel, puede cambiar el Título o el Subtítulo del icono, incluir la hora de su última actualización o incluso agregar un vínculo personalizado al icono.
+
+## Adición de imágenes y texto al panel
+
+También se pueden agregar iconos que contengan imágenes, vídeos en línea, cuadros de texto o contenido web. Al seleccionar la lista desplegable Editar y después Agregar un icono en la parte superior del panel, aparece el cuadro de diálogo Agregar un icono.
+
+![image](https://user-images.githubusercontent.com/11634026/181123066-fc9426ce-cf5b-4a79-baa2-9801f5ba33da.png)
+
+# Obtención de más espacio en el panel
+Es posible que tenga más contenido del que cabe en un lienzo. Puede administrar la distribución del espacio del panel para obtener una vista completa de su contenido.
+
+El método más sencillo para mostrar todo el panel en una pantalla es seleccionar el botón Modo de pantalla completa en la esquina superior derecha del panel.
+
+Al seleccionar el botón Modo de pantalla completa, se quitan todos los elementos de cromo de alrededor del panel, lo que aumenta la cantidad de espacio visible.
+
+Si quiere que un panel tenga siempre la barra de navegación contraída, anexe lo siguiente al final de la dirección URL:
+
+?collapseNavigation=true
+
+![image](https://user-images.githubusercontent.com/11634026/181123347-9d8c2b4c-764f-4ba2-8335-fb68572ed73c.png)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
