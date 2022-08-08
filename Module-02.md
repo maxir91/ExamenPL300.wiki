@@ -74,6 +74,8 @@ En el modo dual, puede identificar los datos que se van a importar directamente 
 
 ![image](https://user-images.githubusercontent.com/11634026/183396099-5ed0577e-b078-472c-a19a-26bd1d15b28b.png)
 
+El rendimiento de Power Query depende del rendimiento en el nivel de origen de datos. La diversidad de orígenes de datos que ofrece Power Query es muy amplia, así como las técnicas de optimización del rendimiento para cada origen, también muy variadas. Por ejemplo, si extrae datos de un servidor Microsoft SQL Server, debe seguir las instrucciones del producto para la optimización del rendimiento. Entre las técnicas recomendables de optimización del rendimiento de SQL Server se incluye la creación de índices
+
 ![image](https://user-images.githubusercontent.com/11634026/183396193-01204e33-4684-4d04-a395-801cc6f3ddb6.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183396212-2d2d7705-4e1a-460f-badb-ebc22b0c7a35.png)
