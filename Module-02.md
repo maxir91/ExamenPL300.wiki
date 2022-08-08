@@ -24,6 +24,13 @@ Una vez que haya agregado los nombres del servidor y de la base de datos, se le 
 
 3) Cuenta de Microsoft : use las credenciales de la cuenta de Microsoft. Esta opción suele usarse para los servicios de Azure.
 
+## Modificación de la configuración del origen de datos  
+Después de crear una conexión a un origen de datos y de cargar los datos en Power BI Desktop, puede regresar en cualquier momento y cambiar la configuración de conexión. Esta acción suele ser necesaria cuando lo requiere una directiva de seguridad de la organización, por ejemplo, si es necesario actualizar la contraseña cada 90 días. Puede cambiar el origen de datos, editar los permisos o borrarlos.
+
+![image](https://user-images.githubusercontent.com/11634026/183454716-5c821e08-11ae-4795-b856-fa503d781d12.png)
+
+También puede cambiar la configuración del origen de datos desde Power Query. Seleccione la tabla y elija la opción  Configuración de origen de datos  en la cinta de opciones Inicio . También puede ir al panel  Configuración de la consulta  en el lado derecho de la pantalla y seleccionar el icono de configuración situado junto a Origen (o hacer doble clic en Origen). 
+
 ![image](https://user-images.githubusercontent.com/11634026/183395671-ee614935-fa8a-4d71-963c-759bad50195b.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183395719-d547daa3-c97c-4ef0-b932-9933f8c8a5e5.png)
