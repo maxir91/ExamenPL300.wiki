@@ -42,9 +42,13 @@
 
 https://docs.microsoft.com/en-us/learn/modules/design-model-power-bi
 
-Lab: Data Modeling in Power BI Desktop
+# Lab: Data Modeling in Power BI Desktop
 
-Lab: Advanced Data Modeling in Power BI Desktop
+https://docs.microsoft.com/en-us/learn/modules/design-model-power-bi/8-lab
+
+# Lab: Advanced Data Modeling in Power BI Desktop
+
+https://docs.microsoft.com/en-us/learn/modules/design-model-power-bi/9-lab
 
 
 
