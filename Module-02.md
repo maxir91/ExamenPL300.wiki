@@ -4,6 +4,16 @@
 
 ![image](https://user-images.githubusercontent.com/11634026/183395612-732bfa53-1913-4482-ba34-7e9ab2a218a9.png)
 
+# Cambio del archivo de origen
+Es posible que tenga que cambiar la ubicación de un archivo de origen para un origen de datos durante el desarrollo o en caso de que la ubicación de almacenamiento de un archivo cambie. Para mantener los informes actualizados, deberá actualizar las rutas de conexión de los archivos en Power BI.
+Power Query proporciona varias formas de llevar a cabo esta tarea para que pueda realizar este tipo de cambio cuando sea necesario.
+
+* Configuración del origen de datos  
+* Configuración de consulta  
+* Editor avanzado
+
+![image](https://user-images.githubusercontent.com/11634026/183454135-18c6da01-0fb9-4e54-8b9b-8598822c8f87.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183395633-00df1039-d88d-4d34-a4ff-3825ca227cb6.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183395671-ee614935-fa8a-4d71-963c-759bad50195b.png)
