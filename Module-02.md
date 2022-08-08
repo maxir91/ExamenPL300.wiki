@@ -43,6 +43,23 @@ También puede cambiar la configuración del origen de datos desde Power Query. 
 
 ![image](https://user-images.githubusercontent.com/11634026/183395961-1905e1c5-21f4-45a3-b74d-d0fe8e8276ec.png)
 
+Puede elegir entre tres tipos de modos de almacenamiento diferentes:
+
+* Importar
+* DirectQuery
+* Dual (compuesto)
+
+Para acceder a los modos de almacenamiento, cambie a la vista Modelo, seleccione una tabla de datos y, en el panel Propiedades que aparece, elija el modo que quiere usar en la lista desplegable Modo de almacenamiento.
+
+## Modo Importar
+El modo Importar permite crear una copia local de Power BI de los conjuntos de datos desde el origen de datos. Puede usar todas las características del servicio Power BI con este modo de almacenamiento, como Preguntas y respuestas y Conclusiones rápidas. Las actualizaciones de datos se pueden programar a petición. El modo Importar es el valor predeterminado a la hora de crear informes de Power BI.
+
+## Modo DirectQuery
+La opción DirectQuery es útil si no quiere guardar copias locales de los datos porque los datos no se almacenarán en caché. En su lugar, puede consultar las tablas específicas que necesite mediante consultas nativas de Power BI y los datos necesarios se recuperarán del origen de datos subyacente. Básicamente, está creando una conexión directa al origen de datos. El uso de este modelo garantiza que se vean siempre los datos más actualizados y que se cumplan todos los requisitos de seguridad. Además, este modo es adecuado cuando se tienen grandes conjuntos de datos de los que extraer datos. En lugar de cargar grandes cantidades de datos en Power BI, ya que ralentiza el rendimiento, puede usar DirectQuery para crear una conexión al origen y, al mismo tiempo, resolver los problemas de latencia de los datos.
+
+## Dual (modo compuesto)
+En el modo dual, puede identificar los datos que se van a importar directamente y los datos que se deben consultar. Todas las tablas que se incluyan en el informe serán el resultado de los modos Importar y DirectQuery. El uso del modo dual permite a Power BI elegir la forma más eficaz de recuperar los datos.
+
 ![image](https://user-images.githubusercontent.com/11634026/183396048-d55a8a1f-359e-42dc-8e89-43ff0abae668.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183396099-5ed0577e-b078-472c-a19a-26bd1d15b28b.png)
