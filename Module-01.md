@@ -75,6 +75,43 @@ La administración del contenido ayuda a fomentar la colaboración entre equipos
 
 Power BI consta de una aplicación de escritorio de Microsoft Windows denominada Power BI Desktop, un servicio SaaS (software como servicio) en línea denominado servicio Power BI, y aplicaciones móviles de Power BI disponibles en cualquier dispositivo, con aplicaciones de BI nativas para Windows, iOS y Android.
 
+# Bloques de creación de Power BI
+
+* Visualizaciones
+* Conjuntos de datos
+* Informes
+* Paneles
+* Iconos
+
+## Visualizaciones
+Una visualización (también llamada objeto visual) es una representación visual de los datos, como un diagrama, un mapa codificado por colores u otros elementos interesantes que pueda crear para representar los datos visualmente.
+
+![image](https://user-images.githubusercontent.com/11634026/183449963-bb8700b1-9e3d-42d0-ae95-fc3ca47befd0.png)
+
+## Conjuntos de datos
+Un conjunto de datos es una colección de datos que Power BI utiliza para crear sus visualizaciones.
+Los conjuntos de datos también pueden ser una combinación de muchos orígenes diferentes, que puede filtrar y combinar para proporcionar una colección de datos única (un conjunto de datos) para usarla en Power BI.
+Filtrar los datos antes de traerlos a Power BI le permite centrarse en los datos que realmente le importan.
+
+![image](https://user-images.githubusercontent.com/11634026/183450084-f925710e-d96f-46ec-afe4-7b69fec09e0c.png)
+
+## Informes
+En Power BI, un informe es una colección de visualizaciones que aparecen juntas en una página o varias.
+Los informes permiten crear numerosas visualizaciones en varias páginas si es necesario, así como organizar dichas visualizaciones de la forma más adecuada para contar su historia.
+
+![image](https://user-images.githubusercontent.com/11634026/183450234-70493c4d-5c58-4061-9708-77552a918e28.png)
+
+## Paneles
+Cuando esté listo para compartir un informe o una colección de visualizaciones, cree un panel.
+Un panel de Power BI es una colección de objetos visuales que puede compartir con otros usuarios.
+Un panel debe caber en una sola página, también llamada lienzo (el lienzo es el telón de fondo en blanco en Power BI Desktop o en el servicio, donde se ponen las visualizaciones).
+
+## Iconos
+En Power BI, un icono es una visualización única en un panel.
+Cuando se crea un panel en Power BI, los iconos se pueden mover u organizar como prefiera. Puede hacerlos más grandes, cambiar el alto o el ancho, y juntarlos con otros iconos.
+
+![image](https://user-images.githubusercontent.com/11634026/183450547-7ea2b6ba-14cf-475f-9b3d-e9ba686b28f7.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183395029-eaf3a4d0-90d6-4f1f-ab50-47276a259b5f.png)
 
 # References
