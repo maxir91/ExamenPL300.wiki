@@ -4,7 +4,7 @@
 
 ## Análisis descriptivo
 El análisis descriptivo ayuda a responder preguntas sobre lo que ha sucedido, en función de datos históricos. Las técnicas de análisis descriptivo resumen grandes conjuntos de datos para describir resultados para las partes interesadas.
-Mediante el desarrollo de indicadores clave de rendimiento (KPI), estas estrategias pueden facilitar el seguimiento del éxito o el fracaso de los objetivos clave. En muchos sectores se usan métricas como la rentabilidad de la inversión (ROI), y las métricas especializadas se desarrollan para realizar un seguimiento del rendimiento en sectores específicos.
+Mediante el desarrollo de indicadores clave de rendimiento (KPI), estas estrategias pueden facilitar el seguimiento del éxito o el fracaso de los objetivos clave.
 Un ejemplo de análisis descriptivo es la generación de informes para proporcionar una visión de los datos financieros y de ventas de una organización.
 
 ## Análisis de diagnóstico
@@ -22,7 +22,6 @@ El análisis prescriptivo ayuda a responder preguntas sobre las acciones que se 
 ## Análisis cognitivo
 El análisis cognitivo intenta obtener inferencias a partir de datos y patrones existentes, derivar conclusiones en función de bases de conocimiento existentes y, después, devolver estos resultados a la base de conocimiento para futuras inferencias, un bucle de comentarios de autoaprendizaje. El análisis cognitivo ayuda a saber lo que podría ocurrir si cambiaran las circunstancias y a determinar cómo se podrían controlar estas situaciones.
 Las inferencias no son consultas estructuradas basadas en una base de datos de reglas, sino supuestos no estructurados que se recopilan de varios orígenes y se expresan con distintos grados de confianza. El análisis cognitivo eficaz depende de algoritmos de aprendizaje automático y usa varios conceptos del procesamiento de lenguaje natural para entender orígenes de datos desaprovechados anteriormente, como los registros de conversaciones de centros de llamadas y revisiones de productos.
-
 
 ![image](https://user-images.githubusercontent.com/11634026/183394776-e0ec76c1-a2f1-4d18-b7da-0306bbcc7532.png)
 
