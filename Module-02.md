@@ -78,6 +78,24 @@ El rendimiento de Power Query depende del rendimiento en el nivel de origen de d
 
 ![image](https://user-images.githubusercontent.com/11634026/183396193-01204e33-4684-4d04-a395-801cc6f3ddb6.png)
 
+Ayuda a aumentar el rendimiento de los informes de Power BI. El plegado de consultas es el proceso por el que las transformaciones y las modificaciones realizadas en el Editor de Power Query se siguen de forma simultánea como consultas nativas, o simples instrucciones SQL Select, mientras se realizan transformaciones activamente. La razón para implementar este proceso consiste en asegurarse de que estas transformaciones puedan tener lugar en el servidor de origen de datos original y los recursos informáticos de Power BI no se sobrecarguen.
+
+Ventajas:
+
+* Mayor eficacia en las actualizaciones incrementales y de datos. Cuando se importan tablas de datos mediante el plegado de consultas, Power BI asigna mejor los recursos y actualiza los datos con más rapidez, ya que no tiene que ejecutarse en cada transformación localmente.
+
+* Compatibilidad automática con los modos de almacenamiento DirectQuery y Dual. Todos los orígenes de datos de los modos de almacenamiento DirectQuery y Dual deben tener capacidades de procesamiento de servidor back-end para crear una conexión directa, lo que significa que el plegado de consultas es una función automática que se puede usar. Si todas las transformaciones se pueden reducir a una sola instrucción Select, puede producirse el plegado de consultas.
+
+![image](https://user-images.githubusercontent.com/11634026/183457780-a41ca0b4-49f8-46ea-af39-1b422dc01a36.png)
+
+Si la opción Ver consulta nativa no está disponible (es decir, no se muestra en negrita), el plegado de consulta no es posible para este paso y tendrá que retroceder al área Pasos aplicados hasta llegar al paso en el que esté disponible Ver consulta nativa (mostrado en negrita). Este proceso revelará la consulta nativa que se usa para transformar el conjunto de datos.
+
+Las consultas nativas no son posibles para las transformaciones siguientes:
+
+Agregar una columna de índice
+Combinar y anexar columnas de tablas diferentes con dos orígenes diferentes
+Cambiar el tipo de datos de una columna
+
 ![image](https://user-images.githubusercontent.com/11634026/183396212-2d2d7705-4e1a-460f-badb-ebc22b0c7a35.png)
 
 # Resolve Data Errors
