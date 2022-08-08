@@ -34,11 +34,11 @@
 
 https://docs.microsoft.com/en-us/learn/modules/create-measures-dax-power-bi/
 
-Lab: Introduction to DAX in Power BI Desktop
+# Lab: Introduction to DAX in Power BI Desktop
 
 https://docs.microsoft.com/en-us/learn/modules/create-measures-dax-power-bi/6-lab
 
-Lab: Advanced DAX in Power BI Desktop
+# Lab: Advanced DAX in Power BI Desktop
 
 https://docs.microsoft.com/en-us/learn/modules/create-measures-dax-power-bi/8-lab
 
