@@ -45,5 +45,3 @@ https://docs.microsoft.com/en-us/learn/modules/clean-data-power-bi
 # Lab: Preparing Data
 
 https://docs.microsoft.com/en-us/learn/modules/get-data/lab-prepare
-
-https://docs.microsoft.com/en-us/learn/modules/clean-data-power-bi/8-lab
