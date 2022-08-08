@@ -16,6 +16,14 @@ Power Query proporciona varias formas de llevar a cabo esta tarea para que pueda
 
 ![image](https://user-images.githubusercontent.com/11634026/183395633-00df1039-d88d-4d34-a4ff-3825ca227cb6.png)
 
+Una vez que haya agregado los nombres del servidor y de la base de datos, se le pedirá que inicie sesión con un nombre de usuario y una contraseña. Tendrá tres opciones de inicio de sesión:
+
+1) Windows : use la cuenta de Windows (credenciales de Azure Active Directory).
+
+2) Base de datos : use las credenciales de la base de datos.  Por ejemplo, SQL Server tiene su propio sistema de inicio de sesión y autenticación, que se usa a veces.  Si el administrador de la base de datos le ha proporcionado un inicio de sesión único para la base de datos, es posible que tenga que escribir esas credenciales en la pestaña Base de datos.
+
+3) Cuenta de Microsoft : use las credenciales de la cuenta de Microsoft. Esta opción suele usarse para los servicios de Azure.
+
 ![image](https://user-images.githubusercontent.com/11634026/183395671-ee614935-fa8a-4d71-963c-759bad50195b.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183395719-d547daa3-c97c-4ef0-b932-9933f8c8a5e5.png)
