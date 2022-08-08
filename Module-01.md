@@ -48,6 +48,8 @@ El administrador de bases de datos también es responsable de administrar la seg
 
 ![image](https://user-images.githubusercontent.com/11634026/183394812-485640af-8752-4db1-b54d-590f007b76f2.png)
 
+# Tareas del Analista de Datos
+
 ## Preparación
 La preparación de datos consiste en tomar datos sin procesar y convertirlos en información de confianza y comprensible. Implica, entre otras cosas, garantizar la integridad de los datos, corregir datos incorrectos o inexactos, identificar los datos que falten, convertir datos de una estructura a otra o de un tipo a otro, o incluso una tarea tan sencilla como hacer que los datos sean más legibles.
 Las garantías de privacidad y seguridad también son importantes. Estas pueden incluir la anonimización de los datos para evitar que se compartan en exceso o impedir que los usuarios vean información de identificación personal cuando no es necesario.
