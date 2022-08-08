@@ -1,0 +1,45 @@
+
+![image](https://user-images.githubusercontent.com/11634026/183395557-4735b8d6-92da-4df2-9323-fd329beef0a7.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183395612-732bfa53-1913-4482-ba34-7e9ab2a218a9.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183395633-00df1039-d88d-4d34-a4ff-3825ca227cb6.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183395671-ee614935-fa8a-4d71-963c-759bad50195b.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183395719-d547daa3-c97c-4ef0-b932-9933f8c8a5e5.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183395776-7f92b69c-446a-481e-9f59-d3169c15843f.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183395888-4f73a8fc-f649-473c-8e8f-50f4d69042a2.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183395961-1905e1c5-21f4-45a3-b74d-d0fe8e8276ec.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183396048-d55a8a1f-359e-42dc-8e89-43ff0abae668.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183396099-5ed0577e-b078-472c-a19a-26bd1d15b28b.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183396193-01204e33-4684-4d04-a395-801cc6f3ddb6.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183396212-2d2d7705-4e1a-460f-badb-ebc22b0c7a35.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183396492-4bb5dbbd-09d4-418f-8b96-6ae991ceaaa0.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183396537-84562138-4d40-4337-b250-368f45161742.png)
+
+References
+
+• DA-100 Prepare data for analysis
+
+https://docs.microsoft.com/en-us/learn/modules/get-data/
+
+• DA-100 Clean, Transform, and load data in Power BI
+
+https://docs.microsoft.com/en-us/learn/modules/clean-data-power-bi
+
+Lab: Preparing Data
+
+
+
+
+
