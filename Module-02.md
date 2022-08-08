@@ -86,15 +86,15 @@ Ventajas:
 
 * Compatibilidad automática con los modos de almacenamiento DirectQuery y Dual. Todos los orígenes de datos de los modos de almacenamiento DirectQuery y Dual deben tener capacidades de procesamiento de servidor back-end para crear una conexión directa, lo que significa que el plegado de consultas es una función automática que se puede usar. Si todas las transformaciones se pueden reducir a una sola instrucción Select, puede producirse el plegado de consultas.
 
-![image](https://user-images.githubusercontent.com/11634026/183457780-a41ca0b4-49f8-46ea-af39-1b422dc01a36.png)
-
 Si la opción Ver consulta nativa no está disponible (es decir, no se muestra en negrita), el plegado de consulta no es posible para este paso y tendrá que retroceder al área Pasos aplicados hasta llegar al paso en el que esté disponible Ver consulta nativa (mostrado en negrita). Este proceso revelará la consulta nativa que se usa para transformar el conjunto de datos.
 
 Las consultas nativas no son posibles para las transformaciones siguientes:
 
-Agregar una columna de índice
-Combinar y anexar columnas de tablas diferentes con dos orígenes diferentes
-Cambiar el tipo de datos de una columna
+* Agregar una columna de índice
+* Combinar y anexar columnas de tablas diferentes con dos orígenes diferentes
+* Cambiar el tipo de datos de una columna
+
+Una buena pauta que conviene recordar es que, si se puede traducir una transformación en una instrucción SQL Select, que incluya operadores y cláusulas como GROUP BY, SORT BY, WHERE, UNION ALL y JOIN, se puede usar el plegado de consultas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183396212-2d2d7705-4e1a-460f-badb-ebc22b0c7a35.png)
 
@@ -103,6 +103,15 @@ Cambiar el tipo de datos de una columna
 ![image](https://user-images.githubusercontent.com/11634026/183396492-4bb5dbbd-09d4-418f-8b96-6ae991ceaaa0.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183396537-84562138-4d40-4337-b250-368f45161742.png)
+
+# Otras técnicas para optimizar el rendimiento  
+Existen otras maneras de optimizar el rendimiento de las consultas en Power BI, como las siguientes:
+
+* Procesar tantos datos como sea posible en el origen de datos inicial. Power Query y el Editor de Power Query permiten procesar datos, pero la potencia de procesamiento necesaria para completar esta tarea puede reducir el rendimiento en otras áreas de los informes. Por lo general, se recomienda procesar lo máximo posible en el origen de datos nativo.
+
+* Usar consultas SQL nativas. Cuando use DirectQuery para las bases de datos SQL, como el caso de nuestro escenario, asegúrese de no extraer datos de procedimientos almacenados o expresiones de tabla común (CTE).
+
+* Separar la fecha y la hora, si están enlazadas. Si alguna de las tablas tiene columnas que combinan la fecha y la hora, asegúrese de separarlas en columnas distintas antes de importarlas en Power BI. De esta manera, aumentarán las capacidades de compresión.
 
 # References
 
