@@ -37,6 +37,16 @@ También puede cambiar la configuración del origen de datos desde Power Query. 
 
 ![image](https://user-images.githubusercontent.com/11634026/183395776-7f92b69c-446a-481e-9f59-d3169c15843f.png)
 
+## Azure Analysis Services
+Azure Analysis Services es un producto de Azure que permite ingerir datos de varios orígenes de datos, generar relaciones entre los datos y crear cálculos en ellos. Los cálculos se generan mediante el uso de expresiones de análisis de datos (DAX). Azure Analysis Services es similar a la tecnología de almacenamiento y modelado de datos de Power BI.
+Las principales diferencias entre los cubos de Azure Analysis Services y SQL Server son estas:
+* Los cubos de Analysis Services ya tienen cálculos.
+* Si no necesita una tabla completa, puede consultar los datos directamente. En lugar de usar Transact-SQL (T-SQL) para consultar los datos, como haría en SQL Server, puede usar expresiones multidimensionales (MDX) o expresiones de análisis de datos (DAX).
+
+## Conexión con los datos de Azure Analysis Services  
+Al seleccionar Analysis Services, se le solicitará la dirección del servidor y el nombre de la base de datos con dos opciones: Importar y Conectar en directo.
+El uso de la opción Conectar en directo ayuda a mantener los datos y los cálculos de DAX en su ubicación original, sin necesidad de importarlos todos en Power BI. Azure Analysis Services puede tener una programación de actualización rápida, lo que significa que, cuando se actualizan los datos en el servicio, los informes de Power BI se actualizan de inmediato, sin que haya que iniciar una programación de actualización de Power BI. Este proceso puede mejorar la pertinencia de los datos del informe.
+
 ![image](https://user-images.githubusercontent.com/11634026/183395888-4f73a8fc-f649-473c-8e8f-50f4d69042a2.png)
 
 # Optimize Performance
