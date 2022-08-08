@@ -14,7 +14,11 @@
 ![image](https://user-images.githubusercontent.com/11634026/183395029-eaf3a4d0-90d6-4f1f-ab50-47276a259b5f.png)
 
 References
+
 • DA-100 Discover data analysis
+
 https://docs.microsoft.com/en-us/learn/modules/data-analytics-microsoft/
+
 • DA-100 Get started building with Power BI
+
 https://docs.microsoft.com/en-us/learn/modules/get-started-with-power-bi
