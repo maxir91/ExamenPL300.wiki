@@ -72,6 +72,10 @@ En el modo dual, puede identificar los datos que se van a importar directamente 
 
 ![image](https://user-images.githubusercontent.com/11634026/183396048-d55a8a1f-359e-42dc-8e89-43ff0abae668.png)
 
+Otra herramienta que se puede usar para estudiar el rendimiento de las consultas es el Diagnóstico de consultas. Esta característica permite determinar qué cuellos de botella existen (en caso de que los haya) al cargar y transformar los datos, actualizarlos en Power Query, ejecutar instrucciones SQL en el editor de consultas, etc.
+Al seleccionar Paso del diagnóstico, se muestra el tiempo que se tarda en ejecutar el paso. Esto puede indicarle si un paso tarda más tiempo en completarse que otros, lo que servirá como punto de partida para una investigación más detallada.
+Esta herramienta es útil para analizar el rendimiento en Power Query al llevar a cabo tareas como la carga de conjuntos de datos, la ejecución de actualizaciones de datos o la realización de otras tareas de transformación.
+
 ![image](https://user-images.githubusercontent.com/11634026/183396099-5ed0577e-b078-472c-a19a-26bd1d15b28b.png)
 
 El rendimiento de Power Query depende del rendimiento en el nivel de origen de datos. La diversidad de orígenes de datos que ofrece Power Query es muy amplia, así como las técnicas de optimización del rendimiento para cada origen, también muy variadas. Por ejemplo, si extrae datos de un servidor Microsoft SQL Server, debe seguir las instrucciones del producto para la optimización del rendimiento. Entre las técnicas recomendables de optimización del rendimiento de SQL Server se incluye la creación de índices
