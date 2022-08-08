@@ -25,6 +25,25 @@ Las inferencias no son consultas estructuradas basadas en una base de datos de r
 
 ![image](https://user-images.githubusercontent.com/11634026/183394776-e0ec76c1-a2f1-4d18-b7da-0306bbcc7532.png)
 
+## Analista de negocios
+Aunque existen algunas similitudes entre un analista de datos y un analista de negocios, el diferenciador clave entre ambos es lo que hacen con los datos. Un analista de negocios está más cerca de la empresa y es un especialista en la interpretación de los datos que proceden de la visualización.
+
+## Analista de datos
+Un analista de datos permite a las empresas maximizar el valor de sus recursos de datos a través de herramientas de visualización y creación de informes como Microsoft Power BI. El analista de datos es responsable de la generación de perfiles, la limpieza y la transformación de los datos. Sus responsabilidades también incluyen el diseño y la creación de modelos de datos escalables y eficaces, y la habilitación e implementación de las funciones de análisis avanzado en informes para su análisis. 
+También es responsable de administrar los recursos de Power BI, incluidos los informes, paneles, áreas de trabajo y los conjuntos de datos subyacentes que se usan en los informes.
+
+## Ingeniero de datos
+Los ingenieros de datos aprovisionan y configuran las tecnologías de plataforma de datos locales y en la nube. 
+Administran y protegen el flujo de datos estructurados y no estructurados procedentes de múltiples orígenes.
+Entre sus responsabilidades principales se incluye el uso de servicios datos locales y en la nube, y herramientas para la ingesta, la salida y la transformación de datos procedentes de múltiples orígenes.
+
+## Científico de datos
+Los científicos de datos realizan un análisis avanzado para extraer valor de los datos. Su trabajo puede variar del análisis descriptivo al análisis predictivo. El análisis descriptivo evalúa los datos a través de un proceso conocido como análisis de datos exploratorio (EDA). El análisis predictivo se usa en el aprendizaje automático para aplicar técnicas de modelado que pueden detectar anomalías o patrones. Estos análisis son una parte importante de los modelos de previsión.
+
+## Administrador de base de datos
+Un administrador de bases de datos implementa y administra los aspectos operativos de las soluciones de plataforma de datos híbridas y nativas de la nube que se basan en servicios de datos de Microsoft Azure y Microsoft SQL Server. También es responsable de la disponibilidad general y de las optimizaciones y el rendimiento coherentes de las soluciones de base de datos.
+El administrador de bases de datos también es responsable de administrar la seguridad general de los datos, y de conceder y restringir el acceso y los privilegios de los usuarios a los datos en función de las necesidades y los requisitos empresariales.
+
 ![image](https://user-images.githubusercontent.com/11634026/183394812-485640af-8752-4db1-b54d-590f007b76f2.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183394845-4e3d0533-e18e-43c3-bd92-7e35c112bc80.png)
