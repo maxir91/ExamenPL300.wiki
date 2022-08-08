@@ -73,6 +73,8 @@ La administración del contenido ayuda a fomentar la colaboración entre equipos
 
 ![image](https://user-images.githubusercontent.com/11634026/183394925-e0803a4a-edb1-46dd-8853-6ccd758f2a0c.png)
 
+Power BI consta de una aplicación de escritorio de Microsoft Windows denominada Power BI Desktop, un servicio SaaS (software como servicio) en línea denominado servicio Power BI, y aplicaciones móviles de Power BI disponibles en cualquier dispositivo, con aplicaciones de BI nativas para Windows, iOS y Android.
+
 ![image](https://user-images.githubusercontent.com/11634026/183395029-eaf3a4d0-90d6-4f1f-ab50-47276a259b5f.png)
 
 # References
