@@ -26,6 +26,8 @@
 
 ![image](https://user-images.githubusercontent.com/11634026/183396212-2d2d7705-4e1a-460f-badb-ebc22b0c7a35.png)
 
+# Resolve Data Errors
+
 ![image](https://user-images.githubusercontent.com/11634026/183396492-4bb5dbbd-09d4-418f-8b96-6ae991ceaaa0.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183396537-84562138-4d40-4337-b250-368f45161742.png)
@@ -40,13 +42,8 @@ https://docs.microsoft.com/en-us/learn/modules/get-data/
 
 https://docs.microsoft.com/en-us/learn/modules/clean-data-power-bi
 
-Lab: Preparing Data
+# Lab: Preparing Data
 
 https://docs.microsoft.com/en-us/learn/modules/get-data/lab-prepare
 
 https://docs.microsoft.com/en-us/learn/modules/clean-data-power-bi/8-lab
-
-
-
-
-
