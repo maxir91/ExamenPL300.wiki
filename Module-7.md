@@ -58,11 +58,8 @@ https://docs.microsoft.com/en-us/learn/modules/data-driven-story-power-bi/
 
 # Lab: Designing a Report in Power BI
 
+https://docs.microsoft.com/en-us/learn/modules/visuals-power-bi/8-lab
+
 # Lab: Enhancing Power BI Reports with Interactions and Formatting
 
-
-
-
-
-
-
+https://docs.microsoft.com/en-us/learn/modules/data-driven-story-power-bi/13-lab
