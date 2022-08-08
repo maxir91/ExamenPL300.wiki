@@ -25,6 +25,8 @@ Las inferencias no son consultas estructuradas basadas en una base de datos de r
 
 ![image](https://user-images.githubusercontent.com/11634026/183394776-e0ec76c1-a2f1-4d18-b7da-0306bbcc7532.png)
 
+# Roles
+
 ## Analista de negocios
 Aunque existen algunas similitudes entre un analista de datos y un analista de negocios, el diferenciador clave entre ambos es lo que hacen con los datos. Un analista de negocios está más cerca de la empresa y es un especialista en la interpretación de los datos que proceden de la visualización.
 
