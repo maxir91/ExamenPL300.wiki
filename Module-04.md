@@ -69,7 +69,41 @@ Puede explorar en profundidad el objeto visual para ver Categoría y Subcategor�
 
 ![image](https://user-images.githubusercontent.com/11634026/183767876-1b062099-9c3b-45a8-8c3d-a9576353db58.png)
 
+# Jerarquía de elementos primarios y secundarios
+
+![image](https://user-images.githubusercontent.com/11634026/183768387-6d9b3799-e106-43e7-832a-e20f57f5b7b6.png)
+
+La columna Manager determina la jerarquía y, por tanto, es el elemento primario, mientras que los empleados son los "elementos secundarios". En este ejemplo, quiere poder ver todos los niveles de esta jerarquía. Power BI no muestra de forma predeterminada todos los niveles de la jerarquía, por lo que su responsabilidad es asegurarse de que los ve todos, o bien de "aplanar" la jerarquía para que pueda verlos con más detalle.
+
+## Aplanamiento de la jerarquía de elementos primarios y secundarios
+El proceso de visualización de varios niveles secundarios en función de un elemento primario de nivel superior se conoce como aplanamiento de la jerarquía. En este proceso, se crean varias columnas en una tabla para mostrar la ruta jerárquica del elemento primario al secundario en el mismo registro. Usará PATH(), una función DAX simple que devuelve una versión de texto de la ruta de administración de cada empleado, y PATHITEM() para separar esta ruta en cada nivel jerárquico de administración.
+
+Path = PATH(Employee[Employee ID], Employee[Manager ID])
+
+La ruta completada entre el empleado y el director aparece en la nueva columna, como se muestra en la captura de pantalla siguiente.
+
+![image](https://user-images.githubusercontent.com/11634026/183768559-0d238133-55ba-4611-a850-8495f2101c99.png)
+
+ Para aplanar la jerarquía, puede separar cada nivel mediante la función PATHITEM.
+
+Para ver los tres niveles de la jerarquía por separado, puede crear cuatro columnas de la misma manera que antes, si escribe las ecuaciones siguientes. Usará la función PATHITEM para recuperar el valor que se encuentra en el nivel correspondiente de la jerarquía.
+
+Nivel 1 = PATHITEM(Employee[Path],1)
+Nivel 2 = PATHITEM(Employee[Path],2)
+Nivel 3 = PATHITEM(Employee[Path],3)
+
+![image](https://user-images.githubusercontent.com/11634026/183768643-523513bd-c8f3-4250-b053-a8bed55d0bef.png)
+
+Ahora, puede crear una jerarquía en el panel Campos, como ha hecho antes. Haga clic con el botón derecho en Nivel 1, porque es el primer nivel de la jerarquía y, después, seleccione Nueva jerarquía. Luego, arrastre y coloque Nivel 2 y Nivel 3 en esta jerarquía.
+
+Ahora ha aplanado correctamente una jerarquía para poder ver los niveles individuales.
+
+Anteriormente, se ha han descrito dimensiones que solo tienen una relación con una tabla de hechos. Pero hay situaciones en las que la tabla de dimensiones tendrá varias relaciones con una tabla de hechos.
+
 ![image](https://user-images.githubusercontent.com/11634026/183402473-aa928c05-6278-4fbd-8028-cd3c1d2bfd88.png)
+
+# Dimensiones realizadoras de roles
+Las dimensiones realizadoras de roles tienen varias relaciones válidas con las tablas de hechos, lo que significa que se puede usar la misma dimensión para filtrar varias columnas o tablas de datos. Como resultado, puede filtrar los datos de otra manera en función de la información que necesite recuperar.
 
 ![image](https://user-images.githubusercontent.com/11634026/183402644-48efbbca-47ee-4c32-bcbc-049de98e9bb0.png)
 
