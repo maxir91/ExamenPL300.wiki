@@ -69,11 +69,10 @@ Puede explorar en profundidad el objeto visual para ver Categor√≠a y Subcategor√
 
 ![image](https://user-images.githubusercontent.com/11634026/183767876-1b062099-9c3b-45a8-8c3d-a9576353db58.png)
 
+
 ![image](https://user-images.githubusercontent.com/11634026/183402473-aa928c05-6278-4fbd-8028-cd3c1d2bfd88.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183402572-3b2629a4-bae4-4ac0-848d-784d00908d74.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183402612-f433f7c9-602f-4270-9890-186e493c2667.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183402644-48efbbca-47ee-4c32-bcbc-049de98e9bb0.png)
 
