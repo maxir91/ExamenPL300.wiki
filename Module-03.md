@@ -38,7 +38,51 @@ En ocasiones, es posible que los orígenes de datos contengan valores NULL. Por 
 
 ![image](https://user-images.githubusercontent.com/11634026/183400064-588fa151-ecfb-4e9e-ad4d-f522e3d1d747.png)
 
+# Implicaciones de los tipos de datos incorrectos
+Los tipos de datos incorrectos impedirán la creación de determinados cálculos, la derivación de jerarquías o la creación de relaciones adecuadas con otras tablas.
+Otra incidencia con el hecho de tener un tipo de datos incorrecto aplicado en un campo de fecha es la incapacidad de crear una jerarquía de fechas, que permite analizar los datos de manera anual, mensual o semanal.
+
+## Cambio del tipo de datos de columna
+El tipo de datos de una columna se puede cambiar en dos lugares: en el Editor de Power Query y en la vista Informe de Power BI Desktop mediante las herramientas de columna. Es mejor cambiar el tipo de datos en el Editor de Power Query antes de cargar los datos.
+
+Cambio en el Editor de Power Query
+
+![image](https://user-images.githubusercontent.com/11634026/183761240-29d8e975-d8da-4bf8-91e1-e202403574ea.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183400102-06c46f03-a0a9-43b2-a0c4-dcc747ff24e7.png)
+
+# Anexo de consultas
+Al anexar consultas, se agregarán filas de datos a otra tabla o consulta. Por ejemplo, se podrían tener dos tablas, una con 300 filas y otra con 100, y al anexar las consultas, acabará con 400 filas. Al combinar consultas, se agregarán columnas de una tabla (o consulta) a otra. Para combinar dos tablas, se debe tener una columna que sea la clave entre las dos tablas.
+Antes de empezar a combinar consultas, se pueden quitar de las tablas las columnas extrañas que no se necesiten para esta tarea. 
+
+![image](https://user-images.githubusercontent.com/11634026/183761582-a95e3d54-eddf-4009-a4fc-d4a30cb0ea37.png)
+
+Una vez que haya terminado el nuevo formato, se pueden combinar las consultas.
+
+![image](https://user-images.githubusercontent.com/11634026/183761711-193655d3-1747-4fb9-aaad-084e761e5f0a.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183761739-97aa7f9a-11d4-4fb4-887d-52a400a90cff.png)
+
+Ahora se ha creado correctamente una tabla maestra que contiene la información de los empleados, proveedores y clientes.
+
+# Combinación de consultas
+Al combinar consultas, lo que se hace es combinar los datos de varias tablas en una basándose en una columna que es común entre las tablas. Este proceso es similar a la cláusula JOIN en SQL.
+
+![image](https://user-images.githubusercontent.com/11634026/183761853-6ed6b254-4e78-409c-a01e-47122c5c4f84.png)
+
+Vaya a  Inicio en la cinta de opciones del Editor de Power Query y seleccione el menú desplegable Combinar consultas, donde puede seleccionar Fusionar consultas para crear una nueva.
+
+![image](https://user-images.githubusercontent.com/11634026/183761938-faf38feb-9b7e-418a-82a5-34b2627aa660.png)
+
+También puede elegir cómo combinar las dos tablas, un proceso que también es similar a las instrucciones JOIN en SQL. Entre las opciones de combinación se incluyen las siguientes: 
+
+* Externa izquierda: muestra todas las filas de la primera tabla y solo las filas coincidentes de la segunda.
+
+* Externa completa: muestra todas las filas de ambas tablas.
+
+* Interna: muestra las filas coincidentes entre las dos tablas.
+
+![image](https://user-images.githubusercontent.com/11634026/183761999-2996560f-1f3c-4d9e-93bb-412069b9fb9b.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183400153-c64ac2ce-2dc9-4fef-b81e-9cfdc1991da4.png)
 
