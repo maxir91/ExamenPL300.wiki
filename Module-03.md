@@ -36,8 +36,6 @@ En ocasiones, es posible que los orígenes de datos contengan valores NULL. Por 
 
 # Enhance the Data Structure
 
-![image](https://user-images.githubusercontent.com/11634026/183400012-670d9c23-c7f2-4624-8932-6106702de056.png)
-
 ![image](https://user-images.githubusercontent.com/11634026/183400064-588fa151-ecfb-4e9e-ad4d-f522e3d1d747.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183400102-06c46f03-a0a9-43b2-a0c4-dcc747ff24e7.png)
