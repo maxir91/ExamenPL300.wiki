@@ -89,7 +89,9 @@ La ruta completada entre el empleado y el director aparece en la nueva columna, 
 Para ver los tres niveles de la jerarquía por separado, puede crear cuatro columnas de la misma manera que antes, si escribe las ecuaciones siguientes. Usará la función PATHITEM para recuperar el valor que se encuentra en el nivel correspondiente de la jerarquía.
 
 Nivel 1 = PATHITEM(Employee[Path],1)
+
 Nivel 2 = PATHITEM(Employee[Path],2)
+
 Nivel 3 = PATHITEM(Employee[Path],3)
 
 ![image](https://user-images.githubusercontent.com/11634026/183768643-523513bd-c8f3-4250-b053-a8bed55d0bef.png)
