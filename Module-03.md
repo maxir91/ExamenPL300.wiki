@@ -8,6 +8,8 @@
 
 ![image](https://user-images.githubusercontent.com/11634026/183398884-0deb2ff7-eda5-4df3-b469-71b8e60dc25a.png)
 
+![image](https://user-images.githubusercontent.com/11634026/183759749-59fe8477-0653-4841-a273-8ea5b8f0b2f0.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183398911-a5d070de-d154-4ba7-9ded-507656b9993f.png)
 
 # Enhance the Data Structure
@@ -37,16 +39,3 @@ https://docs.microsoft.com/en-us/learn/modules/clean-data-power-bi/
 # Lab: Transforming and Loading Data
 
 https://docs.microsoft.com/en-us/learn/modules/clean-data-power-bi/8-lab
-
-
-
-
-
-
-
-
-
-
-
-
-
