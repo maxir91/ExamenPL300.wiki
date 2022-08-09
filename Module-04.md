@@ -41,7 +41,6 @@ Al marcar la tabla como una tabla de fechas, Power BI realiza validaciones para 
 
 Al seleccionar Marcar como tabla de fechas se quitarán las jerarquías generadas de forma automática del campo Fecha de la tabla que haya marcado como tabla de fechas. Para otros campos de fecha, la jerarquía automática seguirá presente hasta que establezca una relación entre ese campo y la tabla de fechas, o bien hasta que desactive la característica Fecha y hora automáticas.
 
-
 ![image](https://user-images.githubusercontent.com/11634026/183402100-38ff6b29-6877-4efd-8676-e8761bb5fd96.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183402175-d4b20fd0-26c1-44fe-a25e-6a423582b691.png)
@@ -55,6 +54,20 @@ Al seleccionar Marcar como tabla de fechas se quitarán las jerarquías generada
 # Dimensions and Hierarchies
 
 ![image](https://user-images.githubusercontent.com/11634026/183402437-e62aeb7c-3e69-4018-8b41-478f78e628df.png)
+
+Estas jerarquías forman segmentos naturales en los datos. Por ejemplo, puede tener una jerarquía de fechas en la que se puedan segmentar en años, meses, semanas y días. Las jerarquías son útiles porque permiten explorar en profundidad detalles concretos de los datos en lugar de verlos solo de forma general.
+
+Para crear una jerarquía, vaya al panel Campos de Power BI y, después, haga clic con el botón derecho en la columna para la que quiera la jerarquía. Seleccione Nueva jerarquía
+
+![image](https://user-images.githubusercontent.com/11634026/183767810-b400ddbc-9cd8-4902-9541-55f5220bd097.png)
+
+Después, arrastre y coloque la columna de subcategoría en la jerarquía que ha creado. Esta columna se agregará como un subnivel en la jerarquía.
+
+![image](https://user-images.githubusercontent.com/11634026/183767847-3c1e19e7-08ee-4268-b1b3-a653bde2560c.png)
+
+Puede explorar en profundidad el objeto visual para ver Categoría y Subcategoría, en función de lo que quiera ver. Las jerarquías permiten ver niveles de datos crecientes en una sola vista.
+
+![image](https://user-images.githubusercontent.com/11634026/183767876-1b062099-9c3b-45a8-8c3d-a9576353db58.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183402473-aa928c05-6278-4fbd-8028-cd3c1d2bfd88.png)
 
