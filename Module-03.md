@@ -92,6 +92,23 @@ También puede elegir cómo combinar las dos tablas, un proceso que también es 
 
 ![image](https://user-images.githubusercontent.com/11634026/183400381-56429d2f-2cbc-4f69-9abe-261dc6b55145.png)
 
+# Búsqueda de anomalías y estadísticas de datos
+Las anomalías de datos son valores atípicos que hay en los datos. Determinar las anomalías puede ayudar a identificar qué aspecto tiene la distribución normal de los datos y si existen puntos de datos específicos que se deben investigar más.
+En el editor de Power Query seleccione Ver en la cinta de opciones y, en Vista previa de datos, puede elegir entre algunas opciones. Para comprender las anomalías y las estadísticas de los datos, seleccione las opciones Distribución de columnas, Calidad de columna y Perfil de columna.
+
+![image](https://user-images.githubusercontent.com/11634026/183764681-4bab5169-f73a-43ff-8376-c147a34a000e.png)
+
+Calidad de columna y  Distribución de columnas se muestran en los gráficos encima de las columnas de datos. 
+
+* Calidad de columna muestra los porcentajes de datos válidos, erróneos y vacíos. En una situación ideal, se quiere que el 100 por cien de los datos sean válidos. 
+
+* Distribución de columnas muestra la distribución de los datos en la columna y los recuentos de valores distintos y únicos. Ambos pueden indicarle los detalles sobre los recuentos de datos. Los valores distintos son todos los diferentes valores de una columna, incluidos los duplicados y los valores NULL, mientras que los valores únicos no incluyen los duplicados ni los valores NULL. Por lo tanto, distinct en esta tabla indica el número total de valores que hay presentes, mientras que  unique indica cuántos de esos valores aparecen solo una vez.
+
+* Perfil de columna proporciona una visión más detallada de las estadísticas de las columnas para las primeras 1000 filas de datos. Esta columna proporciona varios valores distintos, incluido el recuento de filas, que es importante al comprobar si la importación de los datos se ha realizado correctamente.
+Además, en este recuento de filas se mostrará el número de filas que Power BI ha considerado como valores atípicos, filas y cadenas vacías, y los valores mínimo y máximo, que indicarán, respectivamente, el valor más pequeño y el más grande de una columna. Esta distinción es especialmente importante en el caso de los datos numéricos, ya que le notificará inmediatamente si tiene un valor máximo más allá de lo que su empresa identifique como "máximo".
+Además, el gráfico  Distribución de valores indica los recuentos de cada uno de los valores diferentes de esa columna específica.
+En una columna numérica, Estadísticas de columna incluirá también el número de ceros y valores NULL, junto con el valor medio de la columna, la desviación estándar de los valores de la columna y el número de valores pares e impares que hay en esta columna. Estas estadísticas proporcionan una idea de la distribución de los datos en la columna y son importantes porque resumen los datos de la columna y sirven como punto inicial para determinar cuáles son los valores atípicos.
+
 ![image](https://user-images.githubusercontent.com/11634026/183400401-5b115c83-80db-4e43-92b6-9ed8eaa10fd7.png)
 
 # References
