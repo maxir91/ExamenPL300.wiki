@@ -14,6 +14,26 @@ Ejemplo
 
 ![image](https://user-images.githubusercontent.com/11634026/183398911-a5d070de-d154-4ba7-9ded-507656b9993f.png)
 
+# Simplificación de la estructura de datos
+Cuando se importan datos de varios orígenes en Power BI Desktop, los datos conservan sus nombres de tabla y de columna predefinidos. Puede que se quieran cambiar algunos de estos nombres para que estén en un formato coherente, con el que sea más fácil trabajar y más claro para el usuario. Se puede usar el Editor de Power Query en Power BI Desktop para realizar estos cambios de nombre y simplificar la estructura de datos. 
+
+## Cambio de nombre de una consulta 
+
+![image](https://user-images.githubusercontent.com/11634026/183760271-b0c9f9ae-6755-49ad-a8d1-8d731f869391.png)
+
+## Reemplazo de valores
+
+![image](https://user-images.githubusercontent.com/11634026/183760310-bba6e658-d94c-491d-b6be-7022a4e8a85c.png)
+
+## Reemplazo de valores NULL
+En ocasiones, es posible que los orígenes de datos contengan valores NULL. Por ejemplo, una cantidad de gastos de transporte en un pedido de ventas podría tener un valor NULL si es sinónimo de cero. Si el valor sigue siendo NULL, las medias no se calcularán correctamente. Una solución sería cambiar los valores NULL a cero, lo que generará la media de gastos de transporte más precisa.
+
+![image](https://user-images.githubusercontent.com/11634026/183760411-a1ddfd5b-41f5-41e5-a62d-fba39b297c7d.png)
+
+## Eliminación de duplicados 
+
+![image](https://user-images.githubusercontent.com/11634026/183760445-a02e3109-fabe-4e00-ac63-a9bfafcbfb41.png)
+
 # Enhance the Data Structure
 
 ![image](https://user-images.githubusercontent.com/11634026/183400012-670d9c23-c7f2-4624-8932-6106702de056.png)
