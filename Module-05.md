@@ -78,6 +78,15 @@ La captura de pantalla anterior muestra una relación establecida entre las colu
 
 ![image](https://user-images.githubusercontent.com/11634026/183404025-07b0c57e-78cb-4319-894a-a4a77b47aa1f.png)
 
+En ocasiones, la suma de una medida no tiene sentido, por ejemplo, al realizar recuentos de inventario en un almacén. Por ejemplo, si el lunes tiene 100 bicicletas de montaña, y el martes tiene 125 bicicletas de montaña, no querrá sumar estos valores para indicar que ha tenido 225 bicicletas de montaña entre esos dos días. En este caso, si desea conocer los niveles de existencias de marzo, deberá indicar a Power BI que no agregue la medida, sino que tome el último valor del mes de marzo y lo asigne a cualquier objeto visual.
+
+Puede usar la función CALCULATE para completar esta acción, junto con la función LastDate, tal como se muestra en el ejemplo siguiente:
+
+Last Inventory Count =
+CALCULATE (
+    SUM ( 'Warehouse'[Inventory Count] ),
+    LASTDATE ( 'Date'[Date] ))
+
 ![image](https://user-images.githubusercontent.com/11634026/183404118-13eed326-e117-42cf-82c1-3ef546e37450.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183404146-549579f0-ae8c-456c-a119-8d620d08901e.png)
