@@ -271,6 +271,15 @@ La organización podría decidir usar agregaciones en sus modelos de datos por l
 
 * Si prevé que el modelo de datos va a aumentar de tamaño, puede usar agregaciones como paso proactivo hacia la revisión futura del modelo de datos, lo que reduce el potencial de incidencias de rendimiento y actualización, así como de problemas de consulta generales.
 
+## Creación de agregaciones
+Puede crearlas de maneras diferentes y cada método producirá los mismos resultados, por ejemplo:
+
+* Si tiene acceso a la base de datos, puede crear una tabla con la agregación y, después, importar esa tabla en Power BI Desktop.
+
+* Si tiene acceso a la base de datos, puede crear un vista para la agregación y, después, importar esa vista en Power BI Desktop.
+
+* En Power BI Desktop, puede usar el Editor de Power Query para crear las agregaciones paso a paso.
+
 ![image](https://user-images.githubusercontent.com/11634026/183408573-3f8142f8-55df-4661-9be3-99700618afdf.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183408615-b6e3e51d-07b9-46b7-bff4-dbcf336ca1e1.png)
