@@ -20,8 +20,6 @@ El proceso de optimización del rendimiento implica minimizar el tamaño del mod
 
 ![image](https://user-images.githubusercontent.com/11634026/183407592-2da1caf0-39d7-46f8-bae3-ef408f242b27.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183407653-cbd78b91-e1b0-475a-974d-10797b119168.png)
-
 # Identificación de cuellos de botella de rendimiento del informe
 
 ## Análisis del rendimiento
@@ -38,6 +36,8 @@ Antes de ejecutar el Analizador de rendimiento, para obtener los resultados más
 > Para borrar la caché de datos, puede reiniciar Power BI Desktop o conectar DAX Studio al modelo de datos y, después, llamar a Borrar caché.
 
 Para comenzar el proceso de análisis, seleccione Iniciar grabación, seleccione la página del informe que quiera analizar e interactúe con los elementos del informe que quiera medir. Verá que los resultados de las interacciones se muestran en el panel Analizador de rendimiento mientras trabaja. Cuando haya terminado, seleccione el botón Detener.
+
+![image](https://user-images.githubusercontent.com/11634026/183407653-cbd78b91-e1b0-475a-974d-10797b119168.png)
 
 ## Revisión de los resultados
 Puede revisar los resultados de la prueba de rendimiento en el panel Analizador de rendimiento. Para revisar las tareas en orden de duración, de mayor a menor, haga clic con el botón derecho en el icono Ordenar situado junto al encabezado de columna Duración (ms) y, después, seleccione Tiempo total en orden Descendente.
