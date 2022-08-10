@@ -89,7 +89,19 @@ CALCULATE (
 
 ![image](https://user-images.githubusercontent.com/11634026/183404118-13eed326-e117-42cf-82c1-3ef546e37450.png)
 
+La medida YTD Total Sales (Total de ventas del año hasta la fecha) usa una función DAX integrada denominada TOTALYTD. Esta función toma un argumento para el tipo de cálculo. Puede usar la función SUM para obtener el precio total, como ha hecho en este módulo. El segundo argumento en el que desea trabajar es el campo Dates (Fechas). Puede usar la tabla Dates (Fechas) y agregar esta medida al objeto visual y obtendrá el resultado total en ejecución que está buscando. Puede usar todas las funciones con el año hasta la fecha, el mes hasta la fecha y el trimestre hasta la fecha.
 
+Otro ejemplo de trabajo con el tiempo sería comparar las ventas actuales con las ventas de un período de tiempo anterior. Por ejemplo, si desea ver las ventas totales del mes junto a las ventas totales del mes anterior, debe especificar la definición de la medida DAX
+
+Total Sales Previous Month = CALCULATE
+(
+    sum('Sales OrderDetails'[Total Price])
+    , PREVIOUSMONTH(Dates[Date])
+)
+
+Esta medida utiliza la función CALCULATE, que indica que se está invalidando el contexto para evaluar esta expresión como se desea. Va a sumar el precio total, como ha estado haciendo en este módulo. En el segundo argumento, se usa PREVIOUSMONTH para el reemplazo, lo que indica a Power BI que, independientemente del mes que sea el valor predeterminado, el sistema debe reemplazarlo para que sea el mes anterior.
+
+![image](https://user-images.githubusercontent.com/11634026/183851366-b334031b-822a-4bf8-a71b-e16634fc9144.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183404146-549579f0-ae8c-456c-a119-8d620d08901e.png)
 
