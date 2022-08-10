@@ -18,7 +18,26 @@ El proceso de optimización del rendimiento implica minimizar el tamaño del mod
 
 * Resumir los datos siempre que sea posible.
 
+# Uso de variables para mejorar el rendimiento y solucionar problemas
+Algunas expresiones implican el uso de muchas funciones anidadas y la reutilización de la lógica de expresiones. Estas expresiones tardan más tiempo en procesarse y son difíciles de leer y, por tanto, es complicado solucionar problemas en ellas. Si usa variables, puede ahorrar tiempo de procesamiento de las consultas. Este cambio es un paso en la dirección correcta hacia la optimización del rendimiento de un modelo de datos.
+
+El uso de variables en el modelo de datos proporciona las ventajas siguientes:
+
+* Rendimiento mejorado: las variables pueden hacer que las medidas sean más eficaces porque eliminan la necesidad de que Power BI evalúe varias veces la misma expresión. Puede lograr los mismos resultados en una consulta en aproximadamente la mitad del tiempo de procesamiento original.
+
+* Mejora de la legibilidad: las variables tienen nombres cortos y autodescriptivos, y se usan en lugar de una expresión ambigua de varias palabras. Al usar variables, es posible que le resulte más fácil leer y comprender las fórmulas.
+
+* Depuración simplificada: puede usar variables para depurar una fórmula y probar expresiones, lo que puede resultar útil durante la solución de problemas.
+
+* Complejidad reducida: las variables no requieren el uso de las funciones DAX EARLIER o EARLIEST, que son difíciles de comprender. Estas funciones eran necesarias antes de que se introdujeran las variables y se escribieron en expresiones complejas que incorporaban nuevos contextos de filtro. Ahora que puede usar variables en lugar de esas funciones, puede escribir menos fórmulas complejas.
+
+## Uso de variables para mejorar el rendimiento
+
 ![image](https://user-images.githubusercontent.com/11634026/183407592-2da1caf0-39d7-46f8-bae3-ef408f242b27.png)
+
+En la primera definición de medida de la tabla, la fórmula es ineficaz porque requiere que Power BI evalúe dos veces la misma expresión. La segunda definición es más eficiente porque, debido a la variable, Power BI solo debe evaluar la expresión PARALLELPERIOD una vez.
+
+Si el modelo de datos tiene varias consultas con varias medidas, el uso de variables podría reducir el tiempo total de procesamiento de consultas a la mitad y mejorar el rendimiento general del modelo de datos. Además, esta solución es sencilla; imagínese el ahorro a medida que las fórmulas son más complicadas, por ejemplo, cuando se trata de porcentajes y totales acumulados.
 
 # Identificación de cuellos de botella de rendimiento del informe
 
