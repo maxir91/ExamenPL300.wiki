@@ -22,8 +22,6 @@ El proceso de optimización del rendimiento implica minimizar el tamaño del mod
 
 ![image](https://user-images.githubusercontent.com/11634026/183407653-cbd78b91-e1b0-475a-974d-10797b119168.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183407685-df876f74-4341-4fe3-b0ee-9ff5ab12c6be.png)
-
 # Identificación de cuellos de botella de rendimiento del informe
 
 ## Análisis del rendimiento
@@ -53,6 +51,8 @@ La información de registro de cada uno de los objetos visuales muestra cuánto 
 * Presentación visual: el tiempo que ha tardado el objeto visual en representarse en la pantalla, incluido el tiempo necesario para la recuperación de imágenes web o la geocodificación.
 
 * Otros: el tiempo que ha tardado el objeto visual en preparar las consultas, esperar a que se completen otros objetos visuales o realizar otras tareas de procesamiento en segundo plano. Si en esta categoría se muestra una duración larga, la única manera real de reducirla consiste en optimizar las consultas DAX para otros objetos visuales, o bien reducir el número de objetos visuales en el informe.
+
+![image](https://user-images.githubusercontent.com/11634026/183407685-df876f74-4341-4fe3-b0ee-9ff5ab12c6be.png)
 
 Para analizar las consultas con más detalle, puede usar DAX Studio, una herramienta gratuita de código abierto proporcionada por otro servicio.
 
