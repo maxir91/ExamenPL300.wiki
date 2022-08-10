@@ -65,14 +65,6 @@ Para mejorar el proceso de creación de informes con lectores de pantalla, hay u
 
 ![image](https://user-images.githubusercontent.com/11634026/183410442-6c3edb4c-07de-4b63-94fe-c897321adae7.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183410472-caf48209-215a-4e8c-a65a-63051cb310ed.png)
-
-![image](https://user-images.githubusercontent.com/11634026/183410598-8fa10418-9c4c-49fa-aefc-001b2e356281.png)
-
-# Enhance the Report
-
-![image](https://user-images.githubusercontent.com/11634026/183410665-b769360c-6a7d-4f31-b1fb-d7e99698d873.png)
-
 ## Estándares de accesibilidad
 Power BI está comprometido con los estándares de accesibilidad de las Directrices de accesibilidad a contenido web (WCAG).
 
@@ -112,6 +104,14 @@ Para establecer el orden de tabulación, seleccione la pestaña Vista de la cint
 * Marcadores: Se recomienda evitar el uso de color (incluido el formato condicional de características) como única forma de transmitir información. En su lugar, puede usar marcadores para transmitir series diferentes. En el caso de los objetos visuales de línea, área y combinado, así como de los objetos visuales de dispersión y burbuja, puede activar los marcadores y usar una forma diferente para cada línea.
 
 * Temas: Para que los informes sean aún más accesibles, asegúrese de que haya suficiente contraste entre el texto y los colores de fondo; la relación de contraste debe ser de al menos 4,5:1.
+
+![image](https://user-images.githubusercontent.com/11634026/183410472-caf48209-215a-4e8c-a65a-63051cb310ed.png)
+
+![image](https://user-images.githubusercontent.com/11634026/183410598-8fa10418-9c4c-49fa-aefc-001b2e356281.png)
+
+# Enhance the Report
+
+![image](https://user-images.githubusercontent.com/11634026/183410665-b769360c-6a7d-4f31-b1fb-d7e99698d873.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183410746-c5de0470-32b0-4e6f-9015-a8219ace86a4.png)
 
