@@ -42,6 +42,16 @@ Las medidas se calculan en función de los filtros utilizados por el usuario del
 
 ![image](https://user-images.githubusercontent.com/11634026/183403808-2ea165b9-2e33-4ff4-83b6-217c8a8b8151.png)
 
+Los tres objetos visuales usan exactamente la misma medida DAX: Total Sales (Total de ventas).
+
+los objetos visuales generan resultados diferentes. Por ejemplo, el primer objeto visual muestra la medida Total Sales (Total de ventas) para todo el conjunto de elementos. En este conjunto de datos, Total Sales (Total de ventas) es 1,35 millones de dólares. En el segundo objeto visual, Total Sales (Total de ventas) se desglosa por año. Por ejemplo, en 2014, Total Sales (Total de ventas) es de 0,23 millones de dólares. En el tercer objeto visual, Total Sales (Total de ventas) se desglosa por identificador de producto.
+
+Las interacciones entre objetos visuales también cambiarán el modo en que se calcula la medida de DAX. Por ejemplo, si selecciona el segundo objeto visual y selecciona luego 2015, los resultados aparecen como se muestra en la siguiente captura de pantalla.
+
+![image](https://user-images.githubusercontent.com/11634026/183848493-9f0af1f1-31a1-4a97-b54d-1a71c906ba05.png)
+
+La selección de 2015 en el segundo visual cambió el contexto de filtro para la medida de DAX. Modificó el primer visual para que sea igual a las ventas de 2015: 0,66 millones de dólares. También se desglosó Total Sales By Product ID (Ventas totales por identificador de producto), pero solo se muestran los resultados de 2015. Estos cálculos cambiaron rápidamente en la memoria y mostraron los resultados de forma muy interactiva para el usuario.
+
 ![image](https://user-images.githubusercontent.com/11634026/183403835-07ad05ae-b1f0-4387-a43d-bcd092368a0c.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183403872-f649dbab-1a4b-4712-bd1b-e34896b2eaa2.png)
