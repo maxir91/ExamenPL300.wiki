@@ -185,7 +185,71 @@ Desafortunadamente, el rendimiento del modelo de Power BI no solo se verá afect
 
 * El rendimiento del servidor del origen de datos y la cantidad de cargas de trabajo adicionales en ese servidor. Por ejemplo, considere las implicaciones de una actualización de servidor que se realiza mientras cientos de usuarios utilizan el mismo servidor por distintos motivos.
 
+## Implicaciones del uso de DirectQuery
+
 ![image](https://user-images.githubusercontent.com/11634026/183408240-8e1476f9-eb2b-4482-b3c4-f1e4194cf807.png)
+
+Un procedimiento recomendado consiste en importar los datos en Power BI Desktop, pero es posible que la organización necesite usar el modo de conectividad de datos de DirectQuery por uno de los motivos siguientes (ventajas de DirectQuery):
+
+* Es adecuado cuando los datos cambian con frecuencia y se necesitan crear informes en tiempo real.
+
+* Puede controlar datos de gran tamaño sin necesidad de agregarlos previamente.
+
+* Aplica las restricciones de soberanía de datos para cumplir con los requisitos legales.
+
+* Se puede usar con un origen de datos multidimensional que contenga medidas como SAP Business Warehouse (BW).
+
+## Comportamiento de las conexiones de DirectQuery
+Cuando se usa DirectQuery para conectarse a los datos de Power BI Desktop, la conexión se comporta de esta forma:
+
+* Al usar inicialmente la característica Obtener datos de Power BI Desktop, se selecciona el origen. Si se conecta a un origen relacional, puede seleccionar un conjunto de tablas y cada una de ellas definirá una consulta que devuelve un conjunto de datos de forma lógica. Si selecciona un origen multidimensional, como SAP BW, solo puede seleccionar el origen.
+
+* Al cargar los datos, no se importan en Power BI Desktop; solo se carga el esquema. Al crear un objeto visual dentro de Power BI Desktop, se envían consultas al origen subyacente para recuperar los datos necesarios. El tiempo que se tarda en actualizar el objeto visual depende del rendimiento del origen de datos subyacente.
+
+* Si se realizan cambios en los datos subyacentes, no se reflejarán inmediatamente en los objetos visuales existentes en Power BI debido al almacenamiento en caché. Tendrá que realizar una actualización para ver esos cambios. Las consultas necesarias se muestran para cada uno de los objetos visuales, que se actualizan en consecuencia.
+
+* Al publicar el informe en el servicio Power BI, se genera un conjunto de datos, como sucede con la importación. Pero con ese conjunto de datos no se incluye ningún dato.
+
+* Cuando se abre un informe existente en el servicio Power BI (o se crea uno) se vuelve a consultar el origen subyacente para recuperar los datos necesarios. En función de la ubicación del origen original, es posible que tenga que configurar una puerta de enlace de datos local.
+
+* Puede anclar objetos visuales, o páginas de informe completas, como iconos del panel. Los iconos se actualizan de forma automática según una programación, por ejemplo, cada hora. Puede controlar la frecuencia de esta actualización para ajustarla a sus necesidades. Al abrir un panel, los iconos reflejan los datos en el momento de la última actualización y es posible que no incluyan los últimos cambios realizados en el origen de datos subyacente. Siempre puede actualizar un panel abierto para asegurarse de que esté actualizado.
+
+## Limitaciones de las conexiones de DirectQuery
+El uso de DirectQuery puede tener implicaciones negativas. Las limitaciones varían en función del origen de datos específico que se use. Debe tener en cuenta los aspectos siguientes:
+
+* Rendimiento: como se ha indicado antes, la experiencia global del usuario depende en gran medida del rendimiento del origen de datos subyacente.
+
+* Seguridad: si usa varios orígenes de datos en un modelo de DirectQuery, es importante comprender cómo se mueven los datos entre los orígenes de datos subyacentes y las implicaciones de seguridad asociadas. También debe identificar si se aplican reglas de seguridad a los datos del origen subyacente porque, en Power BI todos los usuarios pueden ver los datos.
+
+* Transformación de datos: en comparación con los datos importados, los datos que se originen desde DirectQuery tienen limitaciones en cuanto a la aplicación de técnicas de transformación de datos en el Editor de Power Query. Por ejemplo, si se conecta a un origen OLAP, como SAP BW, no puede hacer ninguna transformación; se toma el modelo externo completo del origen de datos. Si quiere realizar cualquier transformación en los datos, tendrá que hacerlo en el origen de datos subyacente.
+
+* Modelado: algunas de las funcionalidades de modelado que tiene con los datos importados no están disponibles, o están limitadas, cuando se usa DirectQuery.
+
+* Generación de informes: casi todas las funcionalidades de generación de informes que tiene con los datos importados también se admiten para los modelos de DirectQuery, siempre que el origen subyacente ofrezca un nivel de rendimiento adecuado. Pero cuando el informe se publica en el servicio Power BI, no se admiten las características Conclusiones rápidas y Preguntas y respuestas. Además, el uso de la característica Explorar en Excel probablemente generará un rendimiento más bajo.
+
+# Optimización del origen de datos subyacente (base de datos conectada)
+La primera parada es el origen de datos. Tendrá que optimizar la base de datos de origen tanto como sea posible, ya que todo lo que haga para mejorar su rendimiento mejorará también DirectQuery en Power BI. Las acciones que realice en la base de datos serán las más beneficiosas.
+
+Considere la posibilidad de usar los siguientes procedimientos estándar de base de datos que se aplican a la mayoría de las situaciones:
+
+* Evite el uso de columnas calculadas complejas porque la expresión de cálculo se insertará en las consultas de origen. Es más eficaz volver a insertar la expresión en el origen porque evita la desactivación. También puede considerar la posibilidad de agregar columnas de clave suplente a tablas de tipo de dimensión.
+
+* Revise los índices y compruebe que la indexación actual es correcta. Si tiene que crear índices, asegúrese de que sean adecuados.
+
+# Personalización de las opciones de Reducción de consulta
+Power BI Desktop le ofrece la posibilidad de enviar menos consultas y de deshabilitar determinadas interacciones que darán lugar a una experiencia deficiente si las consultas resultantes tardan mucho tiempo en ejecutarse. Al aplicar estas opciones, se evita que las consultas visiten repetidamente el origen de datos, lo que mejora el rendimiento.
+
+Están disponibles las siguientes opciones de reducción de consulta:
+
+* Reducción del número de consultas enviadas: de forma predeterminada, cada objeto visual interactúa con todos los demás objetos visuales. Al activar esta casilla, se deshabilita la interacción predeterminada. Opcionalmente, puede elegir qué objetos visuales interactúan entre sí mediante la característica Editar interacciones.
+
+* Segmentaciones: la opción Aplicar cambios en la segmentación al instante está seleccionada de manera predeterminada. Para forzar que los usuarios del informe apliquen manualmente los cambios de la segmentación, seleccione la opción Agregue un botón Aplicar a cada segmentación para aplicar los cambios cuando esté a punto.
+
+* Filtros: la opción Aplicar los cambios del filtro básico al instante está seleccionada de manera predeterminada. Para forzar a los usuarios del informe a que apliquen manualmente los cambios de filtro, seleccione una de las opciones alternativas:
+
+1) Agregar botones Aplicar a todos los filtros básicos para aplicar los cambios cuando esté listo
+
+2) Agregar un único botón Aplicar al panel de filtros para aplicar los cambios a la vez (versión preliminar)
 
 ![image](https://user-images.githubusercontent.com/11634026/183408330-867ab2ab-5410-4eac-8dfc-fc8a39696d93.png)
 
