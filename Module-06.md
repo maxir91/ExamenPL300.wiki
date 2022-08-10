@@ -2,6 +2,22 @@
 
 ![image](https://user-images.githubusercontent.com/11634026/183407561-56c451cc-3032-4c86-92c0-def539945d5c.png)
 
+El proceso de optimización del rendimiento implica minimizar el tamaño del modelo de datos y realizar el uso más eficaz de los datos en el modelo, lo que incluye lo siguiente:
+
+* Asegurarse de que se usan los tipos de datos correctos.
+
+* Eliminar las columnas y filas innecesarias.
+
+* Evitar los valores repetidos.
+
+* Reemplazar columnas numéricas por medidas.
+
+* Reducir las cardinalidades.
+
+* Analizar los metadatos del modelo.
+
+* Resumir los datos siempre que sea posible.
+
 ![image](https://user-images.githubusercontent.com/11634026/183407592-2da1caf0-39d7-46f8-bae3-ef408f242b27.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183407653-cbd78b91-e1b0-475a-974d-10797b119168.png)
