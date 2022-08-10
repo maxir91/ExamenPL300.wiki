@@ -58,6 +58,16 @@ La información de registro de cada uno de los objetos visuales muestra cuánto 
 
 Para analizar las consultas con más detalle, puede usar DAX Studio, una herramienta gratuita de código abierto proporcionada por otro servicio.
 
+# Resolución de problemas y optimización del rendimiento
+
+## Objetos visuales
+Si identifica objetos visuales como el cuello de botella que genera un rendimiento deficiente, debería encontrar una manera de mejorar el rendimiento con un impacto mínimo en la experiencia del usuario.
+Tenga en cuenta el número de objetos visuales en la página del informe; menos objetos visuales equivale a un mejor rendimiento. Pregúntese si un objeto visual es realmente necesario y si agrega valor al usuario final. Si la respuesta es no, debe quitar ese objeto visual.
+Examine el número de campos de cada uno de los objetos visuales. Cuanto más objetos visuales tenga en el informe, más probabilidades de problemas de rendimiento. Además, cuanto mayor sea el número de objetos visuales, más abarrotado puede aparecer el informe y perder claridad. El límite superior de los objetos visuales es de 100 campos (medidas o columnas), por lo que un objeto visual con más de 100 campos se cargará con lentitud.
+
+## Consulta DAX
+Un buen punto de partida es cualquier consulta DAX que tarde más de 120 milisegundos. 
+
 ![image](https://user-images.githubusercontent.com/11634026/183407823-68d476e3-2d03-4531-93eb-f31251dcfad4.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183407862-35e8f7f3-ca4c-4612-ac32-2efb6859d00f.png)
