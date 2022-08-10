@@ -54,6 +54,16 @@ La selección de 2015 en el segundo visual cambió el contexto de filtro para la
 
 ![image](https://user-images.githubusercontent.com/11634026/183403835-07ad05ae-b1f0-4387-a43d-bcd092368a0c.png)
 
+La función CALCULATE es el método para crear una medida DAX que reemplazará ciertas partes del contexto que se usan para expresar el resultado correcto.
+
+Por ejemplo, si desea crear una medida que calcule siempre las ventas totales de 2015, con independencia del año seleccionado en otros objetos visuales de Power BI, debe crear una medida similar a la del ejemplo siguiente:
+
+Total Sales for 2015 = CALCULATE(SUM('Sales OrderDetails'[Total Price]), YEAR('Sales OrderDetails'[orderdate]) = 2015)
+
+En este ejemplo, CALCULATE está agregando la columna Total Price (Precio total), tal como hizo en la medida anterior. Sin embargo, en lugar de operar sobre todo el conjunto de datos mientras utiliza lo que el contexto del filtro le indique, está reemplazando el contexto del filtro para el año 2015. Independientemente del año seleccionado como filtro para otros informes, con esta medida siempre obtendrá el total de 2015. 
+
+![image](https://user-images.githubusercontent.com/11634026/183848896-c9831e81-41cf-492d-ac12-488704cc750a.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183403872-f649dbab-1a4b-4712-bd1b-e34896b2eaa2.png)
 
 # Advanced DAX
