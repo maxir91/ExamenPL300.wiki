@@ -89,6 +89,12 @@ CALCULATE (
 
 ![image](https://user-images.githubusercontent.com/11634026/183404118-13eed326-e117-42cf-82c1-3ef546e37450.png)
 
+YTD Total Sales = TOTALYTD 
+( 
+    SUM('Sales OrderDetails'[Total Price]) 
+    , Dates[Date]
+)
+
 La medida YTD Total Sales (Total de ventas del año hasta la fecha) usa una función DAX integrada denominada TOTALYTD. Esta función toma un argumento para el tipo de cálculo. Puede usar la función SUM para obtener el precio total, como ha hecho en este módulo. El segundo argumento en el que desea trabajar es el campo Dates (Fechas). Puede usar la tabla Dates (Fechas) y agregar esta medida al objeto visual y obtendrá el resultado total en ejecución que está buscando. Puede usar todas las funciones con el año hasta la fecha, el mes hasta la fecha y el trimestre hasta la fecha.
 
 Otro ejemplo de trabajo con el tiempo sería comparar las ventas actuales con las ventas de un período de tiempo anterior. Por ejemplo, si desea ver las ventas totales del mes junto a las ventas totales del mes anterior, debe especificar la definición de la medida DAX
