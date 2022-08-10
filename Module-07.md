@@ -52,6 +52,10 @@ Es probable que tenga varias jerarquías en los datos, así que debe tener en cu
 
 ![image](https://user-images.githubusercontent.com/11634026/183410308-13183cc2-472d-4b56-92ab-0331ec20dd1a.png)
 
+# Uso de interacciones básicas
+En Power BI Desktop, los informes son dinámicos. Al hacer una selección en un solo objeto visual del informe, otros objetos visuales podrían cambiar para reflejar esa selección. Del mismo modo, si hay jerarquías en los datos, puede moverse hacia arriba y hacia abajo en la jerarquía para ver los datos en diferentes niveles.
+Cuando existen varios objetos visuales en la misma página del informe, todos ellos interactúan entre sí. Por ese motivo, debe familiarizarse con estas interacciones para ver cómo cambia el informe.
+
 ![image](https://user-images.githubusercontent.com/11634026/183410333-3e368971-60ce-4c69-accf-ca814ac60457.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183410357-2387dbc8-d2fc-4fd3-944c-9685186650b8.png)
