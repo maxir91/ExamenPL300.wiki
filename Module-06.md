@@ -26,6 +26,38 @@ El proceso de optimización del rendimiento implica minimizar el tamaño del mod
 
 ![image](https://user-images.githubusercontent.com/11634026/183407779-011059ca-11b2-4589-ad66-83c921a3e9d3.png)
 
+# Identificación de cuellos de botella de rendimiento del informe
+
+## Análisis del rendimiento
+Puede usar el Analizador de rendimiento de Power BI Desktop para ayudarle a determinar el rendimiento de cada uno de los elementos del informe cuando los usuarios interactúan con ellos.
+
+Antes de ejecutar el Analizador de rendimiento, para obtener los resultados más precisos en el análisis (la prueba), asegúrese de empezar con una caché vacía, tanto para los de objetos visuales como para el motor de datos.
+
+* Caché de objetos visuales: cuando se carga un objeto visual, esta caché no se puede borrar sin cerrar Power BI Desktop y abrirlo de nuevo. Para evitar cualquier tipo de almacenamiento en caché, debe iniciar el análisis con una caché de objetos visuales limpia.
+
+> Para asegurarse de que tiene una caché de objetos visuales limpia, agregue una página en blanco al archivo de Power BI Desktop (.pbix) y, después, con esa página seleccionada, guarde y cierre el archivo. Vuelva a abrir el archivo de Power BI Desktop (.pbix) que quiera analizar. Se abrirá por la página en blanco.
+
+* Caché del motor de datos: cuando se ejecuta una consulta, los resultados se almacenan en caché, por lo que los resultados del análisis serán engañosos. Tendrá que borrar la caché de datos antes de volver a ejecutar el objeto visual.
+
+> Para borrar la caché de datos, puede reiniciar Power BI Desktop o conectar DAX Studio al modelo de datos y, después, llamar a Borrar caché.
+
+Para comenzar el proceso de análisis, seleccione Iniciar grabación, seleccione la página del informe que quiera analizar e interactúe con los elementos del informe que quiera medir. Verá que los resultados de las interacciones se muestran en el panel Analizador de rendimiento mientras trabaja. Cuando haya terminado, seleccione el botón Detener.
+
+## Revisión de los resultados
+Puede revisar los resultados de la prueba de rendimiento en el panel Analizador de rendimiento. Para revisar las tareas en orden de duración, de mayor a menor, haga clic con el botón derecho en el icono Ordenar situado junto al encabezado de columna Duración (ms) y, después, seleccione Tiempo total en orden Descendente.
+
+![image](https://user-images.githubusercontent.com/11634026/183855839-d03aa950-100e-46a6-a40b-91d233782b71.png)
+
+La información de registro de cada uno de los objetos visuales muestra cuánto tiempo se ha tardado (duración) en completar las siguientes categorías de tareas:
+
+* Consulta DAX: el tiempo que ha tardado el objeto visual en enviar la consulta, junto con el tiempo que ha tardado Analysis Services en devolver los resultados.
+
+* Presentación visual: el tiempo que ha tardado el objeto visual en representarse en la pantalla, incluido el tiempo necesario para la recuperación de imágenes web o la geocodificación.
+
+* Otros: el tiempo que ha tardado el objeto visual en preparar las consultas, esperar a que se completen otros objetos visuales o realizar otras tareas de procesamiento en segundo plano. Si en esta categoría se muestra una duración larga, la única manera real de reducirla consiste en optimizar las consultas DAX para otros objetos visuales, o bien reducir el número de objetos visuales en el informe.
+
+Para analizar las consultas con más detalle, puede usar DAX Studio, una herramienta gratuita de código abierto proporcionada por otro servicio.
+
 ![image](https://user-images.githubusercontent.com/11634026/183407823-68d476e3-2d03-4531-93eb-f31251dcfad4.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183407862-35e8f7f3-ca4c-4612-ac32-2efb6859d00f.png)
