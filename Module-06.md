@@ -68,7 +68,40 @@ Un buen punto de partida es cualquier consulta DAX que tarde más de 120 miliseg
 
 ![image](https://user-images.githubusercontent.com/11634026/183407779-011059ca-11b2-4589-ad66-83c921a3e9d3.png) 
 
+# Modelo de datos
+Si la duración de las medidas y los objetos visuales muestran valores bajos (en otras palabras, tienen un tiempo de duración breve), no es el motivo de los problemas de rendimiento. En su lugar, si la consulta DAX muestra un valor de duración alto, es probable que una medida se haya escrito de forma incorrecta o que se haya producido un problema con el modelo de datos. El problema se podría deber a las relaciones, las columnas o los metadatos del modelo, o bien podría ser el estado de la opción Fecha y hora automáticas
 
+## Relaciones
+Debe revisar las relaciones entre las tablas para asegurarse de que ha establecido las relaciones correctas. Compruebe que las propiedades de cardinalidad de las relaciones están configuradas correctamente. Por ejemplo, una columna del lado "uno" que contiene valores únicos podría estar configurada incorrectamente como una columna del lado "varios".
+
+## Columnas
+Se recomienda no importar las columnas de datos que no se necesitan. Para evitar la eliminación de columnas en el Editor de Power Query, debe tratar de controlarlas en el origen al cargar los datos en Power BI Desktop.
+Cuando se quita una columna innecesaria, se reduce el tamaño del modelo de datos lo que, a su vez, da como resultado un tamaño de archivo más pequeño y un tiempo de actualización más rápido. Además, como el conjunto de datos solo contiene datos relevantes, se mejorará el rendimiento general del informe.
+
+## Metadatos
+Los metadatos son información sobre otros datos. Los metadatos de Power BI contienen información sobre el modelo de datos, como el nombre, el tipo de datos y el formato de cada una de las columnas, el esquema de la base de datos, el diseño del informe, cuándo se ha modificado el archivo por última vez, la frecuencia de actualización de los datos y mucho más.
+
+Puede usar el Editor de Power Query en Power BI Desktop para examinar columnas, filas y valores de datos sin procesar.
+
+Entre las opciones de Power Query se incluyen las siguientes:
+
+* Columnas innecesarias: evalúa la necesidad de cada columna. Si una o más columnas no se van a usar en el informe y, por tanto, no son necesarias, debe quitarlas mediante la opción Quitar columnas de la pestaña Inicio.
+
+* Filas innecesarias: comprueba las primeras filas del conjunto de datos para ver si están vacías o si contienen datos que no se necesitan en los informes; en ese caso, quita esas filas mediante la opción Quitar filas de la pestaña Inicio.
+
+* Tipo de datos: evalúa los tipos de datos de columna para asegurarse de que todos sean correctos. Si identifica un tipo de datos incorrecto, puede cambiarlo si selecciona la columna, selecciona Tipo de datos en la pestaña Transformación y después el tipo de datos correcto en la lista.
+
+* Nombres de consulta: examina los nombres de consulta (tabla) en el panel Consultas. Como ha hecho con los nombres de encabezado de columna, debe cambiar los nombres de consulta poco comunes o útiles por otros más obvios o con los que el usuario esté familiarizado. Puede cambiar el nombre de una consulta si hace clic con el botón derecho en ella, selecciona Cambiar nombre, edita el nombre según corresponda y presiona Entrar.
+
+* Detalles de columna: el Editor de Power Query tienen las tres opciones de vista previa de datos siguientes que puede usar para analizar los metadatos asociados a las columnas. Puede encontrar estas opciones en la pestaña Vista, como se muestra en la siguiente captura de pantalla.
+
+1) Calidad de columnas: determina qué porcentaje de elementos de la columna son válidos, tienen errores o están vacíos. Si el porcentaje válido no es 100, debe investigar el motivo, corregir los errores y rellenar los valores vacíos.
+
+2) Distribución de columnas: identifica el número de elementos distintos que tiene y el número de elementos únicos. Esta información es útil cuando se quiere identificar la cardinalidad de una columna. Lo investigará más adelante en este módulo.
+
+3) Perfil de columna: muestra más estadísticas de la columna y un gráfico en el que se muestra la distribución de los elementos únicos.
+
+Otros metadatos que debe tener en cuenta son la información sobre la totalidad del modelo de datos, como el tamaño de archivo y las frecuencias de actualización de los datos. Estos metadatos se pueden encontrar en el archivo de Power BI Desktop asociado (.pbix). Los datos que se cargan en Power BI Desktop se comprimen y almacenan en el disco mediante el motor de almacenamiento VertiPaq. El tamaño del modelo de datos tiene un impacto directo sobre su rendimiento; un modelo de datos de menor tamaño usa menos recursos (memoria) y aumenta la velocidad de las actualizaciones de datos, los cálculos y la representación de los objetos visuales en los informes.
 
 ![image](https://user-images.githubusercontent.com/11634026/183407823-68d476e3-2d03-4531-93eb-f31251dcfad4.png)
 
