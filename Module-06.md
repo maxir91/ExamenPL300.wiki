@@ -24,8 +24,6 @@ El proceso de optimización del rendimiento implica minimizar el tamaño del mod
 
 ![image](https://user-images.githubusercontent.com/11634026/183407685-df876f74-4341-4fe3-b0ee-9ff5ab12c6be.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183407779-011059ca-11b2-4589-ad66-83c921a3e9d3.png)
-
 # Identificación de cuellos de botella de rendimiento del informe
 
 ## Análisis del rendimiento
@@ -66,7 +64,9 @@ Tenga en cuenta el número de objetos visuales en la página del informe; menos 
 Examine el número de campos de cada uno de los objetos visuales. Cuanto más objetos visuales tenga en el informe, más probabilidades de problemas de rendimiento. Además, cuanto mayor sea el número de objetos visuales, más abarrotado puede aparecer el informe y perder claridad. El límite superior de los objetos visuales es de 100 campos (medidas o columnas), por lo que un objeto visual con más de 100 campos se cargará con lentitud.
 
 ## Consulta DAX
-Un buen punto de partida es cualquier consulta DAX que tarde más de 120 milisegundos. 
+Un buen punto de partida es cualquier consulta DAX que tarde más de 120 milisegundos.
+
+![image](https://user-images.githubusercontent.com/11634026/183407779-011059ca-11b2-4589-ad66-83c921a3e9d3.png) 
 
 ![image](https://user-images.githubusercontent.com/11634026/183407823-68d476e3-2d03-4531-93eb-f31251dcfad4.png)
 
