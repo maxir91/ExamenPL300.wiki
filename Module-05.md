@@ -6,6 +6,22 @@
 
 ![image](https://user-images.githubusercontent.com/11634026/183403630-5ddd1e95-43ff-4c4d-874f-d5821211ace2.png)
 
+# Creación de una columna personalizada
+Las tres formas de crear una columna personalizada en Power BI son las siguientes:
+
+* Cree la columna en la consulta de origen al obtener los datos, por ejemplo, agregando el cálculo a una vista en una base de datos relacional.
+Usar el lenguaje SQL es una forma eficaz de crear una columna, ya que de este modo el origen de datos realizaría los cálculos automáticamente. En Power BI, la columna calculada aparecería como cualquier otra columna.
+
+* Cree una columna personalizada en Power Query.
+
+* Cree una columna calculada con DAX en Power BI Desktop.
+
+Las columnas calculadas se materializan en la extensión de archivo. pbix de Power BI, lo que significa que cada vez que se agrega una columna calculada, se aumenta el tamaño del archivo global. Tener demasiadas columnas calculadas ralentizará el rendimiento y hará que se alcance antes el tamaño máximo de archivo de Power BI.
+Cuando se crea una columna calculada mediante DAX, no es necesario actualizar el conjunto de datos para ver la nueva columna. En el resto de métodos, necesitaría una actualización para ver los cambios.
+La columna calculada DAX no se comprime tan bien como los otros métodos. Los demás tipos de columna se comprimen, lo que hace que el archivo. pbix sea más pequeño y el rendimiento normalmente sea mejor.
+Además, una manera de evitar el uso de una columna calculada es usar una de las funciones X, como SUMX, COUNTX, MINX.
+Estas funciones permiten crear medidas que son conscientes de los datos de filas individuales y calculan los totales en función de los totales de la fila. Estas funciones se denominan funciones de iterador porque, aunque se usan en medidas, recorren en iteración las filas individuales para realizar los cálculos. Una función X funcionará mejor y usará menos espacio en disco que una columna calculada.
+
 ![image](https://user-images.githubusercontent.com/11634026/183403647-eae08f7c-7ee1-4394-82f1-17d7f7eb14f5.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183403699-9240e136-2ec3-4bdb-b667-a958a3aa26e7.png)
