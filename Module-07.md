@@ -58,6 +58,20 @@ Cuando existen varios objetos visuales en la misma página del informe, todos el
 
 ![image](https://user-images.githubusercontent.com/11634026/183410333-3e368971-60ce-4c69-accf-ca814ac60457.png)
 
+## Uso de jerarquías
+Una jerarquía es una estructura en la que los grupos se clasifican uno encima de otro de acuerdo con un estado específico.
+En lo que respecta a las fechas, Power BI crea las jerarquías automáticamente. Al seleccionar la jerarquía en el panel Campos, se agregará la jerarquía de fechas al apartado Eje en el panel Visualizaciones y se creará un objeto visual en blanco listo para agregar campos adicionales. Los iconos de jerarquía se colocan encima del objeto visual.
+
+![image](https://user-images.githubusercontent.com/11634026/183972217-7be31ab4-73e3-4474-8644-9b85b35c89b6.png)
+
+Cuando agrega otro campo al objeto visual, este se convierte en un recurso útil y puede usar los iconos de jerarquía para navegar por la jerarquía.
+
+En la imagen, el campo Ventas brutas se ha agregado al objeto visual y puede ver los datos en el nivel más alto (año). Después, si selecciona el botón Expandir todo un nivel en la jerarquía, la jerarquía se amplía un nivel (trimestre). Si volviera a seleccionar ese botón, el objeto visual se actualizaría para mostrar el siguiente nivel inferior en la jerarquía (mes), y así sucesivamente.
+
+![image](https://user-images.githubusercontent.com/11634026/183972606-3c6161fe-b659-4abd-a591-bb8087be8b58.png)
+
+Otra opción de navegación es el botón Ir al siguiente nivel de la jerarquía. Después de seleccionar cualquiera de las opciones de jerarquía, seleccione el botón Resumir para retroceder a un nivel superior en la jerarquía.
+
 ![image](https://user-images.githubusercontent.com/11634026/183410357-2387dbc8-d2fc-4fd3-944c-9685186650b8.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183410400-fa2e4116-9504-4b71-8cfe-1acc08533d8f.png)
