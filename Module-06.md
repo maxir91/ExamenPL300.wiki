@@ -103,6 +103,13 @@ Entre las opciones de Power Query se incluyen las siguientes:
 
 Otros metadatos que debe tener en cuenta son la información sobre la totalidad del modelo de datos, como el tamaño de archivo y las frecuencias de actualización de los datos. Estos metadatos se pueden encontrar en el archivo de Power BI Desktop asociado (.pbix). Los datos que se cargan en Power BI Desktop se comprimen y almacenan en el disco mediante el motor de almacenamiento VertiPaq. El tamaño del modelo de datos tiene un impacto directo sobre su rendimiento; un modelo de datos de menor tamaño usa menos recursos (memoria) y aumenta la velocidad de las actualizaciones de datos, los cálculos y la representación de los objetos visuales en los informes.
 
+# Característica Fecha y hora automáticas
+Otro elemento que se debe tener en cuenta al optimizar el rendimiento es la opción Fecha y hora automáticas de Power BI Desktop. De forma predeterminada, esta característica está habilitada globalmente, lo que significa que Power BI Desktop crea automáticamente una tabla calculada oculta para cada columna de fecha, siempre que se cumplan determinadas condiciones. Las nuevas tablas ocultas se agregan a las que ya existen en el conjunto de datos.
+La opción Fecha y hora automáticas le permite trabajar con la inteligencia de tiempo al filtrar, agrupar y explorar los períodos de tiempo del calendario. Se recomienda mantener habilitada la opción Fecha y hora automáticas solo cuando se trabaje con períodos de tiempo de calendario y cuando tenga requisitos de modelo sencillos en lo que respecta al tiempo.
+Si el origen de datos ya define una tabla de dimensiones de fecha, se debe usar esa tabla para definir el tiempo de forma coherente dentro de la organización, y debe deshabilitar la opción Fecha y hora automáticas global. Deshabilitar esta opción puede reducir el tamaño del modelo de datos y la frecuencia de actualización.
+
+![image](https://user-images.githubusercontent.com/11634026/183858770-2cbf91a4-f3fe-48f8-8b76-182b8b522692.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183407823-68d476e3-2d03-4531-93eb-f31251dcfad4.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183407862-35e8f7f3-ca4c-4612-ac32-2efb6859d00f.png)
