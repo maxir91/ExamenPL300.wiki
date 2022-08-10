@@ -58,6 +58,8 @@ Es probable que tenga varias jerarquías en los datos, así que debe tener en cu
 
 ![image](https://user-images.githubusercontent.com/11634026/183410400-fa2e4116-9504-4b71-8cfe-1acc08533d8f.png)
 
+# Accesibilidad del informe
+
 ![image](https://user-images.githubusercontent.com/11634026/183410442-6c3edb4c-07de-4b63-94fe-c897321adae7.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183410472-caf48209-215a-4e8c-a65a-63051cb310ed.png)
@@ -65,8 +67,51 @@ Es probable que tenga varias jerarquías en los datos, así que debe tener en cu
 ![image](https://user-images.githubusercontent.com/11634026/183410598-8fa10418-9c4c-49fa-aefc-001b2e356281.png)
 
 # Enhance the Report
+El diseño de un informe que ofrezca una experiencia accesible beneficia a todos los usuarios del informe, ya que garantiza que este tenga un diseño eficaz y que use un formato y una combinación de colores o un tema coherentes.
+En general, cuando se usa Power BI con un lector de pantalla, se recomienda desactivar el modo de examen o exploración.
+Para mejorar el proceso de creación de informes con lectores de pantalla, hay un menú contextual disponible. El menú permite mover campos del cuadro hacia arriba o hacia abajo por la lista Campos. El menú también permite mover campos a otros cuadros, como Leyenda, Valor, Múltiplos pequeños e Informaciones sobre herramientas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410665-b769360c-6a7d-4f31-b1fb-d7e99698d873.png)
+
+## Estándares de accesibilidad
+Power BI está comprometido con los estándares de accesibilidad de las Directrices de accesibilidad a contenido web (WCAG).
+
+Las Directrices de accesibilidad a contenido web (WCAG) ayudan a que el contenido web sea accesible para personas con discapacidades. Estos son los principios clave de las directrices:
+
+* Perceptible: la información y los componentes de la interfaz de usuario se deben presentar a los usuarios en formas que puedan percibir.
+
+* Ejecutable: los componentes de la interfaz de usuario y la navegación deben ser ejecutables.
+
+* Comprensible: la información y el funcionamiento de la interfaz de usuario deben ser comprensibles.
+
+## Características de accesibilidad
+Las siguientes características de accesibilidad están integradas en Power BI Desktop, por lo que no es necesario realizar ninguna configuración en ese sentido:
+
+* Navegación mediante teclado
+
+* Compatibilidad con el lector de pantalla
+
+* Vista de colores en contraste alto
+
+* Modo de enfoque
+
+* Presentación de tabla de datos
+
+Entre las características de accesibilidad que es necesario configurar se incluyen:
+
+* Texto alternativo: Para adaptarse a los usuarios de informes que usan lectores de pantalla, puede usar texto alternativo para describir la apariencia y la función de los objetos (como un objeto visual, una forma, etc.) de la página del informe. El texto alternativo ayuda a que los usuarios entiendan lo que está intentando comunicar con esos objetos, aunque no puedan verlos.
+Si no quiere usar texto estático, puede usar medidas de Expresiones de análisis de datos (DAX) y formato condicional para crear texto alternativo dinámico. Luego, los lectores de pantalla llaman a valores específicos de los datos que un usuario del informe está viendo.
+
+* Orden de tabulación: Para ayudar a los usuarios de teclado a navegar por el informe en un orden que coincida con el modo en que lo harían los usuarios visuales, puede establecer el orden de tabulación.
+Para establecer el orden de tabulación, seleccione la pestaña Vista de la cinta y, luego el panel Selección. En el panel Selección que se muestra, use los botones de flecha para colocar los objetos en el orden correcto, o bien seleccione un objeto con el mouse y arrástrelo a la posición que quiera de la lista.
+
+* Títulos y etiquetas: Para ayudar a todos los usuarios, debe proporcionar títulos claros, concisos y descriptivos para los objetos visuales y las páginas del informe. Evite el uso de acrónimos o jerga que los nuevos usuarios o los usuarios externos de la organización no vayan a entender.
+
+![image](https://user-images.githubusercontent.com/11634026/183966579-5c8d40f4-528b-4d5f-92b6-55995b19f3c0.png)
+
+* Marcadores: Se recomienda evitar el uso de color (incluido el formato condicional de características) como única forma de transmitir información. En su lugar, puede usar marcadores para transmitir series diferentes. En el caso de los objetos visuales de línea, área y combinado, así como de los objetos visuales de dispersión y burbuja, puede activar los marcadores y usar una forma diferente para cada línea.
+
+* Temas: Para que los informes sean aún más accesibles, asegúrese de que haya suficiente contraste entre el texto y los colores de fondo; la relación de contraste debe ser de al menos 4,5:1.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410746-c5de0470-32b0-4e6f-9015-a8219ace86a4.png)
 
