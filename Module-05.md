@@ -4,6 +4,11 @@
 
 ![image](https://user-images.githubusercontent.com/11634026/183403577-60d4df49-fbfb-441b-852e-6b6470e4dd35.png)
 
+# Uso de medidas
+Las columnas calculadas son útiles cuando debe operar fila a fila.
+Por ejemplo, considere una situación en la que requiere una agregación que opere sobre todo el conjunto de datos y necesite las ventas totales de todas las filas. Además, quiere segmentar y desglosar los datos por otros criterios como ventas totales por año, empleado o producto.
+Para realizar estas tareas, usaría una medida.
+
 ![image](https://user-images.githubusercontent.com/11634026/183403630-5ddd1e95-43ff-4c4d-874f-d5821211ace2.png)
 
 # Creación de una columna personalizada
