@@ -74,7 +74,7 @@ Otra función DAX que le permite invalidar el comportamiento predeterminado es U
 
 La captura de pantalla anterior muestra una relación establecida entre las columnas  **Date (Fecha) y ** OrderDate (Fecha de pedido), tal como se muestra en la línea resaltada que conecta las dos. La línea continua entre las dos tablas indica que se trata de la relación activa, lo que significa que, de forma predeterminada, cualquier división en la tabla de fechas en la que se muestren las medidas de los datos de ventas estará a lo largo de la columna OrderDate (Fecha de pedido). Existe una relación discontinua entre las columnas Date (Fecha) y ShipDate (Fecha de envío), lo que indica que se trata de una relación inactiva. Esta relación nunca se usará a menos que se declare explícitamente en una medida.
 
-
+La captura de pantalla anterior muestra una relación establecida entre las columnas  **Date (Fecha) y **OrderDate (Fecha de pedido), tal como se muestra en la línea resaltada que conecta las dos. La línea continua entre las dos tablas indica que se trata de la relación activa, lo que significa que, de forma predeterminada, cualquier división en la tabla de fechas en la que se muestren las medidas de los datos de ventas estará a lo largo de la columna OrderDate (Fecha de pedido). Existe una relación discontinua entre las columnas Date (Fecha) y ShipDate (Fecha de envío), lo que indica que se trata de una relación inactiva. Esta relación nunca se usará a menos que se declare explícitamente en una medida.
 
 ![image](https://user-images.githubusercontent.com/11634026/183404025-07b0c57e-78cb-4319-894a-a4a77b47aa1f.png)
 
