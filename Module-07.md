@@ -59,6 +59,9 @@ Es probable que tenga varias jerarquías en los datos, así que debe tener en cu
 ![image](https://user-images.githubusercontent.com/11634026/183410400-fa2e4116-9504-4b71-8cfe-1acc08533d8f.png)
 
 # Accesibilidad del informe
+El diseño de un informe que ofrezca una experiencia accesible beneficia a todos los usuarios del informe, ya que garantiza que este tenga un diseño eficaz y que use un formato y una combinación de colores o un tema coherentes.
+En general, cuando se usa Power BI con un lector de pantalla, se recomienda desactivar el modo de examen o exploración.
+Para mejorar el proceso de creación de informes con lectores de pantalla, hay un menú contextual disponible. El menú permite mover campos del cuadro hacia arriba o hacia abajo por la lista Campos. El menú también permite mover campos a otros cuadros, como Leyenda, Valor, Múltiplos pequeños e Informaciones sobre herramientas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410442-6c3edb4c-07de-4b63-94fe-c897321adae7.png)
 
@@ -67,9 +70,6 @@ Es probable que tenga varias jerarquías en los datos, así que debe tener en cu
 ![image](https://user-images.githubusercontent.com/11634026/183410598-8fa10418-9c4c-49fa-aefc-001b2e356281.png)
 
 # Enhance the Report
-El diseño de un informe que ofrezca una experiencia accesible beneficia a todos los usuarios del informe, ya que garantiza que este tenga un diseño eficaz y que use un formato y una combinación de colores o un tema coherentes.
-En general, cuando se usa Power BI con un lector de pantalla, se recomienda desactivar el modo de examen o exploración.
-Para mejorar el proceso de creación de informes con lectores de pantalla, hay un menú contextual disponible. El menú permite mover campos del cuadro hacia arriba o hacia abajo por la lista Campos. El menú también permite mover campos a otros cuadros, como Leyenda, Valor, Múltiplos pequeños e Informaciones sobre herramientas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410665-b769360c-6a7d-4f31-b1fb-d7e99698d873.png)
 
