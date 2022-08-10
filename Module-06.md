@@ -40,4 +40,4 @@
 
 • DA-100 Optimize a model for performance in Power BI
 
-https://docs.microsoft.com/en-us/learn/modules/create-measures-dax-power-bi/
+https://docs.microsoft.com/en-us/learn/modules/optimize-model-power-bi/
