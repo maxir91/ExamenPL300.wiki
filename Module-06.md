@@ -255,9 +255,21 @@ Están disponibles las siguientes opciones de reducción de consulta:
 
 ![image](https://user-images.githubusercontent.com/11634026/183408370-0b1f89a2-b8e7-4268-aca3-2f997fb4a33f.png)
 
-#Create and Manage Aggregations
+# Create and Manage Aggregations
+Cuando se agregan datos, se resumen y se presentan con un detalle (nivel) más alto.
+El proceso de agregación reduce los tamaños de tabla en el modelo de datos, lo que le permite centrarse en los datos importantes y mejora el rendimiento de las consultas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183408526-1182c186-8483-4473-b34e-822bd9cc4042.png)
+
+La organización podría decidir usar agregaciones en sus modelos de datos por los motivos siguientes:
+
+* Si trabaja con una gran cantidad de datos (macrodatos), las agregaciones proporcionarán un mejor rendimiento de las consultas y le ayudarán a analizar y revelar las conclusiones de estos datos de gran tamaño. Los datos agregados se copian en caché y, por tanto, usan una fracción de los recursos necesarios para los datos detallados.
+
+* Si experimenta una actualización lenta, las agregaciones le ayudarán a acelerar el proceso de actualización. El tamaño de caché más pequeño reduce el tiempo de actualización, por lo que los datos llegan antes a los usuarios. En lugar de actualizar lo que podrían ser millones de filas, actualizaría una cantidad menor de datos.
+
+* Si tiene un modelo de datos de gran tamaño, las agregaciones pueden ayudarle a reducir y mantener su tamaño.
+
+* Si prevé que el modelo de datos va a aumentar de tamaño, puede usar agregaciones como paso proactivo hacia la revisión futura del modelo de datos, lo que reduce el potencial de incidencias de rendimiento y actualización, así como de problemas de consulta generales.
 
 ![image](https://user-images.githubusercontent.com/11634026/183408573-3f8142f8-55df-4661-9be3-99700618afdf.png)
 
