@@ -44,7 +44,11 @@ Es probable que tenga varias jerarquías en los datos, así que debe tener en cu
 
 ![image](https://user-images.githubusercontent.com/11634026/183410174-40b9cc3b-fd38-4673-86f9-0fa6fc10524d.png)
 
+# Adición de elementos de visualización a los informes
+
 ![image](https://user-images.githubusercontent.com/11634026/183410211-5ec44d9e-8114-43ee-b370-a8a3688ba05b.png)
+
+En Power BI Desktop, cada objeto visual se representa mediante un icono en el panel Visualizaciones. Entre los tipos de objetos visuales disponibles se incluyen gráficos, mapas, tarjetas, una tabla, una matriz y muchos más.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410252-f3f90e08-3bfc-417a-8d6e-97e81e8a469c.png)
 
