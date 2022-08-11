@@ -64,6 +64,11 @@ En la ventana que se muestra, se puede hacer lo siguiente:
 
 ![image](https://user-images.githubusercontent.com/11634026/184119510-d8c89e79-72f9-4d3a-99cf-546dd45917c7.png)
 
+## Creación de un informe paginado
+Para crear un informe, se debe agregar un objeto visual a la superficie de diseño, de manera similar a lo que se haría en Power BI Desktop. Seleccione la pestaña Insertar de la cinta de opciones situada en la parte superior a fin de ver las opciones para agregar un objeto visual.
+
+![image](https://user-images.githubusercontent.com/11634026/184119674-1cc6c496-28ef-4a1f-948f-6dd8ce0fc0c6.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183416071-590d1d80-138d-4e6c-bcc7-98daf18936c7.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183416092-df7f66e8-88e3-42b6-b788-9e9ca68377eb.png)
