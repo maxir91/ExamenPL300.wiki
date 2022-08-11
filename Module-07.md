@@ -569,6 +569,15 @@ Acciones:
 
 ![image](https://user-images.githubusercontent.com/11634026/183410974-7311f7e5-44a4-400d-8e9e-fa2059ccd77c.png)
 
+# Uso de indicadores clave de rendimiento
+Los indicadores clave de rendimiento (KPI) son excelentes para ayudarle a realizar el seguimiento del progreso hacia un objetivo específico en el tiempo. Para usar un KPI, se necesitan tres datos:
+
+* Una unidad de medida de la que se quiere realizar el seguimiento; por ejemplo, las ventas totales, el número de contrataciones de empleados, el número de préstamos o el de alumnos inscritos.
+
+* Un objetivo de la medida con el que se pueda comparar el progreso.
+
+* Una serie temporal; por ejemplo, diaria, mensual o anual.
+
 ![image](https://user-images.githubusercontent.com/11634026/183411001-9d118e56-8a71-4934-894b-6340c50c4221.png)
 
 # Publicación y exportación de informes
