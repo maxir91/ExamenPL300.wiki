@@ -218,6 +218,10 @@ La visualización de Preguntas y respuestas consta de los cuatro componentes pri
 
 En Power BI Desktop, cada objeto visual se representa mediante un icono en el panel Visualizaciones. Entre los tipos de objetos visuales disponibles se incluyen gráficos, mapas, tarjetas, una tabla, una matriz y muchos más.
 
+# Importación de un objeto visual personalizado
+Además de las visualizaciones integradas en Power BI Desktop, cientos de desarrolladores han creado una gran variedad de objetos visuales entre los que puede elegir. Si tiene en mente un objeto visual concreto, es probable que lo encuentre en Marketplace. Si no lo puede encontrar, Power BI le permite crear uno propio.
+Los objetos visuales personalizados que están disponibles en Microsoft AppSource son creados por Microsoft y asociados de Microsoft. Algunos de estos objetos visuales personalizados están certificados y otros no. El estado certificado significa que el objeto visual cumple los requisitos de código del equipo de Microsoft Power BI; el código del objeto visual se prueba para comprobar que no accede a recursos o servicios externos, y que sigue instrucciones y patrones de codificación seguros. El proceso de certificación es opcional, lo que significa que un objeto visual sin certificar no necesariamente carece de seguridad.
+
 ![image](https://user-images.githubusercontent.com/11634026/183410252-f3f90e08-3bfc-417a-8d6e-97e81e8a469c.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183410280-6e536d30-8c55-4bbd-9d11-bdeb3e9bc7fc.png)
