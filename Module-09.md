@@ -92,9 +92,39 @@ La referencia de parámetro comienza con el símbolo de arroba (@). Agregue el n
 
 ![image](https://user-images.githubusercontent.com/11634026/183416092-df7f66e8-88e3-42b6-b788-9e9ca68377eb.png)
 
-
+# Publicación del informe
+Para publicar el informe, seleccione Archivo > Guardar como y Servicio Power BI. El informe aparecerá ahora en el servicio Power BI.
 
 ![image](https://user-images.githubusercontent.com/11634026/183416132-b4e47a63-a791-4052-9737-98541522e6fb.png)
+
+### Procedimientos recomendados
+La creación de un informe está pensada para informar e impulsar la acción por parte del usuario del informe. No basta con crear un informe con información de ventas; el autor del informe siempre debe plantearse varias preguntas:
+
+* ¿Cuál es el propósito de este informe?
+
+* ¿Quién usa el informe?
+
+* ¿Cómo puedo ayudar a los usuarios a realizar un mejor trabajo?
+
+* ¿Cuál es la información más importante y cómo se puede resaltar?
+
+* ¿Es legible este informe?
+
+* ¿Los usuarios pueden cambiar los elementos que necesitan si cambian sus preguntas?
+
+* ¿Tengo objetos visuales que distraigan del mensaje principal del informe?
+
+* ¿Este informe se centra en un solo tema o solo en unos pocos?
+
+* ¿Se proporciona toda la información que el usuario espera ver en el informe?
+
+Los autores de informes deben plantearse las siguientes preguntas para probar el formato de entrega adecuado y asegurarse de que el informe se representa correctamente en ese formato:
+
+* ¿El usuario quiere que se le envíe el informe en un mensaje de correo electrónico?
+
+* ¿El usuario quiere el informe en un formato imprimible?
+
+* ¿El usuario lee el informe en un explorador web?
 
 ![image](https://user-images.githubusercontent.com/11634026/183416159-972286bd-ccc5-480a-9c7b-84dd426ef4cc.png)
 
