@@ -312,6 +312,18 @@ Acciones:
 
 ![image](https://user-images.githubusercontent.com/11634026/183411001-9d118e56-8a71-4934-894b-6340c50c4221.png)
 
+# Publicación y exportación de informes
+Cuando haya terminado de diseñar el informe, puede publicarlo en el área de trabajo del servicio Power BI. También hay opciones para exportarlo a Microsoft Excel.
+
+## Publicación de informes
+Al publicar un informe, Power BI Desktop empaqueta el informe y los datos (incluidas todas las visualizaciones, las consultas y las medidas personalizadas) y los carga en el servicio Power BI.
+Es posible que se le pida que guarde los cambios; en ese caso, seleccione Guardar y guarde el archivo de Power BI (.pbix).
+Puede que se le pida que inicie sesión en Power BI. En ese caso, escriba sus credenciales de inicio de sesión para continuar.
+En la ventana Publicar en Power BI, seleccione el destino en el que quiere publicar el informe.
+
+## Exportación de informes
+Power BI permite exportar datos visuales, informes y conjuntos de datos. Puede exportar a varios formatos distintos, como CSV, Excel y PDF.
+
 ![image](https://user-images.githubusercontent.com/11634026/183411037-5f42ca0e-013c-4a25-aa0e-9098d2b24709.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183411058-fb73444b-17fa-4d23-aafa-7f8e965c7d0e.png)
