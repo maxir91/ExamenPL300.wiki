@@ -62,9 +62,32 @@ Esta característica está disponible para quien tenga acceso al panel, no solo 
 
 ![image](https://user-images.githubusercontent.com/11634026/183414212-83064b59-2786-47bc-8f83-a5368b99541d.png)
 
-# Enhance a dashboard
+# Exploración de los datos mediante la formulación de preguntas
+
+## Característica Preguntas y respuestas
+
+La característica Preguntas y respuestas es una herramienta dentro de Power BI Desktop que permite formular preguntas en lenguaje natural sobre los datos.
+Para buscar la característica Preguntas y respuestas, vaya al panel en el servicio Power BI. En la cinta de opciones superior se encuentra el cuadro de búsqueda Pregunte algo sobre sus datos.
+
+![image](https://user-images.githubusercontent.com/11634026/184111481-55db2750-e4ae-4cbc-8944-a40428f5f0b7.png)
+
+Después de activar esta casilla, se le enrutará a la página siguiente.
+
+![image](https://user-images.githubusercontent.com/11634026/184111511-abec007e-1d6f-428b-ae98-fa7635b6bc7c.png)
+
+El objeto visual Preguntas y respuestas consta de tres elementos principales:
+
+* Cuadro de pregunta: en este elemento, el usuario puede escribir sus preguntas sobre los datos. Un ejemplo de una pregunta podría ser el siguiente: ¿Cuál ha sido el promedio del importe de venta por categoría? Al escribir esta pregunta se desencadenará el motor de análisis de lenguaje natural de Power BI para analizar y determinar los datos adecuados que se deben mostrar.
+
+* Iconos de sugerencias rellenados previamente: este elemento contiene iconos con sugerencias rellenadas previamente para las preguntas que el usuario puede plantearse preguntar. Cuando el usuario selecciona uno de estos iconos, se le mostrará el análisis. Por ejemplo, si selecciona el icono categoría de producto principal designada por las ventas de marzo, obtendrá el objeto visual siguiente que se convierte a partir del objeto visual Preguntas y respuestas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183414284-259c0ea1-8988-4afc-91ed-06da1b2172a6.png)
+
+Icono Anclar visualización: este icono se encuentra en la parte superior derecha del objeto visual, tal como se muestra en la imagen siguiente.
+
+![image](https://user-images.githubusercontent.com/11634026/184111634-d4627854-919f-4a41-b5fd-85e12b3176ea.png)
+
+
 
 ![image](https://user-images.githubusercontent.com/11634026/183414304-72dc5869-c880-4e9d-9b8d-636e83c8e669.png)
 
