@@ -71,6 +71,23 @@ Para crear un informe, se debe agregar un objeto visual a la superficie de dise�
 
 ![image](https://user-images.githubusercontent.com/11634026/183416071-590d1d80-138d-4e6c-bcc7-98daf18936c7.png)
 
+## Incorporación de parámetros
+Otro aspecto de la creación de un informe es agregar un parámetro. Los parámetros se pueden usar por distintos motivos, por ejemplo, cuando se quiere que el usuario escriba información que se muestre en un objeto visual del informe. El motivo más habitual para agregar un parámetro es que los datos que se recuperan del origen de datos se vean afectados.
+
+Para agregar un parámetro, haga clic con el botón derecho en Parámetros y seleccione Agregar parámetro.
+
+![image](https://user-images.githubusercontent.com/11634026/184119940-8ef1efbf-0321-4870-9f89-837b8d4a0ef9.png)
+
+En la pestaña General, asigne un nombre al parámetro, seleccione el tipo de datos y, después, elija el aviso que verá el usuario.
+
+![image](https://user-images.githubusercontent.com/11634026/184119967-53833718-ae49-4c61-a4a5-031ada5e3efe.png)
+
+Después de crear un parámetro, se puede usar para interactuar con el informe. Si vuelve al conjunto de datos, puede conectar ese parámetro con la consulta.
+
+![image](https://user-images.githubusercontent.com/11634026/184119991-b3d09eec-eb43-431b-b634-d4b87204b098.png)
+
+La referencia de parámetro comienza con el símbolo de arroba (@). Agregue el nombre del parámetro al texto de la consulta. Ahora, cuando se actualice el informe, los datos se extraerán del origen de datos según la cláusula WHERE y el valor del parámetro.
+
 ![image](https://user-images.githubusercontent.com/11634026/183416092-df7f66e8-88e3-42b6-b788-9e9ca68377eb.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183416132-b4e47a63-a791-4052-9737-98541522e6fb.png)
