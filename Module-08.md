@@ -31,7 +31,12 @@ Después de haber seleccionado el icono, aparecerá una ventana en la que se pue
 
 ![image](https://user-images.githubusercontent.com/11634026/184110068-402a5df9-c16a-4d18-906f-2bae2fde6159.png)
 
+# Incorporación de un tema de panel
+Hay una serie de temas disponibles para su uso en el servicio Power BI. Vaya a un panel, seleccione la flecha desplegable de edición y, luego, elija Tema del panel.
+
 ![image](https://user-images.githubusercontent.com/11634026/183413966-059e798b-caa8-48a6-8099-fc12c726cf5f.png)
+
+Puede elegir entre una serie de temas, como Claro (tema predeterminado), Oscuro, Apto para personas daltónicas y Personalizado, donde puede crear su propio tema. También puede cargar su propio tema JSON o descargar el tema actual.
 
 ![image](https://user-images.githubusercontent.com/11634026/183414010-e8239a70-d8b5-4463-a7dc-0db07be4b877.png)
 
