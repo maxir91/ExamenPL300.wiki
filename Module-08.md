@@ -111,9 +111,19 @@ Icono Anclar visualización: este icono se encuentra en la parte superior derech
 
 ![image](https://user-images.githubusercontent.com/11634026/184111634-d4627854-919f-4a41-b5fd-85e12b3176ea.png)
 
+# Configuración de la clasificación de datos
+Por ejemplo, considere que ha creado algunos paneles para el equipo de ventas en su organización. Quiere asegurarse de que los usuarios a los que se ha concedido acceso saben cómo se clasifican los datos de estos paneles. Su organización tiene varias formas de clasificar los datos, y quiere incorporar y personalizar la clasificación de datos de tal modo que los paneles tengan estas clasificaciones personalizadas. La clasificación de datos en el servicio Power BI permite completar esta tarea.
 
+## Configuración de la clasificación de datos en paneles
+La clasificación de datos es una característica que se puede activar y desactivar en función de las necesidades empresariales de su organización. Todos los paneles tienen como valor predeterminado un tipo de clasificación en concreto; sin embargo, el propietario del panel puede realizar cambios manualmente en la clasificación.
+
+Puede elegir entre las clasificaciones: Gran impacto, Bajo impacto e Impacto medio.
+
+Al abrir el panel, ahora lo marcará esta clasificación de datos nueva, tal como se muestra en la captura de pantalla siguiente.
 
 ![image](https://user-images.githubusercontent.com/11634026/183414304-72dc5869-c880-4e9d-9b8d-636e83c8e669.png)
+
+Ahora se ha agregado la clasificación de datos personalizada a los paneles y el equipo de ventas está satisfecho. La clasificación de datos es una característica importante porque permite agregar un nivel de seguridad a los paneles de Power BI. Además, dado que puede personalizarlos de cualquier manera que requiera la organización, también agrega una capa de personalización a los paneles.
 
 ![image](https://user-images.githubusercontent.com/11634026/183414331-0303bb90-dec8-41e1-94c0-6d418a566cba.png)
 
