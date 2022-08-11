@@ -261,6 +261,10 @@ Para ordenar un objeto visual, empiece por seleccionar el botón Más opciones�
 
 ![image](https://user-images.githubusercontent.com/11634026/183410864-d8087669-b876-4f79-ae0b-20b145fe405f.png)
 
+# Comentarios sobre los informes
+Al publicar el informe en el servicio web de Power BI, los consumidores del informe pueden agregar comentarios. Los comentarios pueden ser útiles para los aspectos personales o para iniciar una conversación sobre un elemento del informe con sus compañeros. 
+Los comentarios también están disponibles para los informes paginados, paneles y objetos visuales. Cualquier usuario con los permisos adecuados puede ver esos comentarios. Al agregar un comentario a un determinado objeto visual en lugar del informe en su totalidad, el contexto del comentario es más claro y actúa como un marcador personal.
+
 ![image](https://user-images.githubusercontent.com/11634026/183410899-a7e09598-d4b7-4289-a753-c116f7aedaaf.png)
 
 # Adición de botones, marcadores y selecciones
