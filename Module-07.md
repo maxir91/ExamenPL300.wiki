@@ -286,6 +286,30 @@ Si identifica los objetos visuales como el cuello de botella que ha provocado un
 
 ![image](https://user-images.githubusercontent.com/11634026/183410864-d8087669-b876-4f79-ae0b-20b145fe405f.png)
 
+# Optimización de los informes para su uso en dispositivos móviles
+Cuando termine de crear el informe para la vista web normal, puede realizar cambios con el fin de optimizarlo para su uso en teléfonos y tabletas.
+Para crear una versión del informe optimizada para dispositivos móviles, puede hacer lo siguiente:
+
+* Diseñar una vista para dispositivos móviles, donde puede arrastrar y colocar determinados objetos visuales en un lienzo que emula un teléfono.
+
+* Usar objetos visuales y segmentaciones que sean adecuados para su uso en pantallas pequeñas y dispositivos móviles.
+
+# Diseño de informes móviles
+Para diseñar una vista optimizada para dispositivos móviles de la página de un informe, primero abra la vista de diseño para móviles de esa página. En Power BI Desktop, abra una página específica del informe, seleccione la pestaña Vista y, luego, Diseño para móviles.
+
+![image](https://user-images.githubusercontent.com/11634026/184100721-8b48f7be-193d-4883-a7ab-c002d8dcbc5c.png)
+
+## Configuración de objetos visuales y segmentaciones para su uso en informes móviles
+De forma predeterminada, muchos objetos visuales de Power BI tienen un diseño dinámico, es decir, se adaptan dinámicamente para mostrar la mayor cantidad posible de datos e información, independientemente del tamaño de la pantalla. A medida que cambia el tamaño de un objeto visual, Power BI da prioridad a los datos y realiza pequeños cambios, como quitar el relleno o cambiar la posición de la leyenda, para que los datos permanezcan visibles. En lo que respecta a la configuración de objetos visuales para informes móviles, Power BI hace todo el trabajo. Aun así, si quiere desactivar este diseño dinámico, puede hacerlo en la sección General de la configuración del formato del objeto visual.
+
+En cuanto a las segmentaciones, las cuales permiten filtrar en el lienzo los datos del informe, puede que quiera modificar algunos valores para optimizarlos para su uso en dispositivos móviles. Vuelva al modo de creación de informes normal para editar la configuración de la segmentación y, luego, considere los siguientes puntos:
+
+* Decida si quiere permitir que los lectores de los informes seleccionen solo un elemento o varios.
+
+* Decida la orientación de la segmentación: vertical, horizontal o dinámica (las segmentaciones con un diseño dinámico deben ser horizontales). Si permite que la segmentación tenga un diseño dinámico, se mostrarán más o menos opciones a medida que cambien su tamaño y su forma. Si el tamaño de la segmentación se reduce mucho, se convertirá en un icono de filtro en la página del informe.
+
+![image](https://user-images.githubusercontent.com/11634026/184100890-1daaa1b2-adef-4022-a312-a59ef336bdfc.png)
+
 # Comentarios sobre los informes
 Al publicar el informe en el servicio web de Power BI, los consumidores del informe pueden agregar comentarios. Los comentarios pueden ser útiles para los aspectos personales o para iniciar una conversación sobre un elemento del informe con sus compañeros. 
 Los comentarios también están disponibles para los informes paginados, paneles y objetos visuales. Cualquier usuario con los permisos adecuados puede ver esos comentarios. Al agregar un comentario a un determinado objeto visual en lugar del informe en su totalidad, el contexto del comentario es más claro y actúa como un marcador personal.
