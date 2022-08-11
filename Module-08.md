@@ -63,7 +63,18 @@ Esta característica está disponible para quien tenga acceso al panel, no solo 
 
 Esta característica está disponible para quien tenga acceso al panel, no solo para el propietario. Por lo tanto, cuando el equipo de ventas comienza a configurar las alertas de datos, puede personalizarlas para que, quien use el informe, pueda tener su propio conjunto de alertas. Además, puede habilitar o deshabilitar la alerta mediante el conmutador de alternancia.
 
+# Anclaje de una página de informe activa a un panel
+El proceso de creación de informes y paneles es iterativo. A medida que los datos se actualizan constantemente y los requisitos empresariales cambian, se espera que los informes y paneles también cambien de dos formas: en los filtros o segmentaciones que se podrían tener y también en los elementos de informe, gráficos y tarjetas que se tienen. Por este motivo, es fundamental que Power BI admita este proceso iterativo. A través de la función innata de Power BI para anclar páginas de informe activa a un panel, puede asegurarse de que no está usando datos antiguos y que los objetos visuales de los paneles reflejan los cambios en directo.
+
+## Anclaje de una página activa
+Al anclar un objeto visual, se puede agregar a un panel nuevo o existente. Puede hacer lo mismo con los informes completos; al anclar una página de informe, todos los objetos visuales de dicho informe se anclan a un panel y también están activos, lo que significa que los cambios que realice en el informe se reflejarán inmediatamente en el panel al que haya anclado el informe.
+
+Después de seleccionar Anclar elemento activo, se le redirigirá a una ventana nueva donde puede ver el panel. En el panel, se pueden modificar los objetos visuales según sea necesario. Tenga en cuenta que todos los filtros y segmentaciones siguen funcionando y que los objetos visuales tienen los mismos datos que en el informe.
+
 ![image](https://user-images.githubusercontent.com/11634026/183414166-df510cc1-9105-443c-bafb-4170fd7899fc.png)
+
+Cualquier cambio que realice en el informe de vales se mostrará automáticamente en el panel cuando se actualice la página. En Power BI Desktop, se pueden realizar cambios en los objetos visuales o datos según sea necesario y, después, implementarlos en el archivo adecuado del área de trabajo, que actualizará el informe y también el panel de forma simultánea.
+Ahora ha obtenido información sobre cómo anclar objetos visuales como iconos individuales y como páginas de informe activas completas. Advertencia: Los paneles están diseñados para ser una colección de varios orígenes, no solo como un "panel de inicio" para los informes. Se recomienda anclar, sobre todo, en el nivel de icono y, si es necesario, también se puede anclar la página de informe completa.
 
 ![image](https://user-images.githubusercontent.com/11634026/183414212-83064b59-2786-47bc-8f83-a5368b99541d.png)
 
