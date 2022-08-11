@@ -1,6 +1,17 @@
 # Paginated Report Overview
 
+Los informes paginados permiten a los desarrolladores de informes crear artefactos de Power BI con requisitos de representación estrechamente controlados. Los informes paginados son ideales para crear facturas de ventas, recibos, pedidos de compra y datos tabulares.
+
 ![image](https://user-images.githubusercontent.com/11634026/183415876-6b978b54-0727-40d0-ab51-d545ad53caea.png)
+
+Los informes paginados proporcionan una vista de píxel perfecto de los datos. El término píxeles perfectos significa que se tiene control total sobre cómo se representa el informe. Si se quiere un pie de página en cada recibo de venta que se cree, la solución adecuada es un informe paginado.
+Los informes paginados de Power BI son descendientes de SQL Server Reporting Services (SSRS), que se presentó por primera vez en 2004. Los informes paginados de Power BI y SSRS tienen mucho en común.
+
+Además, puede usar los informes paginados si prevé imprimir el informe en papel o si quiere un recibo electrónico, un pedido de compra o una factura. Los informes paginados también representan muy bien los datos en formato de tabla. Puede tener criterios de ordenación personalizados, encabezados interactivos y direcciones URL en los resultados, lo que permite una integración sencilla con aplicaciones personalizadas.
+
+Los informes paginados de Power BI también pueden mostrar todos los datos en un único elemento de informe, como una tabla. Si tiene 25 000 registros y quiere que los informes se impriman en 100 páginas, puede hacerlo. Si quiere que cada tercer registro se imprima con un fondo rosa claro, también puede hacerlo.
+
+Los informes paginados de Power BI no se crean en Power BI Desktop, sino que se compilan mediante el Generador de informes de Power BI. Los informes paginados de Power BI son una característica de Power BI Premium.
 
 ![image](https://user-images.githubusercontent.com/11634026/183415942-ad756659-cdc3-4b1b-a602-3d3f11ead11c.png)
 
