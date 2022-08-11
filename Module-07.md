@@ -122,8 +122,6 @@ Es posible que quiera usar el formato condicional para resaltar o diferenciar lo
 
 ![image](https://user-images.githubusercontent.com/11634026/183410357-2387dbc8-d2fc-4fd3-944c-9685186650b8.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183410400-fa2e4116-9504-4b71-8cfe-1acc08533d8f.png)
-
 # Accesibilidad del informe
 El diseño de un informe que ofrezca una experiencia accesible beneficia a todos los usuarios del informe, ya que garantiza que este tenga un diseño eficaz y que use un formato y una combinación de colores o un tema coherentes.
 En general, cuando se usa Power BI con un lector de pantalla, se recomienda desactivar el modo de examen o exploración.
