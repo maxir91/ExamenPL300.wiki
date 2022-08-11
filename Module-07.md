@@ -82,7 +82,6 @@ Para habilitar los controles de interacción de los objetos visuales, seleccione
 El botón Editar interacciones se vuelve gris para mostrar que está habilitado, y los iconos Filtrar, Resaltar o Ninguno se agregan al resto de visualizaciones de la página del informe.
 El icono que se muestra en negrita es el que se está aplicando.
 
-
 # Obtención de detalles
 Puede usar la característica Obtener detalles  para crear una página en el informe que se centre en una entidad específica, como un producto, una categoría o una región. Después, puede acceder a esta página al obtener detalles de los objetos visuales relacionados que están en otras páginas del informe. La información que se muestra en la página de obtención de detalles será específica del elemento que seleccione en el objeto visual.
 
@@ -116,6 +115,10 @@ Una vez configurada la página de destino, vaya a la sección Obtención de deta
 Seleccione si quiere que la opción Mantener todos los filtros esté activada o desactivada para el objeto visual. Si no quiere que los filtros aplicados al objeto visual de origen se pasen al objeto visual de destino, desactive la opción.
 
 De manera similar a que cuando crea una página de obtención de detalles para un único informe, Power BI Desktop agrega automáticamente un botón Atrás a la página de obtención de detalles de destino. A pesar de ello, en este caso, debe eliminar el botón Atrás porque solo funciona para la navegación dentro de un informe.
+
+# Configuración del formato condicional
+El formato condicional en Power BI Desktop permite especificar colores de celda personalizados (incluidos degradados de color) basados en valores de campo. También puede usar el formato condicional para representar valores de celda con barras de datos, iconos de KPI o vínculos web activos.
+Es posible que quiera usar el formato condicional para resaltar o diferenciar los datos que se muestran en el objeto visual. Este enfoque le ayudará a usted y a otros usuarios a ver fácilmente información clave de los datos.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410357-2387dbc8-d2fc-4fd3-944c-9685186650b8.png)
 
