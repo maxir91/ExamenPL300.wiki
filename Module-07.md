@@ -72,6 +72,51 @@ En la imagen, el campo Ventas brutas se ha agregado al objeto visual y puede ver
 
 Otra opción de navegación es el botón Ir al siguiente nivel de la jerarquía. Después de seleccionar cualquiera de las opciones de jerarquía, seleccione el botón Resumir para retroceder a un nivel superior en la jerarquía.
 
+# Edición de interacciones
+Puede usar controles de interacción de los objetos visuales para personalizar el impacto de las visualizaciones en la página del informe, en otras palabras, para filtrarlas y resaltarlas.
+Por ejemplo, al seleccionar un elemento de un objeto visual, los otros objetos visuales se actualizan para mostrar los datos de ese elemento; pueden resaltar o filtrar los datos seleccionados. Puede evitar que esto suceda o cambiar una acción de resaltado a una acción de filtrado y viceversa. Por lo tanto, tiene la capacidad de determinar qué datos se muestran para una selección específica que ha realizado.
+Para habilitar los controles de interacción de los objetos visuales, seleccione una visualización, vaya a la pestaña Formato de la cinta de opciones y seleccione Editar interacciones.
+
+![image](https://user-images.githubusercontent.com/11634026/184092395-eafbb858-4230-47ab-858f-eb458c362dd2.png)
+
+El botón Editar interacciones se vuelve gris para mostrar que está habilitado, y los iconos Filtrar, Resaltar o Ninguno se agregan al resto de visualizaciones de la página del informe.
+El icono que se muestra en negrita es el que se está aplicando.
+
+
+# Obtención de detalles
+Puede usar la característica Obtener detalles  para crear una página en el informe que se centre en una entidad específica, como un producto, una categoría o una región. Después, puede acceder a esta página al obtener detalles de los objetos visuales relacionados que están en otras páginas del informe. La información que se muestra en la página de obtención de detalles será específica del elemento que seleccione en el objeto visual.
+
+En este ejemplo, creará una página de obtención de detalles para la entidad Categoría del producto. Para empezar, cree una página en el informe y cambie su nombre a Página de detalles. En esa página, agregue un objeto visual para la entidad para la que quiere proporcionar la obtención de detalles (una tabla que muestra los datos de los campos Categoría, Subcategoría, País, Ventas brutas y Ventas netas).
+
+![image](https://user-images.githubusercontent.com/11634026/184092865-72f7d5b3-bd9b-4f65-a7e5-2e508c82b1ba.png)
+
+Después, desde la sección Valores del panel Visualizaciones, arrastre el campo (Nombre de la categoría) para el que quiere habilitar la obtención de detalles al apartado de filtros Obtener detalles.
+
+![image](https://user-images.githubusercontent.com/11634026/184092894-cd398caf-1511-442f-b197-94b479b923e9.png)
+
+Asegúrese de que la opción Mantener todos los filtros esté activada de modo que se apliquen los mismos filtros en la página Detalles al obtener detalles de un objeto visual.
+
+Power BI Desktop crea automáticamente un objeto visual de botón Atrás en la página. Este botón se crea con fines de navegación para que los usuarios del informe puedan volver a la página del informe en la que se encontraban.
+
+![image](https://user-images.githubusercontent.com/11634026/184092958-765ec471-b016-40d3-973c-543302733a16.png)
+
+## Obtención de detalles de varios informes
+La característica Obtención de detalles de varios informes permite pasar contextualmente de un informe a otro en la misma área de trabajo o aplicación del servicio Power BI. Esta característica permite conectar dos o más informes que tienen contenido relacionado. También puede pasar contexto de filtro junto con esa conexión entre informes.
+
+Para habilitar la característica Obtención de detalles de varios informes, primero debe validar los modelos de datos para los informes de origen y de destino. Aunque no es necesario que los esquemas de cada informe sean los mismos, ambos modelos de datos deben contener los campos que quiere pasar. Además, los nombres de los campos y los nombres de las tablas a las que pertenecen tienen que ser idénticos. Las cadenas deben coincidir, y distinguen mayúsculas de minúsculas. Si no son idénticas, debe actualizar el nombre del campo o de la tabla en el modelo subyacente.
+
+Una vez validados los modelos de datos, debe habilitar la característica Obtención de detalles de varios informes en Power BI Desktop. Vaya a Archivo > Opciones y configuración > Opciones, desplácese hacia abajo en las opciones de Archivo actual y seleccione Configuración de informes. En la sección Obtención de detalles de varios informes, active la casilla Permitir a los objetos visuales de este informe utilizar los destinos de obtención de detalles de otros informes y seleccione Aceptar.
+
+![image](https://user-images.githubusercontent.com/11634026/184093560-6d054f82-6bf8-43c7-a2b7-adb888d2b8df.png)
+
+Una vez configurada la página de destino, vaya a la sección Obtención de detalles del panel Visualizaciones y establezca la opción Entre varios informes como activada. Después, arrastre los campos que quiera usar como destino de la obtención de detalles al apartado de filtros Obtener detalles. Para cada campo, seleccione si quiere permitir la obtención de detalles cuando el campo se usa como una categoría, o bien cuando se resume como una medida.
+
+![image](https://user-images.githubusercontent.com/11634026/184093639-f3e3ddc1-e7df-491d-b5f0-ac0844503e5c.png)
+
+Seleccione si quiere que la opción Mantener todos los filtros esté activada o desactivada para el objeto visual. Si no quiere que los filtros aplicados al objeto visual de origen se pasen al objeto visual de destino, desactive la opción.
+
+De manera similar a que cuando crea una página de obtención de detalles para un único informe, Power BI Desktop agrega automáticamente un botón Atrás a la página de obtención de detalles de destino. A pesar de ello, en este caso, debe eliminar el botón Atrás porque solo funciona para la navegación dentro de un informe.
+
 ![image](https://user-images.githubusercontent.com/11634026/183410357-2387dbc8-d2fc-4fd3-944c-9685186650b8.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183410400-fa2e4116-9504-4b71-8cfe-1acc08533d8f.png)
