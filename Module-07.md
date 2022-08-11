@@ -214,9 +214,6 @@ La visualización de Preguntas y respuestas consta de los cuatro componentes pri
 
 # Adición de elementos de visualización a los informes
 
-![image](https://user-images.githubusercontent.com/11634026/184102763-677ab96d-93e3-4d40-ac6e-4ffce5b75701.png)
-
-
 ![image](https://user-images.githubusercontent.com/11634026/183410211-5ec44d9e-8114-43ee-b370-a8a3688ba05b.png)
 
 En Power BI Desktop, cada objeto visual se representa mediante un icono en el panel Visualizaciones. Entre los tipos de objetos visuales disponibles se incluyen gráficos, mapas, tarjetas, una tabla, una matriz y muchos más.
