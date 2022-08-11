@@ -38,6 +38,9 @@ Hay una serie de temas disponibles para su uso en el servicio Power BI. Vaya a u
 
 Puede elegir entre una serie de temas, como Claro (tema predeterminado), Oscuro, Apto para personas daltónicas y Personalizado, donde puede crear su propio tema. También puede cargar su propio tema JSON o descargar el tema actual.
 
+# Establecimiento de la vista para dispositivos móviles
+Como alternativa, también puede optimizar los paneles en la vista para dispositivos móviles en el servicio Power BI. Para ver un panel en la vista para dispositivos móviles, seleccione la flecha desplegable de edición y elija Diseño para móviles, tal y como se muestra en el siguiente panel Sales.
+
 ![image](https://user-images.githubusercontent.com/11634026/183414010-e8239a70-d8b5-4463-a7dc-0db07be4b877.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183414040-fffd07a7-a1d6-4b4a-a2ee-a0343af933b5.png)
