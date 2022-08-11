@@ -49,6 +49,15 @@ Después de cargar los informes en el servicio Power BI y de anclar los objetos 
 
 ![image](https://user-images.githubusercontent.com/11634026/183414136-1f641998-0d93-4d84-91c0-7e6c63745d3c.png)
 
+En la ventana resultante, seleccione Agregar regla de alertas, lo cual agregará una alerta nueva. Asegúrese de que el conmutador de alternancia Activo esté Activado, asigne un nombre a la alerta (en este caso, use el nombre Alerta para el total de vales) y, después, establezca la condición. Llegados a este punto, puede elegir el umbral para el que quiere crear la alerta, que incluye las opciones Por encima o Por debajo de un umbral específico.
+Luego, seleccione con qué frecuencia quiere que se envíen las alertas. Estas alertas se enviarán directamente al Centro de notificaciones en Power BI, pero también se pueden configurar los mensajes de correo electrónico para que se le envíen si se cruza el umbral.
+
+![image](https://user-images.githubusercontent.com/11634026/184110742-6e84201c-9495-4122-a618-9bab9fc80815.png)
+
+Esta característica está disponible para quien tenga acceso al panel, no solo para el propietario. Por lo tanto, cuando el equipo de ventas comienza a configurar las alertas de datos, puede personalizarlas para que, quien use el informe, pueda tener su propio conjunto de alertas. Además, puede habilitar o deshabilitar la alerta mediante el conmutador de alternancia.
+
+Esta característica está disponible para quien tenga acceso al panel, no solo para el propietario. Por lo tanto, cuando el equipo de ventas comienza a configurar las alertas de datos, puede personalizarlas para que, quien use el informe, pueda tener su propio conjunto de alertas. Además, puede habilitar o deshabilitar la alerta mediante el conmutador de alternancia.
+
 ![image](https://user-images.githubusercontent.com/11634026/183414166-df510cc1-9105-443c-bafb-4170fd7899fc.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183414212-83064b59-2786-47bc-8f83-a5368b99541d.png)
