@@ -222,7 +222,28 @@ En Power BI Desktop, cada objeto visual se representa mediante un icono en el pa
 
 ![image](https://user-images.githubusercontent.com/11634026/183410280-6e536d30-8c55-4bbd-9d11-bdeb3e9bc7fc.png)
 
+# Formato y configuración de visualizaciones
+Power BI Desktop ofrece diversas opciones para personalizar el aspecto de las visualizaciones seleccionadas, como los colores y el formato del texto que contienen. Debe dedicar tiempo a explorar las opciones para determinar qué impacto tienen en un objeto visual.
+
 ![image](https://user-images.githubusercontent.com/11634026/183410308-13183cc2-472d-4b56-92ab-0331ec20dd1a.png)
+
+Las opciones de formato disponibles dependerán del tipo de visualización que haya seleccionado.
+Entre las opciones de formato comunes se incluyen Título, Fondo y Borde.
+
+En la sección Título puede agregar un título al objeto visual, si no tiene uno, o bien editarlo, si ya tiene uno. El objetivo del título es describir con claridad qué datos se presentan en el objeto visual. Para dar formato al título puede cambiar el texto, el tamaño del texto, la fuente, el color, el fondo y la alineación. En la sección siguiente se muestra un ejemplo de personalización de un título.
+
+En la sección Fondo puede establecer cualquier color o imagen como fondo para el objeto visual. Si piensa usar una imagen como fondo, intente seleccionar una que no tenga líneas o formas que dificulten la lectura de los datos para el usuario. Es mejor mantener un fondo blanco para que los datos presentados se puedan ver con claridad. En la sección siguiente se muestra un ejemplo de personalización de un fondo.
+
+En la sección Borde, puede establecer un borde alrededor del objeto visual para aislarlo de otros elementos del lienzo, lo que facilita la lectura y comprensión de los datos para el usuario. Puede cambiar el color del borde y el radio para que sean coherentes con la combinación de colores.
+
+# Información sobre herramientas
+El uso de la información sobre herramientas es una forma inteligente de proporcionar más información contextual y detalles a los puntos de datos de un objeto visual. Al agregar un objeto visual, la información sobre herramientas predeterminada muestra el valor y la categoría del punto de datos, pero puede personalizar esta información para que se adapte a sus necesidades. Por ejemplo, es posible que quiera proporcionar a los usuarios del informe información y contexto adicionales, o bien especificar más puntos de datos que quiera que los usuarios vean al mantener el mouse sobre el objeto visual.
+
+![image](https://user-images.githubusercontent.com/11634026/184105512-b9f0415e-2883-423f-95bf-5a1aed0870b7.png)
+
+Otra forma de usar la información sobre herramientas es para mostrar información gráfica. (ToolTips)
+
+![image](https://user-images.githubusercontent.com/11634026/184105638-32063f84-7a2e-43ab-8473-d474c12b31a6.png)
 
 # Uso de interacciones básicas
 En Power BI Desktop, los informes son dinámicos. Al hacer una selección en un solo objeto visual del informe, otros objetos visuales podrían cambiar para reflejar esa selección. Del mismo modo, si hay jerarquías en los datos, puede moverse hacia arriba y hacia abajo en la jerarquía para ver los datos en diferentes niveles.
