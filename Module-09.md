@@ -17,7 +17,14 @@ Los informes paginados de Power BI no se crean en Power BI Desktop, sino que se 
 
 # Creating Paginated Reports
 
+## Obtención de datos
+
 ![image](https://user-images.githubusercontent.com/11634026/183416041-a39659ce-0c05-4ca0-a9cb-9e84f6402702.png)
+
+El primer paso en la creación de un informe consiste en obtener datos de un origen de datos. Aunque es posible que este proceso parezca similar a la obtención de datos en Power BI, es diferente. Los informes paginados de Power BI no utilizan Power Query al conectarse a los orígenes de datos.
+La obtención de datos en un informe paginado de Power BI no implica pasos de limpieza de datos. De hecho, los datos no se almacenan en un conjunto de datos de informe paginado de Power BI. Cuando se actualizan los datos en el informe, se recuperan del origen de datos en un formato sin modificar, según la consulta que se ha usado para recuperarlos.
+Se pueden recopilar datos de varios orígenes de datos, como Microsoft Excel, Oracle, SQL Server y muchos más. Sin embargo, una vez recopilados, los distintos orígenes de datos no se pueden combinar en un único modelo de datos. Cada origen debe usarse para un propósito diferente. 
+Los informes paginados de Power BI pueden utilizar un conjunto de datos del servicio Power BI. Estos conjuntos de datos han usado Power Query para limpiar y modificar los datos. La diferencia está en que este trabajo se ha realizado en Power BI Desktop o SQL Server Data Tools antes de usar el Generador de informes de Power BI, que no dispone de esa herramienta en la interfaz de usuario.
 
 ![image](https://user-images.githubusercontent.com/11634026/183416071-590d1d80-138d-4e6c-bcc7-98daf18936c7.png)
 
