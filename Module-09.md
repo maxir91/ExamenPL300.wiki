@@ -26,6 +26,44 @@ La obtención de datos en un informe paginado de Power BI no implica pasos de li
 Se pueden recopilar datos de varios orígenes de datos, como Microsoft Excel, Oracle, SQL Server y muchos más. Sin embargo, una vez recopilados, los distintos orígenes de datos no se pueden combinar en un único modelo de datos. Cada origen debe usarse para un propósito diferente. 
 Los informes paginados de Power BI pueden utilizar un conjunto de datos del servicio Power BI. Estos conjuntos de datos han usado Power Query para limpiar y modificar los datos. La diferencia está en que este trabajo se ha realizado en Power BI Desktop o SQL Server Data Tools antes de usar el Generador de informes de Power BI, que no dispone de esa herramienta en la interfaz de usuario.
 
+### Creación y configuración de un origen de datos
+Para recuperar datos, abra el Generador de informes de Power BI. En la pantalla Introducción, seleccione Nuevo informe.
+Haga clic con el botón derecho en la carpeta Orígenes de datos y seleccione Agregar origen de datos.
+
+![image](https://user-images.githubusercontent.com/11634026/184119269-1bdd53e1-7fc6-4f25-9913-9172eda6b643.png)
+
+En la pestaña General, asigne un nombre al origen de datos.
+
+Después de asignarle un nombre, seleccione la cadena de conexión correcta seleccionando el botón Compilar.
+
+![image](https://user-images.githubusercontent.com/11634026/184119308-2fcbefdb-5f47-41f0-bc87-a288baadaa4b.png)
+
+Una vez que haya seleccionado Compilar, aparecerá la pantalla Propiedades de conexión. Las propiedades de esta pantalla serán únicas para cada origen de datos. En la ilustración siguiente se muestra un ejemplo de lo que puede ver en la pantalla. En la ilustración se muestran las propiedades de una conexión SQL Server que el autor del informe escribirá:
+
+1) Nombre del servidor
+
+2) Nombre de la base de datos
+
+3) Botón para probar la conexión
+
+4) Seleccione Aceptar para continuar.
+
+![image](https://user-images.githubusercontent.com/11634026/184119383-58db5dba-42c1-456e-aefe-e799fe7190c1.png)
+
+### Creación y configuración de un conjunto de datos
+Un origen de datos es la información de conexión a un recurso determinado, como SQL Server. Un conjunto de datos es la información guardada de la consulta en el origen de datos, no los datos. Los datos siempre residen en su ubicación original.
+Haga clic con el botón derecho en Conjuntos de datos, en la ventana Vista de informe, y seleccione Agregar conjunto de datos. Asegúrese de que está seleccionado el origen de datos correcto. Esta acción ejecutará la consulta en el origen de datos correcto.
+
+En la ventana que se muestra, se puede hacer lo siguiente:
+
+1) Asignar un nombre a la consulta.
+
+2) Elegir si se quiere utilizar un comando de texto o un procedimiento almacenado.
+
+3) Escribir una consulta en el cuadro de texto.
+
+![image](https://user-images.githubusercontent.com/11634026/184119510-d8c89e79-72f9-4d3a-99cf-546dd45917c7.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183416071-590d1d80-138d-4e6c-bcc7-98daf18936c7.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183416092-df7f66e8-88e3-42b6-b788-9e9ca68377eb.png)
