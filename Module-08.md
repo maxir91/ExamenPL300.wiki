@@ -20,6 +20,17 @@ Paneles de Power BI es una característica que solo se incluye en el servicio Po
 
 Los paneles permiten a los usuarios anclar objetos visuales de diferentes informes y conjuntos de datos en un solo lienzo, lo que facilita la agrupación de lo que se considera importante para el usuario. Por otro lado, los informes se centran más en poder visualizar y aplicar transformaciones a un único conjunto de datos. Considere los paneles como el paso siguiente que quiere realizar después de crear los informes en Power BI Desktop.
 
+# Anclaje de un icono a un panel
+Se han cargado los informes en el servicio Power BI y ahora está viendo el informe en el servicio Power BI. ¿Cómo se crea un panel? Se puede anclar una página de informe completa o iconos individuales. Ambas opciones se tratarán más adelante.
+
+El proceso de anclaje extrae los objetos visuales del informe y los "ancla" a un panel para facilitar su visualización. Cuando haga cambios en los objetos visuales del informe y, luego, vuelva a realizar la publicación en el servicio Power BI, los cambios se reflejarán en el panel.
+
+![image](https://user-images.githubusercontent.com/11634026/184110029-361e6ac6-e0de-4caf-875a-efb377c71bd8.png)
+
+Después de haber seleccionado el icono, aparecerá una ventana en la que se puede optar por anclar este código visual a un panel nuevo o a uno existente.
+
+![image](https://user-images.githubusercontent.com/11634026/184110068-402a5df9-c16a-4d18-906f-2bae2fde6159.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183413966-059e798b-caa8-48a6-8099-fc12c726cf5f.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183414010-e8239a70-d8b5-4463-a7dc-0db07be4b877.png)
