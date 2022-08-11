@@ -43,8 +43,16 @@ Puede elegir entre una serie de temas, como Claro (tema predeterminado), Oscuro,
 ![image](https://user-images.githubusercontent.com/11634026/183414040-fffd07a7-a1d6-4b4a-a2ee-a0343af933b5.png)
 
 # Real-time Dashboards
+Los datos de streaming pueden proceder de una serie de orígenes, entre los que se incluyen redes sociales, sensores de fábrica, métricas de uso del servicio y otros orígenes que contienen una transmisión constante de puntos de datos.
+Los datos que proceden de un conjunto de datos de streaming no se almacenan en un modelo de datos de Power BI, sino que lo hacen en una caché temporal. Por consiguiente, no se pueden modelar los datos con este tipo de conjunto de datos. La única manera de visualizar los datos de un origen de datos de streaming es crear un icono directamente en un panel y usar un origen de datos de streaming personalizado. Estos iconos están optimizados para mostrar los datos rápidamente y, dado que no existe ninguna base de datos de la que extraer los datos, estos tipos de iconos tienen una latencia baja y son más adecuados para los datos que no necesitan transformaciones adicionales, como la temperatura o la humedad.
 
 ![image](https://user-images.githubusercontent.com/11634026/183414117-dc282454-834e-4cea-b9f0-2b5a505a25c2.png)
+
+## Visualización de datos en tiempo real en Power BI
+Para visualizar los datos de streaming, debe crear un icono nuevo directamente en un panel nuevo o existente.
+Para completar esta tarea, vaya a y abra un panel existente, seleccione la flecha desplegable de edición y, luego, Agregar icono. Aparecerá la ventana siguiente, en la que se puede seleccionar Conjuntos de datos de streaming personalizados en Datos en tiempo real.
+
+![image](https://user-images.githubusercontent.com/11634026/184113936-c0be3176-81e3-4895-9f0e-8b515437ffbf.png)
 
 # Configuración de alertas de datos
 La configuración de alertas de datos es un proceso sencillo de completar en un panel en Power BI. Las alertas de datos se pueden usar para notificarle a usted o a un usuario que un punto de datos específico está por encima, por debajo o en un umbral específico que puede establecer. Estas alertas son características que solo están disponibles en el servicio Power BI y están disponibles en elementos de informe como, por ejemplo, objetos visuales de KPI, medidores y tarjetas.
