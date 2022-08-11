@@ -41,6 +41,12 @@ Después de haber seleccionado el icono, aparecerá una ventana en la que se pue
 
 ![image](https://user-images.githubusercontent.com/11634026/183414117-dc282454-834e-4cea-b9f0-2b5a505a25c2.png)
 
+# Configuración de alertas de datos
+La configuración de alertas de datos es un proceso sencillo de completar en un panel en Power BI. Las alertas de datos se pueden usar para notificarle a usted o a un usuario que un punto de datos específico está por encima, por debajo o en un umbral específico que puede establecer. Estas alertas son características que solo están disponibles en el servicio Power BI y están disponibles en elementos de informe como, por ejemplo, objetos visuales de KPI, medidores y tarjetas.
+
+## Configuración de alertas
+Después de cargar los informes en el servicio Power BI y de anclar los objetos visuales elegidos a un panel, seleccione los puntos suspensivos (...) en la esquina del icono para el que quiere establecer una alerta y, después, elija Administrar alertas.
+
 ![image](https://user-images.githubusercontent.com/11634026/183414136-1f641998-0d93-4d84-91c0-7e6c63745d3c.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183414166-df510cc1-9105-443c-bafb-4170fd7899fc.png)
