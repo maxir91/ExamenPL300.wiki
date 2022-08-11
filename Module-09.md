@@ -88,7 +88,11 @@ Después de crear un parámetro, se puede usar para interactuar con el informe. 
 
 La referencia de parámetro comienza con el símbolo de arroba (@). Agregue el nombre del parámetro al texto de la consulta. Ahora, cuando se actualice el informe, los datos se extraerán del origen de datos según la cláusula WHERE y el valor del parámetro.
 
+## Trabajo con gráficos en el informe
+
 ![image](https://user-images.githubusercontent.com/11634026/183416092-df7f66e8-88e3-42b6-b788-9e9ca68377eb.png)
+
+
 
 ![image](https://user-images.githubusercontent.com/11634026/183416132-b4e47a63-a791-4052-9737-98541522e6fb.png)
 
