@@ -72,8 +72,6 @@ Para realizar un análisis de serie temporal en Power BI, debe usar un tipo de v
 
 Además del intervalo de objetos visuales personalizados de serie temporal, Microsoft AppSource tiene un objeto visual personalizado de animación denominado Eje de reproducción que funciona como una segmentación dinámica y es una manera atractiva de mostrar tendencias y patrones temporales en los datos, sin interacción del usuario.
 
-![image](https://user-images.githubusercontent.com/11634026/184315753-ae9fa616-4ad4-41a9-8e78-60d7c623f866.png)
-
 ![image](https://user-images.githubusercontent.com/11634026/183416908-84927d1f-2b6c-4649-b913-e142f3b4c29b.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183416955-9a7ccddc-a7b1-4a50-8e1d-a0f2d438c769.png)
