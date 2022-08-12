@@ -64,6 +64,16 @@ CALCULATE
         )
 )
 
+# Realización de análisis de series temporales
+El análisis de series temporales implica el análisis de una serie de datos en orden temporal, la identificación de información y tendencias significativas, y la realización de predicciones. El resultado del análisis de series temporales son los mejores datos que se pueden usar en actividades de previsión.
+A menudo, el análisis de series temporales implica el uso de objetos visuales como gráficos de Gantt, la planeación de proyectos y conjuntos de datos de movimiento de acciones. En Power BI, puede usar objetos visuales para ver el progreso de los datos en el tiempo, lo que a su vez permite realizar observaciones, como si se ha producido algún evento importante que haya interrumpido los datos.
+
+Para realizar un análisis de serie temporal en Power BI, debe usar un tipo de visualización adecuado para mostrar tendencias y cambios en el tiempo, como los gráficos de líneas, de área o de dispersión. También puede importar un objeto visual personalizado de serie temporal en Power BI Desktop desde Microsoft AppSource. En el ejemplo siguiente se usa un gráfico de dispersión estándar.
+
+Además del intervalo de objetos visuales personalizados de serie temporal, Microsoft AppSource tiene un objeto visual personalizado de animación denominado Eje de reproducción que funciona como una segmentación dinámica y es una manera atractiva de mostrar tendencias y patrones temporales en los datos, sin interacción del usuario.
+
+![image](https://user-images.githubusercontent.com/11634026/184315753-ae9fa616-4ad4-41a9-8e78-60d7c623f866.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183416908-84927d1f-2b6c-4649-b913-e142f3b4c29b.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183416955-9a7ccddc-a7b1-4a50-8e1d-a0f2d438c769.png)
