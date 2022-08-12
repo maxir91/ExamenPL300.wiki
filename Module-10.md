@@ -87,6 +87,9 @@ En el ejemplo, se selecciona la opción Explicación del aumento y se muestra un
 
 ![image](https://user-images.githubusercontent.com/11634026/184316161-7db56a8e-cdd2-4af5-b801-3f250dd2b814.png)
 
+## Uso de objetos visuales personalizados de análisis avanzado
+Además de las visualizaciones integradas que se ven en Power BI Desktop, Microsoft AppSource ofrece una amplia biblioteca de objetos visuales personalizados que se pueden importar a Power BI Desktop.
+
 ![image](https://user-images.githubusercontent.com/11634026/183416986-0ddea08b-78f3-4115-adcd-93c8f4a2abc0.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183417042-099b27a9-afd3-4d3d-908f-27e92ebf02eb.png)
