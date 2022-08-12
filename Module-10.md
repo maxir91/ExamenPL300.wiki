@@ -102,10 +102,10 @@ Para obtener conclusiones rápidas sobre el conjunto de datos, abra el servicio 
 
 ![image](https://user-images.githubusercontent.com/11634026/184317691-1b47bb63-f21d-4006-98cc-28ce0396dba4.png)
 
+![image](https://user-images.githubusercontent.com/11634026/183417042-099b27a9-afd3-4d3d-908f-27e92ebf02eb.png)
+
 ## Adición de una tarjeta de resultados de Conclusiones rápidas a un panel
 Si ve una tarjeta de conclusiones especialmente interesante, puede agregarla al panel. En la página Conclusiones rápidas, mantenga el puntero sobre la tarjeta y, después, seleccione el icono de anclaje.
-
-![image](https://user-images.githubusercontent.com/11634026/183417042-099b27a9-afd3-4d3d-908f-27e92ebf02eb.png)
 
 # Agrupación y discretización de datos para el análisis
 Al crear objetos visuales, Power BI Desktop agrega los datos a grupos, en función de los valores que encuentra en los datos subyacentes. Puede refinar la presentación de esos grupos predeterminados. También puede crear grupos si agrupa dos o más puntos de datos en un objeto visual o si coloca valores en grupos del mismo tamaño (discretización).
