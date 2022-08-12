@@ -222,6 +222,12 @@ El objeto visual Influenciadores clave permite comprender los factores que afect
 
 Ahora puede usar la lista desplegable Qué influye en... para ver la causa de que los datos disminuyan o aumenten. En la imagen anterior se puede ver que las ventas de California probablemente sean superiores (130 700 USD) a las de otras ciudades.
 
+# Uso del objeto visual Esquema jerárquico para desglosar una medida
+El objeto visual Esquema jerárquico agrega automáticamente los datos y le permite profundizar en las dimensiones para poder verlos en varias dimensiones. Como Esquema jerárquico es un objeto visual de inteligencia artificial, puede usarlo para tareas de exploración improvisada y análisis de causa raíz.
+
+> El funcionamiento de las divisiones de IA consiste en considerar todos los campos disponibles y determinar en cuál de ellos profundizar para obtener el valor más alto o más bajo de la medida que se analiza. Puede usar los resultados de estas divisiones para averiguar en qué parte de los datos debe buscar a continuación.
+En la imagen siguiente se muestra el resultado de seleccionar la división de IA Valor alto.
+
 ![image](https://user-images.githubusercontent.com/11634026/183417492-095f72fc-fbe9-4a81-9a38-eb2461c6330e.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183417511-7a0dd88d-bc10-43fc-961f-7a80e58b7cc8.png)
