@@ -56,12 +56,12 @@ Ahora que puede identificar los valores atípicos en los datos, puede investigar
 Puede usar DAX para crear una medida que identifique los valores atípicos de los datos.
 
 Outliers =
-CALCULATE (
-    [Order Qty],
-    FILTER (
-        VALUES ( Product[Product Name] ),
-        COUNTROWS ( FILTER ( Sales, [Order Qty] >= [Min Qty] ) ) > 0
-    )
+CALCULATE 
+([Order Qty],
+ FILTER (
+          VALUES ( Product[Product Name] ),
+          COUNTROWS ( FILTER ( Sales, [Order Qty] >= [Min Qty] ) ) > 0
+        )
 )
 
 ![image](https://user-images.githubusercontent.com/11634026/183416908-84927d1f-2b6c-4649-b913-e142f3b4c29b.png)
