@@ -215,7 +215,12 @@ Imagine que ahora quiere agregar análisis de texto al contenido del campo Comen
 
 En la pestaña Agregar columna, la opción de Conclusiones de IA más relevante para este ejemplo es Text Analytics. Esta opción incluye modelos de Cognitive Services de Azure, como Análisis de sentimiento, Extracción de frases clave y Detección de idioma, que derivan significado o fragmentos específicos del lenguaje de los datos de texto. Puede usar la opción Análisis de sentimiento o Extracción de frases clave para determinar las opiniones de los clientes en los vales de ayuda y mostrar visualmente los resultados en Power BI.
 
+# Búsqueda de factores importantes con el objeto visual Influenciadores clave
+El objeto visual Influenciadores clave permite comprender los factores que afectan a una métrica concreta. Analiza los datos de forma automática, clasifica los factores que importan y, después, los muestra como influenciadores clave. El objeto visual también le ayuda a contrastar la importancia relativa de estos factores, lo que significa que puede crear objetos visuales a la vez que comprende qué factores afectan a esos objetos visuales y por qué los objetos visuales aparecen tal y como lo hacen.
+
 ![image](https://user-images.githubusercontent.com/11634026/183417462-f08f3d6b-a8f6-4417-a619-f85a3fabdd4e.png)
+
+Ahora puede usar la lista desplegable Qué influye en... para ver la causa de que los datos disminuyan o aumenten. En la imagen anterior se puede ver que las ventas de California probablemente sean superiores (130 700 USD) a las de otras ciudades.
 
 ![image](https://user-images.githubusercontent.com/11634026/183417492-095f72fc-fbe9-4a81-9a38-eb2461c6330e.png)
 
