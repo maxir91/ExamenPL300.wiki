@@ -74,7 +74,18 @@ Además del intervalo de objetos visuales personalizados de serie temporal, Micr
 
 ![image](https://user-images.githubusercontent.com/11634026/183416908-84927d1f-2b6c-4649-b913-e142f3b4c29b.png)
 
+# Uso de la característica Analizar
+La característica Analizar proporciona análisis adicionales generados por Power BI para un punto de datos seleccionado. Es posible que quiera usar esta característica para determinar si Power BI ha encontrado algo que no había visto antes, o bien para que Power BI le proporcione otras conclusiones de los datos. Esta característica es especialmente útil para analizar por qué la distribución de datos tiene el aspecto que tiene.
+
+> Esta característica no funciona si tiene filtros no numéricos aplicados al objeto visual o si tiene filtros de medida aplicados.
+
+En lugar de explorar los datos manualmente, puede usar la característica Analizar para obtener análisis descriptivos, rápidos y automatizados de los datos.
+
 ![image](https://user-images.githubusercontent.com/11634026/183416955-9a7ccddc-a7b1-4a50-8e1d-a0f2d438c769.png)
+
+En el ejemplo, se selecciona la opción Explicación del aumento y se muestra una ventana con un nuevo objeto visual, como en la imagen siguiente.
+
+![image](https://user-images.githubusercontent.com/11634026/184316161-7db56a8e-cdd2-4af5-b801-3f250dd2b814.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183416986-0ddea08b-78f3-4115-adcd-93c8f4a2abc0.png)
 
