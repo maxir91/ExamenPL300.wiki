@@ -72,6 +72,34 @@ CALCULATE
 
 ![image](https://user-images.githubusercontent.com/11634026/183417042-099b27a9-afd3-4d3d-908f-27e92ebf02eb.png)
 
+# Agrupación y discretización de datos para el análisis
+Al crear objetos visuales, Power BI Desktop agrega los datos a grupos, en función de los valores que encuentra en los datos subyacentes. Puede refinar la presentación de esos grupos predeterminados. También puede crear grupos si agrupa dos o más puntos de datos en un objeto visual o si coloca valores en grupos del mismo tamaño (discretización).
+
+> La agrupación se usa para las categorías de datos. La discretización es similar a la agrupación, pero se usa para agrupar campos continuos, como números y fechas.
+
+## Creación de un grupo
+En la imagen siguiente se muestra un gráfico de barras en el que Power BI ha segmentado automáticamente los datos de la forma que ha considerado más útil: Ventas totales por estado. Pero usted quiere agrupar algunas de las barras (estados) para poder verlas como una categoría, lo que ayudará al equipo de ventas a identificar las ciudades donde las ventas son mayores.
+Para crear el grupo, use Ctrl+clic para seleccionar los puntos de datos del objeto visual que quiere agrupar. En este caso, se trata de los estados con ventas superiores a 500 000 USD. Haga clic con el botón derecho en uno de los puntos de datos seleccionados y, después, seleccione la opción Agrupar datos.
+
+![image](https://user-images.githubusercontent.com/11634026/184312825-805a7f81-3e31-4089-a629-253a991f7f19.png)
+
+Cuando se cree el grupo, observará que el objeto visual se actualiza para tener en cuenta el nuevo grupo.
+
+![image](https://user-images.githubusercontent.com/11634026/184312878-2b449372-10c6-4752-b2e8-1af7160c4ca0.png)
+
+## Modificación de un grupo
+Editar las categorías que forman el grupo.
+Haga clic con el botón derecho en el campo del grupo en el cubo Leyenda o en el panel Campos y, después, seleccione Editar grupos.
+
+![image](https://user-images.githubusercontent.com/11634026/184313019-1ce5b7a8-401a-43f0-a34e-fda61f97b8d3.png)
+
+## Creación de grupos de discretización
+El proceso de discretización permite agrupar los datos de campos numéricos y de tiempo en "rangos" del mismo tamaño. Este enfoque permite visualizar e identificar tendencias en los datos de maneras más descriptivas. La discretización permite ajustar el tamaño de los datos que muestra Power BI Desktop.
+
+Para empezar, en el panel Campos, haga clic con el botón derecho en el campo Order Qty para el que quiera crear las discretizaciones y, luego, seleccione Nuevo grupo. En la ventana Grupos que se muestra, establezca Tamaño de la discretización en el tamaño que quiera, ajuste otras opciones según sea necesario y, después, seleccione Aceptar.
+
+![image](https://user-images.githubusercontent.com/11634026/184313135-558e8eb3-4593-4acd-bec1-12f124a7866d.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183417123-581600d4-0710-4690-8631-92a3ccd1cfb7.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183417158-9cb5cf66-11ff-4a5c-99ed-d016be353683.png)
