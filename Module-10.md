@@ -42,7 +42,27 @@ En la imagen siguiente se muestra una comparación de los 10 productos principal
 
 ![image](https://user-images.githubusercontent.com/11634026/184311555-19d341d0-ad6c-4acc-b0ad-903cde653b28.png)
 
+# Identificación de valores atípicos con objetos visuales de Power BI
+Un valor atípico es un tipo de anomalía en los datos, algo que no esperaba o que le ha sorprendido, según promedios o resultados históricos. Querrá identificar los valores atípicos para aislar los puntos de datos que difieran significativamente de otros y, luego, adoptar medidas para investigar el motivo de las diferencias.
+
+## Uso de un objeto visual para identificar valores atípicos
+El mejor objeto visual que puede usar para identificar valores atípicos es el gráfico de dispersión, el cual muestra la relación entre dos valores numéricos. Los gráficos de dispersión muestran patrones en grandes conjuntos de datos y, por tanto, resultan idóneos para mostrar valores atípicos.
+
 ![image](https://user-images.githubusercontent.com/11634026/183416880-39435b37-297b-4696-931e-02b1a2fc080a.png)
+
+Ahora que puede identificar los valores atípicos en los datos, puede investigar las causas de su existencia y tomar medidas correctivas.
+
+## Uso de DAX para identificar valores atípicos
+Puede usar DAX para crear una medida que identifique los valores atípicos de los datos.
+
+Outliers =
+CALCULATE (
+    [Order Qty],
+    FILTER (
+        VALUES ( Product[Product Name] ),
+        COUNTROWS ( FILTER ( Sales, [Order Qty] >= [Min Qty] ) ) > 0
+    )
+)
 
 ![image](https://user-images.githubusercontent.com/11634026/183416908-84927d1f-2b6c-4649-b913-e142f3b4c29b.png)
 
