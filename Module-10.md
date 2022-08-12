@@ -92,6 +92,19 @@ Además de las visualizaciones integradas que se ven en Power BI Desktop, Micros
 
 ![image](https://user-images.githubusercontent.com/11634026/183416986-0ddea08b-78f3-4115-adcd-93c8f4a2abc0.png)
 
+# Revisión de Conclusiones rápidas
+La característica Conclusiones rápidas de Power BI usa algoritmos de aprendizaje automático para analizar todo el conjunto de datos y generar conclusiones (resultados) de forma rápida.
+
+> Esta característica solo está disponible en el servicio web de Power BI. Además, no funciona con DirectQuery; solo con los datos importados a Power BI.
+
+## Obtención de conclusiones rápidas sobre el conjunto de datos
+Para obtener conclusiones rápidas sobre el conjunto de datos, abra el servicio web de Power BI y seleccione la pestaña Contenido
+
+![image](https://user-images.githubusercontent.com/11634026/184317691-1b47bb63-f21d-4006-98cc-28ce0396dba4.png)
+
+## Adición de una tarjeta de resultados de Conclusiones rápidas a un panel
+Si ve una tarjeta de conclusiones especialmente interesante, puede agregarla al panel. En la página Conclusiones rápidas, mantenga el puntero sobre la tarjeta y, después, seleccione el icono de anclaje.
+
 ![image](https://user-images.githubusercontent.com/11634026/183417042-099b27a9-afd3-4d3d-908f-27e92ebf02eb.png)
 
 # Agrupación y discretización de datos para el análisis
