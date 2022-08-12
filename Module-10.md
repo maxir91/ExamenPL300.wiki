@@ -162,7 +162,47 @@ El nuevo campo de clúster se agrega al cubo del campo Leyenda del gráfico de d
 
 ![image](https://user-images.githubusercontent.com/11634026/183417349-c7dab165-1ea4-4840-badf-b5e4f762d271.png)
 
+# Uso del objeto visual Preguntas y respuestas
+La característica Preguntas y respuestas de Power BI permite explorar los datos con las propias palabras de los usuarios, dado que admite la formulación de preguntas en lenguaje natural y, después, ofrece respuesta a esas preguntas.
+Power BI registra todas las preguntas que se le formulan, y se puede usar esta información para configurar la característica Preguntas y respuestas para que sea más eficaz. Si la característica Preguntas y respuestas responde a muchas preguntas, habrá menos usuarios que se dirijan a usted en busca de esas respuestas.
+
+## Adición del objeto visual Preguntas y respuestas al lienzo del informe
+Para acceder a la característica Preguntas y respuestas, debe agregar el objeto visual Preguntas y respuestas al informe.
+
+![image](https://user-images.githubusercontent.com/11634026/184319766-60e2cbaa-4a39-4a9a-8d3a-6ae96cb18484.png)
+
+La característica Preguntas y respuestas también está disponible como un botón, que es una opción útil si quiere ahorrar espacio en el lienzo del informe.
+
+![image](https://user-images.githubusercontent.com/11634026/184319787-22f8f90e-1480-4e54-a601-b4c9ed05d0e1.png)
+
+Para empezar a formular preguntas de inmediato, seleccione una de las preguntas sugeridas o escriba una en el cuadro de pregunta. A medida que escriba, Power BI mostrará automáticamente sugerencias para ayudarle a completar la pregunta.
+
 ![image](https://user-images.githubusercontent.com/11634026/183417394-5d1a3380-feca-4495-af69-9df8f9aaf02b.png)
+
+## Configuración de la característica Preguntas y respuestas
+Una vez que haya agregado el objeto visual Preguntas y respuestas a un informe, puede configurar la característica Preguntas y respuestas subyacente para que responda mejor a las preguntas sobre los datos. Básicamente, tendrá que enseñar a la característica Preguntas y respuestas a entender mejor a los usuarios. Esta configuración puede ser útil desde el principio para que el objeto visual esté listo para su uso. No obstante, la configuración no se reduce a eso; puede supervisar y revisar de forma proactiva las preguntas que provienen de los usuarios y, después, solucionar malentendidos o errores tipográficos comunes. También puede administrar los términos clave asociados a los datos mediante una biblioteca de sinónimos que podrán utilizar los usuarios de la organización cuando formulen preguntas sobre los datos. La característica Preguntas y respuestas se puede calibrar de forma constante con el fin de mejorar las respuestas a las preguntas de la organización.
+
+En este ejemplo, obtendrá comentarios de los usuarios que afirman que no pueden obtener datos de las ventas por país.
+Para evaluar el problema, escriba ventas por país en el cuadro de pregunta. El objeto visual no se actualiza; no responde a la pregunta. En la imagen siguiente se muestra la palabra país subrayada en rojo. Cuando hay un subrayado de color rojo, Power BI indica que no entiende este término. Sabiendo que la palabra país no se utiliza en el conjunto de datos, decide usar el término región en su lugar y, en última instancia, descubrir por qué no se responde a la pregunta. En consecuencia, se percata de que tendrá que enseñar a Power BI lo que quiere decir mediante la adición de un término nuevo a su diccionario de sinónimos.
+
+![image](https://user-images.githubusercontent.com/11634026/184320112-98d05ea1-a7d3-44a6-af39-1e616d438004.png)
+
+Seleccione el icono de configuración situado a la derecha del cuadro de pregunta para abrir la ventana Configuración de Preguntas y respuestas. Después, seleccione la opción Enseñanza de Preguntas y respuestas.
+
+Vuelva a escribir la pregunta y seleccione el botón Enviar. En la sección Definición de los términos que Preguntas y respuestas no ha entendido que se muestra, escriba el término alternativo o el sinónimo. En este caso, escriba región. En la imagen siguiente, Power BI muestra un resultado de vista previa para que compruebe si este término nuevo devolverá los resultados que busca. Si el resultado es correcto, seleccione Guardar.
+
+![image](https://user-images.githubusercontent.com/11634026/184320167-126bfa59-bf35-4665-a954-1a06553b459a.png)
+
+Ahora, cuando los usuarios busquen "ventas por país", Power BI sabrá que lo que realmente quieren decir es "ventas por región" y mostrará de forma automática los datos asociados en el objeto visual.
+
+![image](https://user-images.githubusercontent.com/11634026/184320204-1f4820ba-1aac-4508-a817-37c486d2509e.png)
+
+## Uso de la característica Preguntas y respuestas para crear objetos visuales
+Cuando Power BI responde a una pregunta, y usted considera que el resultado del objeto visual es interesante o útil, puede agregarlo al informe como un objeto visual estándar.
+
+Para convertir un resultado de Preguntas y respuestas en un objeto visual estándar, seleccione el icono situado junto al cuadro de pregunta.
+
+![image](https://user-images.githubusercontent.com/11634026/184320282-242eb8d9-9b19-4e14-8c41-2f232a795ef9.png)
 
 # Aplicación de Conclusiones de IA
 La característica Conclusiones de IA le permite conectarse a una colección de modelos de aprendizaje automático previamente entrenados que puede aplicar a sus datos para mejorar los esfuerzos de preparación de datos.
