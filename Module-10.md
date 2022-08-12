@@ -102,7 +102,24 @@ Para empezar, en el panel Campos, haga clic con el botón derecho en el campo Or
 
 ![image](https://user-images.githubusercontent.com/11634026/183417123-581600d4-0710-4690-8631-92a3ccd1cfb7.png)
 
+# Aplicación de técnicas de agrupación en clústeres
+La agrupación en clústeres permite identificar un segmento (clúster) de datos similares entre sí pero diferentes al resto de los datos. 
+La característica de agrupación en clústeres de Power BI permite encontrar rápidamente grupos de puntos de datos similares en un subconjunto de los datos. Analiza el conjunto de datos para identificar similitudes y diferencias en los valores de atributos y, después, separa los que tienen similitudes en un subconjunto de los datos. Estos subconjuntos de datos se denominan clústeres.
+Por ejemplo, es posible que quiera buscar patrones en los datos de ventas, como el comportamiento general de los clientes. Puede segmentar los clientes en clústeres en función de sus similitudes, como la edad o la ubicación.
+
 ![image](https://user-images.githubusercontent.com/11634026/183417158-9cb5cf66-11ff-4a5c-99ed-d016be353683.png)
+
+Para aplicar la agrupación en clústeres al gráfico de dispersión, seleccione Más opciones (…) en la esquina superior derecha del objeto visual y, después, seleccione Buscar clústeres automáticamente.
+
+En la imagen siguiente se muestra que el cuadro Número de clústeres está vacío de forma predeterminada, lo que significa que Power BI busca automáticamente el número de clústeres que considera que tiene más sentido para los datos.
+
+![image](https://user-images.githubusercontent.com/11634026/184313851-a28dd2ab-78e6-4866-83ca-6fc86688d7b8.png)
+
+Escriba el número de clústeres que quiere (3) en el cuadro y luego seleccione Aceptar. Power BI ejecutará el algoritmo de agrupación en clústeres y creará un campo de categorías con los distintos grupos de clústeres. 
+
+![image](https://user-images.githubusercontent.com/11634026/184313910-8641c2cb-02f4-4fb7-82d7-e65ff712be76.png)
+
+El nuevo campo de clúster se agrega al cubo del campo Leyenda del gráfico de dispersión, que ahora puede usar como origen de resaltado cruzado como cualquier otro campo Leyenda.
 
 ![image](https://user-images.githubusercontent.com/11634026/183417193-2761b60e-e263-490a-ae4b-6c6dc011627e.png)
 
