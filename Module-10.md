@@ -164,7 +164,16 @@ El nuevo campo de clúster se agrega al cubo del campo Leyenda del gráfico de d
 
 ![image](https://user-images.githubusercontent.com/11634026/183417394-5d1a3380-feca-4495-af69-9df8f9aaf02b.png)
 
+# Aplicación de Conclusiones de IA
+La característica Conclusiones de IA le permite conectarse a una colección de modelos de aprendizaje automático previamente entrenados que puede aplicar a sus datos para mejorar los esfuerzos de preparación de datos.
+
+Imagine que ahora quiere agregar análisis de texto al contenido del campo Comentarios en los datos de los vales. Este proceso le ayudará a ver si puede determinar la opinión de los clientes que aparecen en los vales de ayuda. Puede usar la característica Conclusiones de IA para realizar esta tarea.
+
 ![image](https://user-images.githubusercontent.com/11634026/183417424-a18ee6d6-e41c-4132-9356-99bbbebf351f.png)
+
+> Para usar las opciones Text Analytics y Visión, se requiere una capacidad Premium.
+
+En la pestaña Agregar columna, la opción de Conclusiones de IA más relevante para este ejemplo es Text Analytics. Esta opción incluye modelos de Cognitive Services de Azure, como Análisis de sentimiento, Extracción de frases clave y Detección de idioma, que derivan significado o fragmentos específicos del lenguaje de los datos de texto. Puede usar la opción Análisis de sentimiento o Extracción de frases clave para determinar las opiniones de los clientes en los vales de ayuda y mostrar visualmente los resultados en Power BI.
 
 ![image](https://user-images.githubusercontent.com/11634026/183417462-f08f3d6b-a8f6-4417-a619-f85a3fabdd4e.png)
 
