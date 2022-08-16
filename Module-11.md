@@ -57,6 +57,9 @@ Entre las capacidades de los tipos de roles en un área de trabajo se incluyen l
 
 > Si el área de trabajo está respaldada por una capacidad Premium, un usuario que no sea de Pro puede ver el contenido dentro del área de trabajo en el rol de Visor.
 
+# Creación y configuración de una aplicación
+Después de crear el área de trabajo de la aplicación y de asignar los roles específicos de los colaboradores, le interesa agregar contenido al área de trabajo. El contenido puede estar en forma de informes, paneles, conjuntos de datos, flujos de datos, etc. Una aplicación es una ventana de solo lectura publicada para ver los datos que permite la distribución y la visualización masivas. Cuando esté listo para compartir aplicaciones con los usuarios, puede publicar la aplicación. Este proceso requiere una licencia de Power BI Pro. La utilización y la visualización de una aplicación requieren una licencia de Pro o una capacidad Premium que las respalden.
+
 ![image](https://user-images.githubusercontent.com/11634026/183419439-f92e1c99-15b0-4d35-9d57-11a572add575.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183419469-998937dc-46c5-401b-9235-268481b8be75.png)
