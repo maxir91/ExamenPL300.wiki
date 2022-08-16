@@ -196,7 +196,43 @@ La diferencia se registra normalmente como objetos agregados o quitados. Si deci
 
 > Se recomienda usar canalizaciones de implementación en el servicio Power BI. Esta herramienta garantiza que se optimice el ciclo de vida de desarrollo y asegura que se pueda crear una ubicación centralizada para colaborar, realizar un seguimiento e implementar los informes.
 
+# Solución de problemas de datos mediante la visualización de su linaje
+La característica de vista de Linaje de Power BI permite actualizar rápidamente los conjuntos de datos y ver las relaciones entre los artefactos de un área de trabajo y sus dependencias externas.
+
+## Linaje de datos
+Linaje de datos hace referencia a la ruta de acceso que siguen los datos del origen de datos al destino.
+
+La característica de vista de Linaje de Power BI es fundamental porque:
+
+* Simplifica el proceso de solución de problemas, ya que puede ver la ruta de acceso de los datos desde el origen hasta el destino y determinar los puntos críticos y los cuellos de botella.
+
+* Permite administrar las áreas de trabajo y observar la manera en que un único cambio en un conjunto de datos afecta a los informes y los paneles.
+
+* Ahorra tiempo al facilitar la tarea de identificar los informes y los paneles que no se han actualizado.
+
+> La vista de Linaje solo es accesible para los roles de Administrador, Colaborador y Miembro. Además, requiere una licencia de Power BI Pro y solo está disponible para las áreas de trabajo de la aplicación.
+
 ![image](https://user-images.githubusercontent.com/11634026/183419660-6a185978-a0c4-478d-ae8e-8956f67b8720.png)
+
+En esta vista se muestran todos los artefactos del área de trabajo. Entre los artefactos se incluyen orígenes de datos, conjuntos de datos y flujos de datos, informes y paneles. Cada tarjeta representa un artefacto y las flechas entre estas tarjetas representan el flujo de los datos o la relación entre los distintos artefactos.
+
+Puede ver el impacto de este conjunto de datos en todas las áreas de trabajo. Al seleccionar el icono de la ventana de superposición de la esquina inferior derecha de una tarjeta de conjunto de datos, puede determinar el análisis de impacto del conjunto de datos.
+
+![image](https://user-images.githubusercontent.com/11634026/184985837-1494af7a-b60a-420e-884a-7536a5efc4e1.png)
+
+![image](https://user-images.githubusercontent.com/11634026/184985849-e8b2a282-e160-4fe3-9338-c49b8bd6063a.png)
+
+# Configuración de la protección de datos
+A medida que las empresas crecen, también lo hacen sus datos. A menudo, deben aplicarse requisitos y regulaciones estrictos para asegurarse de que estos datos confidenciales sean seguros. Power BI proporciona varias opciones diferentes para ayudarle a realizar esta tarea:
+
+* Use las etiquetas de confidencialidad de Microsoft para etiquetar paneles, informes, conjuntos de datos y flujos de datos con la misma taxonomía que se usa para clasificar y proteger archivos en Microsoft 365.
+
+* Agregue más medidas de protección, como el cifrado y las marcas de agua al exportar los datos.
+
+* Use Microsoft Cloud App Security para supervisar e investigar actividades en Power BI.
+
+## Etiquetas de confidencialidad
+Las etiquetas de confidencialidad especifican los datos que se pueden exportar. Estas etiquetas se configuran externamente para Power BI, que permite usarlas de forma rápida en los informes y paneles. Estas etiquetas permiten definir y proteger el contenido, incluso fuera de Power BI.
 
 ![image](https://user-images.githubusercontent.com/11634026/183419709-09b6e2f5-e83f-4a98-829a-9322fbd39f8e.png)
 
