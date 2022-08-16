@@ -5,8 +5,6 @@
 # Configuración de la seguridad de nivel de fila con el método estático
 El método estático de la seguridad de nivel de fila (RLS) usa un valor fijo en el filtro DAX, mientras que el método dinámico usa una función DAX.
 
-![image](https://user-images.githubusercontent.com/11634026/183422467-08aa26df-f69a-4722-a5a1-18179f4ebf28.png)
-
 # Creación de roles de RLS en Power BI Desktop
 
 ![image](https://user-images.githubusercontent.com/11634026/184993088-9d26ca0d-7755-4984-8cf9-aacdf0f6eb02.png)
