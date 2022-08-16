@@ -94,6 +94,34 @@ La característica Actualización programada de Power BI permite definir la frec
 
 > Aunque puede establecer una hora para la actualización, tenga en cuenta que es posible que la actualización no se lleve a cabo en ese momento exacto. Power BI inicia las actualizaciones programadas en cuanto puede. El objetivo es iniciar la actualización en un plazo de 15 minutos desde la franja de tiempo programada, pero se puede producir un retraso de hasta una hora si el servicio no puede asignar antes los recursos necesarios.
 
+# Configuración de opciones de actualización incremental
+La característica Actualización incremental de Power BI es popular porque permite actualizar rápidamente conjuntos de datos de gran tamaño y tan a menudo como sea necesario, sin tener que volver a cargar cada vez los datos históricos.
+
+> La actualización incremental solo se debe usar en orígenes de datos y consultas que admitan el plegado de consultas (Query Folding). Si no se admite el plegado de consultas, la actualización incremental podría dar lugar a una experiencia de usuario incorrecta porque, aunque todavía emitirá las consultas para las particiones pertinentes, extraerá todos los datos, potencialmente varias veces.
+
+La directiva de actualización se aplica al publicar en el servicio Power BI, que después se encarga de administrar particiones para cargas de datos optimizadas, lo que se traduce en las ventajas siguientes:
+
+* Actualizaciones más rápidas: solo se actualizan los datos que hay que cambiar. Por ejemplo, si tiene datos de 5 años y solo necesita actualizar los últimos 10 días, ya que estos son los únicos datos que han cambiado, la actualización incremental solo actualizará esos 10 días de datos. Como puede imaginar, el tiempo que se tarda en actualizar los datos de 10 días es mucho menor que los de 5 años.
+
+* Actualizaciones más confiables: ya no hay que mantener abiertas conexiones de datos de larga duración para programar una actualización.
+
+* Reducción del consumo de recursos: como solo tiene que actualizar la cantidad de datos más pequeña, se reduce el consumo general de memoria y otros recursos.
+
+Este proceso implica los siguientes pasos:
+
+* Definir los parámetros de filtro.
+
+* Usar los parámetros para aplicar un filtro.
+
+* Definir la directiva de actualización incremental.
+
+* Publicar los cambios en el servicio Power BI.
+
+## Definición de los parámetros de filtro
+Con independencia de que use o no la actualización incremental, los grandes conjuntos de datos se suelen filtrar cuando se importan en Power BI Desktop, porque el archivo PBIX está limitado por los recursos de memoria disponibles en el equipo de escritorio. En la actualización incremental, los conjuntos de datos se filtran por dos parámetros de fecha y hora: RangeStart y RangeEnd. Estos parámetros tienen un doble propósito. En Power BI Desktop, son la ventana de filtrado, ya que restringen los datos usados al intervalo comprendido entre las fechas de inicio y de finalización. Una vez que se han publicado en el servicio, los parámetros se convierten en la ventana deslizante para determinar qué datos se van a extraer.
+***
+
+
 ![image](https://user-images.githubusercontent.com/11634026/183422029-a9ca7ca8-65ac-4d7e-8691-72b5d970884e.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183422064-0e9a5048-b430-4cc2-9b6e-32f875a12d59.png)
