@@ -2,7 +2,11 @@
 
 ![image](https://user-images.githubusercontent.com/11634026/183419233-ba565327-f2e0-43a3-87e5-c92a4aa481b7.png)
 
+# Crear un área de trabajo
+
 ![image](https://user-images.githubusercontent.com/11634026/183419326-8002e334-e6ab-4781-8b64-ae5bfaa719c2.png)
+
+De forma predeterminada, estos usuarios son los administradores del área de trabajo, pero también puede agregar usuarios específicos. También puede agregar esta área de trabajo a una instancia concreta de OneDrive y elegir si esta área de trabajo formará parte de una capacidad dedicada. Las capacidades dedicadas son características de Power BI Premium que garantizan que el área de trabajo tenga sus propios recursos computacionales, en lugar de compartir recursos con otros usuarios.
 
 ![image](https://user-images.githubusercontent.com/11634026/183419378-cc27db63-814d-4266-87c0-1ec486c68917.png)
 
