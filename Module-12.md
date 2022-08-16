@@ -190,6 +190,28 @@ Cuando trabaja en la nube e interactúa con un elemento que está conectado a un
 
 ![image](https://user-images.githubusercontent.com/11634026/184990640-0c01eada-e93f-40ae-a9d0-2006179a4934.png)
 
+# Aumento del rendimiento con almacenamiento en caché de consultas (Premium)
+Con la característica Caché de consultas, puede usar los servicios de almacenamiento en caché locales del servicio Power BI para procesar los resultados de la consulta. En lugar de basarse en el conjunto de datos para calcular las consultas, lo que en caso de sobrecarga puede reducir el rendimiento, puede usar recursos en la nube en las capacidades Premium del servicio Power BI para cargar el informe y, por tanto, garantizar un rendimiento constante. 
+
+## Almacenamiento en caché de consultas 
+Caché de consultas es una característica de almacenamiento en caché local que mantiene los resultados por usuario y por informe. Se trata de un servicio que solo está disponible para los usuarios con Power BI Premium o Power BI Embedded.  
+
+Cuando se usa el almacenamiento en caché de consultas, los resultados de la consulta solo son específicos para el usuario, y solo se puede usar el almacenamiento en caché de consultas en una página específica de un informe. El uso de la caché de consultas tiene varias ventajas:  
+
+* Reduce el tiempo de carga y aumenta la velocidad de la consulta para mejorar el rendimiento de los informes, los paneles y los iconos del panel. Esto se acentúa principalmente en los conjuntos de datos que no se actualizan a menudo y a los que se accede con frecuencia.  
+
+* Respeta los marcadores y los filtros predeterminados, por lo que, aunque la caché de consultas, los marcadores que haya creado todavía existirán. 
+
+* Los resultados de la consulta en caché son específicos del usuario. 
+
+* Se siguen todas las etiquetas de seguridad.   
+
+* Reduce la carga en la capacidad dedicada. 
+
+> Al pasar de  Activar a  Desactivar se borrarán todos los resultados de las consultas guardadas anteriores. Al deshabilitar la caché de consultas (ya sea a través de la opción predeterminada o la de  Desactivar), se producirá un pequeño retraso en la carga de las consultas, ya que las consultas del informe se ejecutan sobre el conjunto de datos, que no tiene consultas guardadas a las que revertir.
+
+> Si se habilita la caché de consultas en muchos conjuntos de datos y se produce una actualización, es posible que se reduzca el rendimiento, ya que se procesan un gran número de consultas a la vez.  
+
 ![image](https://user-images.githubusercontent.com/11634026/183422120-6f7b0852-88ea-4723-a3f1-480a3064f06c.png)
 
 # References
