@@ -170,6 +170,34 @@ Normalmente, el desarrollo y la colaboración se producen en fases diferentes. L
 
 ![image](https://user-images.githubusercontent.com/11634026/183419635-ded85762-ecf4-4609-b615-cd2872e385c1.png)
 
+# Fase de pruebas
+Después de colaborar con los equipos y de crear un informe preparado para pruebas, ya puede pasar a la fase de pruebas. Seleccione Implementación para pruebas, lo que creará un área de trabajo. De forma predeterminada, esta área de trabajo tiene el mismo nombre que el área de trabajo inicial, pero con el sufijo [Test].
+
+Las pruebas deben emular las condiciones que los objetos experimentarán una vez que se hayan implementado para los usuarios. Por lo tanto, Power BI permite cambiar el origen de datos que se usa durante las pruebas.
+
+![image](https://user-images.githubusercontent.com/11634026/184984776-1325a131-0722-411f-acf6-eaf5871f6706.png)
+
+En la ventana Configuración resultante, seleccione el conjunto de datos correcto. 
+
+> Para llevar a cabo esta tarea, cree parámetros en los parámetros de Power Query o agregue una nueva regla
+
+# Fase de producción
+Está a punto de completar la canalización, que pasa del desarrollo a las pruebas y, finalmente, a la producción. 
+En esta fase, debe crear una regla de origen de datos para asegurarse de usar los datos de producción.
+
+Después de realizar una actualización del conjunto de datos, el área de trabajo de producción estará lista. Puede empaquetar el área de trabajo como una aplicación, que estará disponible para los usuarios.
+
+![image](https://user-images.githubusercontent.com/11634026/184985024-c02f83d4-cb50-4621-9c44-e902549bcd83.png)
+
+# Operaciones adicionales en la canalización de desarrollo
+Ha creado una canalización de implementación y ha empezado a colaborar con otros desarrolladores de informes. Recibe una notificación de que uno de los otros desarrolladores ha modificado un informe. Para ver los cambios de este informe, seleccione el botón Comparar.
+
+![image](https://user-images.githubusercontent.com/11634026/184985091-8e862a27-d955-4c78-bd15-574abd0197df.png)
+
+La diferencia se registra normalmente como objetos agregados o quitados. Si decide que los cambios no se deben implementar en la siguiente fase, puede optar por omitir los cambios.
+
+> Se recomienda usar canalizaciones de implementación en el servicio Power BI. Esta herramienta garantiza que se optimice el ciclo de vida de desarrollo y asegura que se pueda crear una ubicación centralizada para colaborar, realizar un seguimiento e implementar los informes.
+
 ![image](https://user-images.githubusercontent.com/11634026/183419660-6a185978-a0c4-478d-ae8e-8956f67b8720.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183419709-09b6e2f5-e83f-4a98-829a-9322fbd39f8e.png)
