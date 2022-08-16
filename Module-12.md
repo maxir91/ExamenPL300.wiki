@@ -212,6 +212,12 @@ Cuando se usa el almacenamiento en caché de consultas, los resultados de la con
 
 > Si se habilita la caché de consultas en muchos conjuntos de datos y se produce una actualización, es posible que se reduzca el rendimiento, ya que se procesan un gran número de consultas a la vez.  
 
+# Solución de problemas de conectividad del servicio
+Para los servicios en la nube, como SharePoint, no se necesita ninguna puerta de enlace, porque los datos ya están en la nube. Solo tiene que proporcionar las credenciales de autorización para configurar una conexión con un origen de datos.
+Si el informe no se puede actualizar, asegúrese de que las credenciales del origen de datos estén actualizadas.
+
+![image](https://user-images.githubusercontent.com/11634026/184992841-53c0fb10-3c9b-4abd-825e-b7a6a2a8c7fb.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183422120-6f7b0852-88ea-4723-a3f1-480a3064f06c.png)
 
 # References
