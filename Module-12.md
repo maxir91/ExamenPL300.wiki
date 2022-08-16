@@ -87,9 +87,12 @@ Después de haber creado un parámetro de hipótesis, el parámetro y la medida 
 
 ![image](https://user-images.githubusercontent.com/11634026/183421909-5bf18aa9-e333-4e95-aa83-f324e8c0f30a.png)
 
-# Datasets
+# Configuración de una actualización de conjunto de datos programada
+La característica Actualización programada de Power BI permite definir la frecuencia y las franjas horarias para actualizar un conjunto de datos concreto. La programación de la actualización de los datos le permitirá ahorrar tiempo, ya que no tendrá que actualizarlos manualmente. También garantiza que los usuarios puedan acceder a los datos más actualizados.
 
 ![image](https://user-images.githubusercontent.com/11634026/183421996-ed54b5ae-b830-49c2-9bea-d7363770b067.png)
+
+> Aunque puede establecer una hora para la actualización, tenga en cuenta que es posible que la actualización no se lleve a cabo en ese momento exacto. Power BI inicia las actualizaciones programadas en cuanto puede. El objetivo es iniciar la actualización en un plazo de 15 minutos desde la franja de tiempo programada, pero se puede producir un retraso de hasta una hora si el servicio no puede asignar antes los recursos necesarios.
 
 ![image](https://user-images.githubusercontent.com/11634026/183422029-a9ca7ca8-65ac-4d7e-8691-72b5d970884e.png)
 
