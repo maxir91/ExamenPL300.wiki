@@ -98,7 +98,35 @@ Para llevar a cabo esta tarea, vuelva al área de trabajo y realice las actualiz
 
 ![image](https://user-images.githubusercontent.com/11634026/183419491-a0d47876-514b-4bd7-90ad-860e9bbb9d9f.png)
 
-# Sharing and Managing Assets
+# Supervisión del uso y el rendimiento
+
+Es fundamental conocer el uso y el rendimiento del área de trabajo por las razones siguientes:
+
+* Centra los esfuerzos en la mejora. Si sabe dónde se experimenta el peor rendimiento, puede concentrar sus esfuerzos de mejora en esas áreas.
+
+* Cuantifica el impacto de los informes. Las métricas de uso ayudan a determinar la eficacia de los informes.
+
+Estas métricas de rendimiento y de uso son características que se pueden usar en un área de trabajo. Gracias a ellas, puede ver quién usa sus informes, qué acciones se realizan en los informes y qué problemas de rendimiento existen.
+
+# Configuración y vista de informes de métricas de uso
+
+> Los informes de métricas de uso están disponibles para los usuarios de Power BI Pro y solo pueden acceder a ellos los usuarios con los tipos de roles de Administrador, Miembro o Colaborador.
+
+Para ver los informes de métricas de uso, vaya al área de trabajo pertinente. Busque el informe o el panel cuyas métricas de uso quiere ver. Por ejemplo, si quiere ver el informe de métricas de uso de los datos de ventas, seleccione el botón de puntos suspensivos (…) y, luego, elija Ver informe de métricas de uso en el menú desplegable.
+
+![image](https://user-images.githubusercontent.com/11634026/184983622-fd96bb2d-db07-4de9-83b0-baa798b984f6.png)
+
+Cuando el informe de métricas de uso esté listo para su visualización, recibirá un mensaje que le indicará que vaya a un panel. En la pestaña Uso de informes, puede ver detalles como los siguientes:
+
+* Gráficos de Viewers per day (Visores al día), Unique viewers per day (Visores únicos al día), que no incluye a los usuarios que vuelven a los mismos informes varias veces, y Shares per day (Recursos compartidos al día).
+
+* Tarjetas de indicador clave de rendimiento de Número total de vistas, Total Viewers (Número total de visores) y Total Shares (Total de recursos compartidos).
+
+* Total views and shares ranking (Clasificación por número total de vistas y recursos compartidos) (compara el comportamiento del informe con el de otros informes de la aplicación).
+
+* Views by Users (Vistas por usuarios) (incluye detalles sobre cada usuario específico que vio el panel).
+
+También puede filtrar por el método de distribución del informe (por ejemplo, mediante uso compartido o directamente en el área de trabajo) y el tipo de plataforma (por ejemplo, móvil o web).
 
 ![image](https://user-images.githubusercontent.com/11634026/183419583-ec007164-5034-4e02-97fe-98b6d0ac22d8.png)
 
