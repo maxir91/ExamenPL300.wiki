@@ -130,6 +130,20 @@ También puede filtrar por el método de distribución del informe (por ejemplo,
 
 ![image](https://user-images.githubusercontent.com/11634026/183419583-ec007164-5034-4e02-97fe-98b6d0ac22d8.png)
 
+También puede ver las métricas de rendimiento en la pestaña Report performance (Rendimiento del informe), tal y como se muestra en la siguiente captura de pantalla.
+
+![image](https://user-images.githubusercontent.com/11634026/184983849-74117ef6-0b56-46ae-8ba8-15f1ee732790.png)
+
+En la pestaña Report performance (Rendimiento del informe), puede ver métricas como las siguientes:
+
+* Typical opening time (Tiempo de apertura típico): cuánto se tarda, en el percentil 50, en abrir el informe.
+
+* Opening time trend (Tendencia de tiempo de apertura): cómo cambia el tiempo de apertura típico a lo largo del tiempo. Esta métrica puede indicar cómo funciona el informe a medida que el número de usuarios comienza a crecer.
+
+* Gráficos Daily/7-Day Performance (Rendimiento diario/en 7 días): se resalta el rendimiento del 10 %, el 50 % y el 90 % de las acciones de apertura de informes a diario y durante un período de siete días.
+
+* Se filtran por fecha, para que puede ver cómo cambia el rendimiento según el día.
+
 ![image](https://user-images.githubusercontent.com/11634026/183419635-ded85762-ecf4-4609-b615-cd2872e385c1.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183419660-6a185978-a0c4-478d-ae8e-8956f67b8720.png)
