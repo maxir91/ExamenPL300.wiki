@@ -61,7 +61,6 @@ Ahora debería poder ver los datos de las columnas que ha seleccionado para cada
 
 ![image](https://user-images.githubusercontent.com/11634026/184987690-d6986614-b564-4bde-be92-57f6765980f3.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183421833-a9fb10f7-f30c-43fe-9c98-9bc469978f62.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183421870-b958db5b-f91e-49e6-8a12-8efb55b7890f.png)
 
