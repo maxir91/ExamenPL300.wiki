@@ -29,10 +29,12 @@ En la pantalla Seguridad de nivel de fila, puede agregar usuarios y grupos de se
 
 ![image](https://user-images.githubusercontent.com/11634026/184993344-36e05491-0b91-4313-bf99-342b55d06503.png)
 
-
-
+# Configuración de la seguridad de nivel de fila con el método dinámico
+Como administrador en Tailwind Traders, quiere que la seguridad de nivel de fila de Power BI solo muestre las ventas a la persona que las haya realizado. En este ejemplo, Russel King ha realizado cuatro ventas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183422494-6593c2be-0e3d-47d4-9389-5b606c4fa5bb.png)
+
+Observe que, en lugar de la cadena fija, como Juegos o Ropa, aquí se usa una función DAX en el filtro de seguridad de nivel de fila. La función userprincipalname() comparará la dirección de correo electrónico de la tabla de empleados con el correo electrónico que el usuario ha escrito para iniciar sesión en el servicio Power BI. Si Russel King usa la dirección de correo electrónico russel@tailwindtraders.com para iniciar sesión en el servicio Power BI, el sistema comparará ese valor con la dirección de correo electrónico de la tabla de empleados. Suponiendo que se haya creado una relación entre las tablas de empleados y ventas, Russel solo verá sus cuatro ventas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183422542-f25244c3-6af0-4f56-889e-cdf14e46c933.png)
 
