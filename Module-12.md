@@ -95,7 +95,37 @@ Después de haber creado un parámetro de hipótesis, el parámetro y la medida 
 
 ![image](https://user-images.githubusercontent.com/11634026/183422064-0e9a5048-b430-4cc2-9b6e-32f875a12d59.png)
 
+# Uso de una puerta de enlace de Power BI para conectarse a orígenes de datos locales
+El software de puerta de enlace actúa como un puente; permite que las organizaciones conserven bases de datos y otros orígenes de datos en sus redes locales y accedan a esos datos locales en servicios en la nube, como Power BI y Microsoft Azure Analysis Services.
+Una puerta de enlace facilita la comunicación rápida en segundo plano y que fluye desde un usuario en la nube hasta el origen de datos local y luego vuelve a la nube.
+
 ![image](https://user-images.githubusercontent.com/11634026/183422097-7f210bb6-4403-4767-b094-5f9e46154599.png)
+
+Hay dos tipos de puerta de enlace local:
+
+* Modo de organización : permite que varios usuarios se conecten a varios orígenes de datos locales y es adecuado para escenarios complejos.
+
+* Modo personal: permite que un usuario se conecte a los orígenes de datos. Este tipo de puerta de enlace solo se puede usar con Power BI y no se puede compartir con otros usuarios, por lo que es adecuado en aquellos casos en los que es el único de su organización que crea informes. 
+Instalará la puerta de enlace en el equipo local, que debe permanecer en línea para que la puerta de enlace funcione.
+
+## Uso de una puerta de enlace local
+Para poder conectarse al origen de datos local, tiene que [instalar la puerta de enlace de datos local](https://docs.microsoft.com/es-es/data-integration/gateway/service-gateway-install/) y, después, configurarla para que se adapte a las necesidades de la organización. Normalmente esta tarea la realiza un administrador de la organización.
+
+Cuando trabaja en la nube e interactúa con un elemento que está conectado a un origen de datos local, se producen las siguientes acciones:
+
+* El servicio en la nube crea una consulta y las credenciales cifradas para el origen de datos local. La consulta y las credenciales se envían a la cola de la puerta de enlace para su procesamiento.
+
+* El servicio en la nube de puerta de enlace analiza la consulta e inserta la solicitud en Microsoft Azure Service Bus.
+
+* Service Bus envía las solicitudes pendientes a la puerta de enlace.
+
+* La puerta de enlace obtiene la consulta, descifra las credenciales y, después, se conecta a uno o varios orígenes de datos con esas credenciales.
+
+* La puerta de enlace envía la consulta al origen de datos para su ejecución.
+
+* Los resultados se envían desde el origen de datos a la puerta de enlace y luego al servicio en la nube. El servicio usa entonces los resultados.
+
+![image](https://user-images.githubusercontent.com/11634026/184990640-0c01eada-e93f-40ae-a9d0-2006179a4934.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183422120-6f7b0852-88ea-4723-a3f1-480a3064f06c.png)
 
