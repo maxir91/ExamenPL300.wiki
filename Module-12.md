@@ -2,6 +2,65 @@
 
 ![image](https://user-images.githubusercontent.com/11634026/183421755-1048c2f8-e127-4d7d-9239-e62b60c42a8e.png)
 
+# Creación de informes dinámicos con parámetros
+Los informes dinámicos son aquellos en los que un desarrollador puede cambiar los datos de acuerdo con las especificaciones del usuario. Los informes dinámicos son valiosos, ya que un único informe se puede usar para varios propósitos. Si usa informes dinámicos, tendrá menos informes individuales que crear, lo que ahorrará tiempo y recursos de la organización.
+
+Puede usar los parámetros determinando los valores cuyos datos quiere ver en el informe y el informe se actualiza en consecuencia filtrando los datos automáticamente.
+
+## Creación de informes dinámicos para valores individuales
+Para crear un informe dinámico, primero debe escribir la consulta SQL. Después, usará la característica Obtener datos de Power BI Desktop para conectarse a la base de datos.
+
+![image](https://user-images.githubusercontent.com/11634026/184986871-0390cdee-614e-4d6f-88a2-f2c231a733ad.png)
+
+Dentro de Power Query, En la pestaña Inicio, seleccione Administrar parámetros > Nuevo parámetro.
+
+![image](https://user-images.githubusercontent.com/11634026/184986961-ef19e793-957f-4be5-87ae-3571b14fab52.png)
+
+Ahora se mostrará una consulta nueva para el parámetro que ha creado.
+
+![image](https://user-images.githubusercontent.com/11634026/184986986-61e60e8b-a64a-479d-9f88-af013d4c3200.png)
+
+Ahora tendrá que ajustar el código de la consulta SQL para evaluar el nuevo parámetro.
+
+En el editor avanzado de la consulta.
+
+![image](https://user-images.githubusercontent.com/11634026/184987038-1e02f7b0-cdbd-49e8-9509-8d3f2a51be53.png)
+
+## Creación de informes dinámicos para varios valores
+Para proporcionar varios valores a la vez, primero debe crear una hoja de cálculo de Microsoft Excel que tenga una tabla con una sola columna que contenga la lista de valores.
+
+A continuación, use la característica Obtener datos de Power BI Desktop para conectarse a los datos de esa hoja de cálculo de Excel.
+
+Tendrá que crear una función que pasará la nueva consulta.
+
+![image](https://user-images.githubusercontent.com/11634026/184987343-4a2e5531-441c-40cc-ada3-9471cade767a.png)
+
+Escriba un nombre para la función y, después, seleccione Aceptar.
+
+![image](https://user-images.githubusercontent.com/11634026/184987389-e082a7ba-bea9-49db-8ced-0cb461f689fb.png)
+
+Para asegurarse de que Consulta1 no aparece en la lista de campos del informe, lo que podría confundir a los usuarios, puede deshabilitar su carga en el informe si hace clic con el botón derecho en Consulta1 y selecciona Habilitar carga (seleccionada de forma predeterminada) para deshabilitar la característica.
+
+![image](https://user-images.githubusercontent.com/11634026/184987424-cd9554b2-9ab0-448a-9ed5-90e2682176d5.png)
+
+Seleccione la consulta que ha cargado desde la hoja de cálculo de Excel y, después, en la pestaña Agregar columna, seleccione Invocar función personalizada para ejecutar la función personalizada que ha creado.
+
+![image](https://user-images.githubusercontent.com/11634026/184987517-9a16f5b3-1d9b-4973-8496-afd510828a2a.png)
+
+La opción Nuevo nombre de columna se actualizará de forma automática y la tabla que contiene los valores que va a pasar a través del parámetro se seleccionará de forma predeterminada.
+
+![image](https://user-images.githubusercontent.com/11634026/184987630-56e7e2bc-7947-4180-9fbe-48cb14a14e4f.png)
+
+![image](https://user-images.githubusercontent.com/11634026/184987646-aa7070df-6900-4f59-9b60-454d8152d0af.png)
+
+Seleccione el icono de dos flechas en el encabezado de la nueva columna y active las casillas de las columnas que quiera cargar.
+
+![image](https://user-images.githubusercontent.com/11634026/184987668-a486613b-aba3-4cdb-b24b-af4bea05f4ed.png)
+
+Ahora debería poder ver los datos de las columnas que ha seleccionado para cada valor (identificador de vendedor).
+
+![image](https://user-images.githubusercontent.com/11634026/184987690-d6986614-b564-4bde-be92-57f6765980f3.png)
+
 ![image](https://user-images.githubusercontent.com/11634026/183421833-a9fb10f7-f30c-43fe-9c98-9bc469978f62.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183421870-b958db5b-f91e-49e6-8a12-8efb55b7890f.png)
