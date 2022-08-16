@@ -144,6 +144,30 @@ En la pestaña Report performance (Rendimiento del informe), puede ver métricas
 
 * Se filtran por fecha, para que puede ver cómo cambia el rendimiento según el día.
 
+# Recomendación de una estrategia de ciclo de vida de desarrollo
+El proceso de desarrollo es iterativo; normalmente, es necesario crear una solución inicial, probarla en un entorno diferente, volver atrás para realizar revisiones según sea necesario y, por último, lanzar un producto final. Este proceso se conoce como ciclo de vida de desarrollo. Puede tener lugar de muchas maneras diferentes y en entornos distintos.
+
+# Canalización de implementación (Premium)
+
+La característica de canalización de implementación de Power BI administra el contenido de los paneles, los informes y los conjuntos de datos entre distintos entornos del ciclo de vida de desarrollo. Con esta característica, puede desarrollar y probar el contenido de Power BI en una ubicación centralizada y optimizar el proceso antes de implementar el contenido final en los usuarios. Esta característica de Power BI Premium requiere que sea administrador de capacidades.
+
+Estas son las ventajas de usar la canalización de implementación:
+
+* Mayor productividad: mediante esta característica, puede reutilizar canalizaciones de implementación anteriores asegurándose de que los esfuerzos no se dupliquen.
+
+* Entrega de contenido más rápida: el desarrollo de informes se vuelve más simplificado, lo que significa que tarda menos en llegar a producción.
+
+* Menor intervención humana requerida: al tener la posibilidad de reutilizar las canalizaciones de implementación, existe una menor posibilidad de que se produzca un error al trasladar contenido de un entorno a otro.
+
+# Entornos de desarrollo
+Normalmente, el desarrollo y la colaboración se producen en fases diferentes. Los informes y los paneles se integran y se recorren en iteración en una serie de fases controladas, o entornos, donde se realizan varias tareas.
+
+* Desarrollo: lugar en el que los desarrolladores de paneles o modeladores de datos pueden crear contenido con otros desarrolladores. Esta fase es la primera de la canalización de implementación.
+
+* Prueba: fase en la que un pequeño grupo de usuarios y evaluadores de aceptación de usuarios pueden ver y revisar nuevos informes, proporcionar comentarios y probar los informes con conjuntos de datos más grandes en busca de errores e incoherencias en los datos antes de que pasen a producción.
+
+* Producción: fase en la que un público más amplio de usuarios puede usar informes probados que sean confiables y precisos. Se trata de la fase final de la canalización de implementación.
+
 ![image](https://user-images.githubusercontent.com/11634026/183419635-ded85762-ecf4-4609-b615-cd2872e385c1.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183419660-6a185978-a0c4-478d-ae8e-8956f67b8720.png)
