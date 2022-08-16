@@ -168,8 +168,6 @@ Normalmente, el desarrollo y la colaboración se producen en fases diferentes. L
 
 * Producción: fase en la que un público más amplio de usuarios puede usar informes probados que sean confiables y precisos. Se trata de la fase final de la canalización de implementación.
 
-![image](https://user-images.githubusercontent.com/11634026/183419635-ded85762-ecf4-4609-b615-cd2872e385c1.png)
-
 # Fase de pruebas
 Después de colaborar con los equipos y de crear un informe preparado para pruebas, ya puede pasar a la fase de pruebas. Seleccione Implementación para pruebas, lo que creará un área de trabajo. De forma predeterminada, esta área de trabajo tiene el mismo nombre que el área de trabajo inicial, pero con el sufijo [Test].
 
