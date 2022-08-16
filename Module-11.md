@@ -90,10 +90,9 @@ Después de realizar las modificaciones necesarias, si selecciona Publicar aplic
 
 ![image](https://user-images.githubusercontent.com/11634026/184982809-d639e9b2-d521-4fe5-b861-cb75f25cfb23.png)
 
-
-
-
-![image](https://user-images.githubusercontent.com/11634026/183419439-f92e1c99-15b0-4d35-9d57-11a572add575.png)
+# Actualización de áreas de trabajo
+Después de publicar la aplicación, se da cuenta de que quiere realizar actualizaciones en el área de trabajo.
+Para llevar a cabo esta tarea, vuelva al área de trabajo y realice las actualizaciones necesarias en los informes o paneles. El área de trabajo actúa como área de almacenamiento provisional en la que puede efectuar cualquier cambio, pero no se agregará a la aplicación hasta que seleccione Actualizar aplicación en la esquina superior derecha de la cinta (donde anteriormente seleccionó Publicar aplicación). Las actualizaciones de conjuntos de datos y de flujos de datos se actualizan inmediatamente. Cuando decida actualizar la aplicación, puede realizar cambios en las pestañas Configuración, Navegación y Permisos y, cuando esté listo, seleccione el botón Actualizar aplicación.
 
 ![image](https://user-images.githubusercontent.com/11634026/183419469-998937dc-46c5-401b-9235-268481b8be75.png)
 
