@@ -139,11 +139,22 @@ En la ventana Actualización incremental que se muestra, active la opción Actua
 
 La primera operación de actualización del servicio Power BI cargará los datos históricos de los últimos cinco años. Las operaciones de actualización posteriores son incrementales y actualizarán los datos que hayan cambiado en los últimos 10 días hasta la fecha actual. Las actualizaciones incrementales también quitarán los años naturales cuya antigüedad sea superior a cinco años antes de la fecha actual.
 
-
-
-
-
 ![image](https://user-images.githubusercontent.com/11634026/183422029-a9ca7ca8-65ac-4d7e-8691-72b5d970884e.png)
+
+# Administración y promoción de conjuntos de datos
+Para asegurarse de que la organización tiene datos coherentes para tomar decisiones y una referencia cultural de datos correcta, es importante crear y compartir conjuntos de datos optimizados, y luego aprobarlos como el único origen de la verdad. Los creadores de informes pueden volver a usar esos conjuntos de datos aprobados para generar informes precisos y estandarizados.
+
+Power BI ofrece dos maneras de aprobar los conjuntos de datos:
+
+* Promoción: promueva los conjuntos de datos cuando estén listos para usarse de forma generalizada. Los administradores de Power BI tienen permisos para promover conjuntos de datos.
+
+* Certificación: solicite la certificación para un conjunto de datos promovido a un usuario administrador definido en la configuración de administrador de inquilinos de certificación del conjunto de datos. Esta certificación agrega otro nivel de seguridad para los conjuntos de datos. La certificación puede ser un proceso muy selectivo, por lo que solo se usan en la organización los conjuntos de datos realmente confiables y autoritativos.
+
+## Promoción de un conjunto de datos
+> Solo puede promover un conjunto de datos si es un usuario administrador de Power BI o el propietario de ese conjunto de datos.
+
+## Certificación de un conjunto de datos
+> Solo puede certificar un conjunto de datos si aparece como usuario en la configuración del inquilino. La opción de certificación aparecerá atenuada para otros usuarios.
 
 ![image](https://user-images.githubusercontent.com/11634026/183422064-0e9a5048-b430-4cc2-9b6e-32f875a12d59.png)
 
