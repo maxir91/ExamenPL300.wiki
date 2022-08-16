@@ -119,7 +119,28 @@ Este proceso implica los siguientes pasos:
 
 ## Definición de los parámetros de filtro
 Con independencia de que use o no la actualización incremental, los grandes conjuntos de datos se suelen filtrar cuando se importan en Power BI Desktop, porque el archivo PBIX está limitado por los recursos de memoria disponibles en el equipo de escritorio. En la actualización incremental, los conjuntos de datos se filtran por dos parámetros de fecha y hora: RangeStart y RangeEnd. Estos parámetros tienen un doble propósito. En Power BI Desktop, son la ventana de filtrado, ya que restringen los datos usados al intervalo comprendido entre las fechas de inicio y de finalización. Una vez que se han publicado en el servicio, los parámetros se convierten en la ventana deslizante para determinar qué datos se van a extraer.
-***
+
+![image](https://user-images.githubusercontent.com/11634026/184991645-76a275f5-285e-4525-9eb5-106ead36cf9a.png)
+
+## Aplicación del filtro
+En la columna Fecha correspondiente, haga clic con el botón derecho en esa columna y seleccione Filtro personalizado.
+
+![image](https://user-images.githubusercontent.com/11634026/184991697-1c535cd3-9254-427a-bd5a-1248d3087f42.png)
+
+## Definición de la directiva de actualización incremental
+Una vez filtrados los datos, puede definir la directiva de actualización incremental para la tabla de datos, que configura el proceso de actualización.
+Haga clic con el botón derecho en la tabla correspondiente y seleccione Actualización incremental.
+
+![image](https://user-images.githubusercontent.com/11634026/184991735-c5638ba9-1a91-4b5b-a234-6284d345534b.png)
+
+En la ventana Actualización incremental que se muestra, active la opción Actualización incremental. Después, configure la actualización según sea necesario. En este ejemplo, definirá una directiva de actualización para almacenar los datos de cinco años naturales completos más los del año actual hasta la fecha, y actualizará 10 días de datos de forma incremental.
+
+![image](https://user-images.githubusercontent.com/11634026/184991768-e50c4a81-4d80-45fe-8ae1-943654546504.png)
+
+La primera operación de actualización del servicio Power BI cargará los datos históricos de los últimos cinco años. Las operaciones de actualización posteriores son incrementales y actualizarán los datos que hayan cambiado en los últimos 10 días hasta la fecha actual. Las actualizaciones incrementales también quitarán los años naturales cuya antigüedad sea superior a cinco años antes de la fecha actual.
+
+
+
 
 
 ![image](https://user-images.githubusercontent.com/11634026/183422029-a9ca7ca8-65ac-4d7e-8691-72b5d970884e.png)
