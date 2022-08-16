@@ -15,45 +15,47 @@ Los roles del área de trabajo le permiten designar quién puede hacer lo que se
 
 Entre las capacidades de los tipos de roles en un área de trabajo se incluyen las siguientes:
 
-* Administrador
+## Administrador
 
-1. Puede agregar y quitar otros usuarios
+* Puede agregar y quitar otros usuarios
 
-2. Puede publicar, actualizar o compartir una aplicación en un área de trabajo
+* Puede publicar, actualizar o compartir una aplicación en un área de trabajo
 
-3. Puede crear, editar, eliminar y publicar informes y contenido en un área de trabajo
+* Puede crear, editar, eliminar y publicar informes y contenido en un área de trabajo
 
-4. Puede ver informes y paneles e interactuar con ellos en un área de trabajo
+* Puede ver informes y paneles e interactuar con ellos en un área de trabajo
 
-5. Puede configurar actualizaciones de datos
+* Puede configurar actualizaciones de datos
 
-Miembro
+## Miembro
 
-Puede agregar usuarios con permisos inferiores
+* Puede agregar usuarios con permisos inferiores
 
-No puede eliminar usuarios
+* No puede eliminar usuarios
 
-No puede eliminar el área de trabajo
+* No puede eliminar el área de trabajo
 
-No puede actualizar los metadatos sobre el área de trabajo
+* No puede actualizar los metadatos sobre el área de trabajo
 
-Colaborador
+## Colaborador
 
-No puede agregar ni quitar usuarios
+* No puede agregar ni quitar usuarios
 
-No puede publicar, actualizar ni editar una aplicación en un área de trabajo a menos que se le proporcione esta capacidad por parte de administradores o miembros
+* No puede publicar, actualizar ni editar una aplicación en un área de trabajo a menos que se le proporcione esta capacidad por parte de administradores o miembros
 
-Puede crear, actualizar y publicar contenido e informes dentro de un área de trabajo
+* Puede crear, actualizar y publicar contenido e informes dentro de un área de trabajo
 
-Puede programar actualizaciones de datos
+* Puede programar actualizaciones de datos
 
-Visor
+## Visor
 
-No puede agregar ni quitar usuarios
+* No puede agregar ni quitar usuarios
 
-Solo puede ver un informe o un panel de un área de trabajo
+* Solo puede ver un informe o un panel de un área de trabajo
 
-Puede leer los datos almacenados en flujos de datos del área de trabajo
+* Puede leer los datos almacenados en flujos de datos del área de trabajo
+
+> Si el área de trabajo está respaldada por una capacidad Premium, un usuario que no sea de Pro puede ver el contenido dentro del área de trabajo en el rol de Visor.
 
 ![image](https://user-images.githubusercontent.com/11634026/183419439-f92e1c99-15b0-4d35-9d57-11a572add575.png)
 
