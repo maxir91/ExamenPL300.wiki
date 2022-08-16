@@ -60,6 +60,39 @@ Entre las capacidades de los tipos de roles en un área de trabajo se incluyen l
 # Creación y configuración de una aplicación
 Después de crear el área de trabajo de la aplicación y de asignar los roles específicos de los colaboradores, le interesa agregar contenido al área de trabajo. El contenido puede estar en forma de informes, paneles, conjuntos de datos, flujos de datos, etc. Una aplicación es una ventana de solo lectura publicada para ver los datos que permite la distribución y la visualización masivas. Cuando esté listo para compartir aplicaciones con los usuarios, puede publicar la aplicación. Este proceso requiere una licencia de Power BI Pro. La utilización y la visualización de una aplicación requieren una licencia de Pro o una capacidad Premium que las respalden.
 
+Después de agregar el contenido al área de trabajo de la aplicación, puede crear la aplicación. Vaya al área de trabajo y, en la cinta, seleccione + Nuevo, tal y como se muestra en la siguiente captura de pantalla. En esta cinta, puede optar por crear un informe, un conjunto de datos, un conjunto de datos de streaming o un flujo de datos, entre otras cosas.
+
+![image](https://user-images.githubusercontent.com/11634026/184982357-cc1d21d8-3e22-406b-9fc0-2fb01e296025.png)
+
+También puede seleccionar el botón Obtener datos en la esquina inferior izquierda de la barra de navegación y, luego, importar los informes ya existentes desde Power BI Desktop para agregarlos a la aplicación del área de trabajo.
+
+Además, puede configurar la aplicación y activar la opción para incluir el informe o el panel en la aplicación al publicarla.
+Si no quiere incluir este informe o panel en la aplicación, puede desactivar esta opción.
+
+![image](https://user-images.githubusercontent.com/11634026/184982447-dedf8e58-a674-493b-91bc-804e07f5f67a.png)
+
+Cuando esté listo para publicar la aplicación con su colección de informes, paneles y conjuntos de datos, vuelva al área de trabajo y seleccione Crear aplicación.
+
+Puede compilar la aplicación asignándole un nombre, agregando una descripción y, si es necesario, agregando un logotipo o un color de tema.
+
+![image](https://user-images.githubusercontent.com/11634026/184982559-79986f73-bdd8-4d3c-90aa-e1d4f56139bf.png)
+
+En la pestaña Navegación, puede cambiar el orden en el que el contenido se orienta al usuario creando un panel de navegación personalizado.
+Por ejemplo, puede modificar el nombre del contenido, cambiar el vínculo y agregarlo a una sección específica en el panel de navegación. También puede agregar contenido externo a Power BI a través de un vínculo. Este contenido externo también puede incluirse en el área de contenido. Por ejemplo, a un vídeo de YouTube o un conjunto de diapositivas de PowerPoint debe corresponder una dirección URL de inserción, no la dirección URL original.
+
+![image](https://user-images.githubusercontent.com/11634026/184982637-ebdfa6ce-d014-4786-a7f5-e3ce0a6689e5.png)
+
+En la pestaña Permisos, puede conceder acceso a todos los usuarios de la organización o elegir los usuarios que tienen acceso. También puede conceder permisos de compilación y uso compartido a los usuarios, lo que significa que pueden crear y compartir el contenido de la aplicación. La pestaña Permisos proporciona unas cuantas opciones adicionales. Con permisos de compilación, puede permitir que los usuarios se conecten a conjuntos de datos subyacentes para que puedan volver a usar y compilar sus propios informes mediante el mismo conjunto de datos. Los permisos de compilación son necesarios si los usuarios quieren exportar los datos subyacentes o generar nuevo contenido sobre los datos. También puede permitir que los usuarios solo creen una copia del informe para verlo en otra área de trabajo, donde pueden modificar y eliminar objetos visuales según sus necesidades. También puede conceder permisos a los usuarios para que puedan compartir informes y conjuntos de datos subyacentes.
+
+![image](https://user-images.githubusercontent.com/11634026/184982760-95ae0388-3fdd-4dfc-a945-06eb8b200abe.png)
+
+Después de realizar las modificaciones necesarias, si selecciona Publicar aplicación, esta se publicará. Después, obtendrá la siguiente pantalla con un vínculo que puede compartir con los usuarios.
+
+![image](https://user-images.githubusercontent.com/11634026/184982809-d639e9b2-d521-4fe5-b861-cb75f25cfb23.png)
+
+
+
+
 ![image](https://user-images.githubusercontent.com/11634026/183419439-f92e1c99-15b0-4d35-9d57-11a572add575.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183419469-998937dc-46c5-401b-9235-268481b8be75.png)
