@@ -61,6 +61,27 @@ Ahora debería poder ver los datos de las columnas que ha seleccionado para cada
 
 ![image](https://user-images.githubusercontent.com/11634026/184987690-d6986614-b564-4bde-be92-57f6765980f3.png)
 
+# Creación de parámetros de hipótesis
+Puede usar los parámetros de hipótesis para ejecutar escenarios y análisis de tipos de escenarios en los datos. Los parámetros e hipótesis son adiciones eficaces a los modelos de datos e informes de Power BI, ya que permiten consultar datos históricos para analizar los posibles resultados si se hubiera producido un escenario diferente.
+
+## Creación de un parámetro de hipótesis
+En la pestaña Modelado
+
+![image](https://user-images.githubusercontent.com/11634026/184988086-c806307f-c1ea-4b9c-b7ef-dd651662e953.png)
+
+Configure el nuevo parámetro en la ventana Parámetro de hipótesis.
+
+![image](https://user-images.githubusercontent.com/11634026/184988139-42eeb51b-23be-437e-8334-c2f95c3673a6.png)
+
+El nuevo objeto visual de segmentación aparecerá en la página del informe actual. Puede desplazar el control deslizante para ver el aumento de los números según la configuración que ha aplicado. También debería ver un nuevo campo para la tabla Porcentaje de previsión de ventas en el panel Campos y, al expandirlo, el parámetro de hipótesis debe estar seleccionado.
+
+![image](https://user-images.githubusercontent.com/11634026/184988339-3507d70b-3b08-4a9b-b1d3-919e580ea3cf.png)
+
+Del mismo modo, también debería ver que se ha creado una medida. Puede usar esta medida para visualizar el valor actual del parámetro de hipótesis.
+
+![image](https://user-images.githubusercontent.com/11634026/184988357-2831873d-e14d-48e8-b4b2-ba04b463cfa6.png)
+
+Después de haber creado un parámetro de hipótesis, el parámetro y la medida se convertirán en parte del modelo; por tanto, estarán disponibles en todo el informe y se pueden usar en otras páginas del informe.
 
 ![image](https://user-images.githubusercontent.com/11634026/183421870-b958db5b-f91e-49e6-8a12-8efb55b7890f.png)
 
