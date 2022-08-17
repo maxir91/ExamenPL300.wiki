@@ -144,6 +144,68 @@ La opción DirectQuery es útil si no quiere guardar copias locales de los datos
 ### Dual (modo compuesto)
 En el modo dual, puede identificar los datos que se van a importar directamente y los datos que se deben consultar. Todas las tablas que se incluyan en el informe serán el resultado de los modos Importar y DirectQuery. El uso del modo dual permite a Power BI elegir la forma más eficaz de recuperar los datos.
 
+# Corregir problemas de rendimiento
+En ocasiones, las organizaciones tienen que solucionar problemas de rendimiento al ejecutar informes. Power BI proporciona la herramienta _**Analizador de rendimiento**_ para ayudar a solucionar problemas y optimizar el proceso.
+
+## Optimización del rendimiento en Power Query
+> El rendimiento de Power Query depende del rendimiento en el nivel de origen de datos.
+
+_**Power Query saca partido del buen rendimiento en el origen de datos a través de una técnica denominada "plegado de consultas" (Query Folding).**_
+
+### Plegado de consultas (Query Folding)
+El plegado de consultas del Editor de Power Query ayuda a aumentar el rendimiento de los informes de Power BI. El plegado de consultas es el proceso por el que las transformaciones y las modificaciones realizadas en el Editor de Power Query se siguen de forma simultánea como consultas nativas, o simples instrucciones SQL Select, mientras se realizan transformaciones activamente. _**La razón para implementar este proceso consiste en asegurarse de que estas transformaciones puedan tener lugar en el servidor de origen de datos original**_ y los recursos informáticos de Power BI no se sobrecarguen.
+
+Puede usar Power Query para cargar datos en Power BI. Con el Editor de Power Query, puede realizar transformaciones adicionales en los datos, como cambiar el nombre de las columnas o eliminarlas, o bien anexar, analizar, filtrar o agrupar los datos.
+
+Entre las ventajas del plegado de consultas se incluyen las siguientes:
+
+* _**Mayor eficacia en las actualizaciones incrementales y de datos**_. Cuando se importan tablas de datos mediante el plegado de consultas, Power BI asigna mejor los recursos y actualiza los datos con más rapidez, ya que no tiene que ejecutarse en cada transformación localmente.
+
+* _**Compatibilidad automática con los modos de almacenamiento DirectQuery y Dual**_. Todos los orígenes de datos de los modos de almacenamiento DirectQuery y Dual deben tener capacidades de procesamiento de servidor back-end para crear una conexión directa, lo que significa que el plegado de consultas es una función automática que se puede usar. Si todas las transformaciones se pueden reducir a una sola instrucción Select, puede producirse el plegado de consultas.
+
+Después de agregar un nuevo origen de datos mediante Power Query, y una vez que se le haya redirigido al Editor de Power Query, vaya al panel de Configuración de la consulta y haga clic con el botón derecho en el último paso aplicado.
+
+![image](https://user-images.githubusercontent.com/11634026/185245648-57099c38-c38c-44ce-b5ff-bf4e9d7a9fd5.png)
+
+
+Si la opción Ver consulta nativa no está disponible (es decir, no se muestra en negrita), el plegado de consulta no es posible para este paso y tendrá que retroceder al área Pasos aplicados hasta llegar al paso en el que esté disponible Ver consulta nativa (mostrado en negrita). Este proceso revelará la consulta nativa que se usa para transformar el conjunto de datos.
+
+Las consultas nativas no son posibles para las transformaciones siguientes:
+
+* Agregar una columna de índice
+
+* Combinar y anexar columnas de tablas diferentes con dos orígenes diferentes
+
+* Cambiar el tipo de datos de una columna
+
+Una buena pauta que conviene recordar es que, si se puede traducir una transformación en una instrucción SQL Select, que incluya operadores y cláusulas como GROUP BY, SORT BY, WHERE, UNION ALL y JOIN, se puede usar el plegado de consultas.
+
+Aunque el plegado de consultas es una opción para optimizar el rendimiento al recuperar, importar y preparar los datos, otra opción es el Diagnóstico de consultas.
+
+## Diagnóstico de consultas
+Otra herramienta que se puede usar para estudiar el rendimiento de las consultas es el Diagnóstico de consultas. Esta característica permite determinar qué cuellos de botella existen (en caso de que los haya) al cargar y transformar los datos, actualizarlos en Power Query, ejecutar instrucciones SQL en el editor de consultas, etc.
+
+Para acceder al Diagnóstico de consultas en el Editor de Power Query, vaya a Herramientas en la cinta de opciones Inicio. Cuando esté listo para empezar a transformar los datos o realizar otras modificaciones en el Editor de Power Query, seleccione Iniciar diagnósticos en la sección Diagnósticos de la sesión. Cuando haya terminado, asegúrese de seleccionar Detener diagnósticos.
+
+![image](https://user-images.githubusercontent.com/11634026/185245814-5f87ada6-3783-4641-bc39-84635e7fad39.png)
+
+Al seleccionar Paso del diagnóstico, se muestra el tiempo que se tarda en ejecutar el paso. Esto puede indicarle si un paso tarda más tiempo en completarse que otros, lo que servirá como punto de partida para una investigación más detallada.
+
+![image](https://user-images.githubusercontent.com/11634026/185245916-fdf321b5-c2aa-46d7-84fa-30fb42a37b5a.png)
+
+## Otras técnicas para optimizar el rendimiento  
+Existen otras maneras de optimizar el rendimiento de las consultas en Power BI, como las siguientes:
+
+* _**Procesar tantos datos como sea posible en el origen de datos inicial**_. Power Query y el Editor de Power Query permiten procesar datos, pero la potencia de procesamiento necesaria para completar esta tarea puede reducir el rendimiento en otras áreas de los informes. Por lo general, se recomienda procesar lo máximo posible en el origen de datos nativo.
+
+* _**Usar consultas SQL nativas**_. Cuando use DirectQuery para las bases de datos SQL, como el caso de nuestro escenario, asegúrese de no extraer datos de procedimientos almacenados o expresiones de tabla común (CTE).
+
+* _**Separar la fecha y la hora, si están enlazadas**_. Si alguna de las tablas tiene columnas que combinan la fecha y la hora, asegúrese de separarlas en columnas distintas antes de importarlas en Power BI. De esta manera, aumentarán las capacidades de compresión.
+
+
+--- BORRAR
+
+
 ![image](https://user-images.githubusercontent.com/11634026/183396048-d55a8a1f-359e-42dc-8e89-43ff0abae668.png)
 
 Otra herramienta que se puede usar para estudiar el rendimiento de las consultas es el Diagnóstico de consultas. Esta característica permite determinar qué cuellos de botella existen (en caso de que los haya) al cargar y transformar los datos, actualizarlos en Power Query, ejecutar instrucciones SQL en el editor de consultas, etc.
