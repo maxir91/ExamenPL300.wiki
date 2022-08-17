@@ -1,4 +1,4 @@
-# Get data from various data sources
+# Obtención de datos
 
 ![image](https://user-images.githubusercontent.com/11634026/183395557-4735b8d6-92da-4df2-9323-fd329beef0a7.png)
 
