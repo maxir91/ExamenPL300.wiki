@@ -81,12 +81,24 @@ En Power Query, seleccione el botón  ampliador situado a la derecha del encabez
 Los datos ahora parecen una tabla con filas y columnas. Los datos de Cosmos DB ya pueden relacionarse con los de otros orígenes de datos y usarse en un informe de Power BI.
 
 ## Servicios en línea
+Para llevar a cabo sus operaciones cotidianas, las organizaciones suelen usar diversas aplicaciones de software, como SharePoint, OneDrive, Dynamics 365, Google Analytics, etc. Estas aplicaciones generan sus propios datos.
+
+### Conexión con los datos de una aplicación
+Cuando se conecte a los datos de una aplicación, comenzará de la misma forma que al conectarse a otros orígenes de datos, es decir, seleccionará la característica  Obtener datos en Power BI Desktop. Después, elija la opción que necesite en la categoría  Servicios en línea . En este ejemplo, seleccionará Lista de SharePoint Online.  
+Una vez que haya seleccionado Conectar, se le pedirá la dirección URL de SharePoint. Esta dirección URL es la que se usa para iniciar sesión en el sitio de SharePoint a través de un explorador web. Puede copiar la dirección URL del sitio de SharePoint y pegarla en la ventana de conexión de Power BI. No es necesario escribir la ruta completa del archivo de dirección URL. Basta con cargar la dirección URL del sitio, ya que, cuando esté conectado, podrá seleccionar la lista específica que quiera cargar.
+
+![image](https://user-images.githubusercontent.com/11634026/185243426-c96d7b76-c514-4320-9eb2-084002338646.png)
+
+Después de especificar la dirección URL, seleccione  Aceptar. Power BI debe autorizar la conexión a SharePoint.
+
+![image](https://user-images.githubusercontent.com/11634026/185243465-3c5a8853-4cb9-4e2a-ba82-af27a6ecfcaf.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183395719-d547daa3-c97c-4ef0-b932-9933f8c8a5e5.png)
 
+## Azure Analysis Services
+
 ![image](https://user-images.githubusercontent.com/11634026/183395776-7f92b69c-446a-481e-9f59-d3169c15843f.png)
 
-## Azure Analysis Services
 Azure Analysis Services es un producto de Azure que permite ingerir datos de varios orígenes de datos, generar relaciones entre los datos y crear cálculos en ellos. Los cálculos se generan mediante el uso de expresiones de análisis de datos (DAX). Azure Analysis Services es similar a la tecnología de almacenamiento y modelado de datos de Power BI.
 Las principales diferencias entre los cubos de Azure Analysis Services y SQL Server son estas:
 * Los cubos de Analysis Services ya tienen cálculos.
