@@ -59,6 +59,11 @@ Después de crear una conexión a un origen de datos y de cargar los datos en Po
 
 También puede cambiar la configuración del origen de datos desde Power Query. Seleccione la tabla y elija la opción  Configuración de origen de datos  en la cinta de opciones Inicio . También puede ir al panel  Configuración de la consulta  en el lado derecho de la pantalla y seleccionar el icono de configuración situado junto a Origen (o hacer doble clic en Origen). 
 
+![image](https://user-images.githubusercontent.com/11634026/185241998-e2a55f0f-0f79-45e4-9440-3565c24732da.png)
+
+## Base de datos NoSQL
+Algunas organizaciones no usan bases de datos relacionales, sino una base de datos  NoSQL . Una base de datos NoSQL (también denominada "no solo SQL" o  no relacional) es un tipo de base de datos flexible que no usa tablas para almacenar datos.  
+
 ![image](https://user-images.githubusercontent.com/11634026/183395671-ee614935-fa8a-4d71-963c-759bad50195b.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183395719-d547daa3-c97c-4ef0-b932-9933f8c8a5e5.png)
