@@ -202,43 +202,45 @@ Existen otras maneras de optimizar el rendimiento de las consultas en Power BI, 
 
 * _**Separar la fecha y la hora, si están enlazadas**_. Si alguna de las tablas tiene columnas que combinan la fecha y la hora, asegúrese de separarlas en columnas distintas antes de importarlas en Power BI. De esta manera, aumentarán las capacidades de compresión.
 
-
---- BORRAR
-
-
-![image](https://user-images.githubusercontent.com/11634026/183396048-d55a8a1f-359e-42dc-8e89-43ff0abae668.png)
-
-Otra herramienta que se puede usar para estudiar el rendimiento de las consultas es el Diagnóstico de consultas. Esta característica permite determinar qué cuellos de botella existen (en caso de que los haya) al cargar y transformar los datos, actualizarlos en Power Query, ejecutar instrucciones SQL en el editor de consultas, etc.
-Al seleccionar Paso del diagnóstico, se muestra el tiempo que se tarda en ejecutar el paso. Esto puede indicarle si un paso tarda más tiempo en completarse que otros, lo que servirá como punto de partida para una investigación más detallada.
-Esta herramienta es útil para analizar el rendimiento en Power Query al llevar a cabo tareas como la carga de conjuntos de datos, la ejecución de actualizaciones de datos o la realización de otras tareas de transformación.
-
-![image](https://user-images.githubusercontent.com/11634026/183396099-5ed0577e-b078-472c-a19a-26bd1d15b28b.png)
-
-El rendimiento de Power Query depende del rendimiento en el nivel de origen de datos. La diversidad de orígenes de datos que ofrece Power Query es muy amplia, así como las técnicas de optimización del rendimiento para cada origen, también muy variadas. Por ejemplo, si extrae datos de un servidor Microsoft SQL Server, debe seguir las instrucciones del producto para la optimización del rendimiento. Entre las técnicas recomendables de optimización del rendimiento de SQL Server se incluye la creación de índices
-
-![image](https://user-images.githubusercontent.com/11634026/183396193-01204e33-4684-4d04-a395-801cc6f3ddb6.png)
-
-Ayuda a aumentar el rendimiento de los informes de Power BI. El plegado de consultas es el proceso por el que las transformaciones y las modificaciones realizadas en el Editor de Power Query se siguen de forma simultánea como consultas nativas, o simples instrucciones SQL Select, mientras se realizan transformaciones activamente. La razón para implementar este proceso consiste en asegurarse de que estas transformaciones puedan tener lugar en el servidor de origen de datos original y los recursos informáticos de Power BI no se sobrecarguen.
-
-Ventajas:
-
-* Mayor eficacia en las actualizaciones incrementales y de datos. Cuando se importan tablas de datos mediante el plegado de consultas, Power BI asigna mejor los recursos y actualiza los datos con más rapidez, ya que no tiene que ejecutarse en cada transformación localmente.
-
-* Compatibilidad automática con los modos de almacenamiento DirectQuery y Dual. Todos los orígenes de datos de los modos de almacenamiento DirectQuery y Dual deben tener capacidades de procesamiento de servidor back-end para crear una conexión directa, lo que significa que el plegado de consultas es una función automática que se puede usar. Si todas las transformaciones se pueden reducir a una sola instrucción Select, puede producirse el plegado de consultas.
-
-Si la opción Ver consulta nativa no está disponible (es decir, no se muestra en negrita), el plegado de consulta no es posible para este paso y tendrá que retroceder al área Pasos aplicados hasta llegar al paso en el que esté disponible Ver consulta nativa (mostrado en negrita). Este proceso revelará la consulta nativa que se usa para transformar el conjunto de datos.
-
-Las consultas nativas no son posibles para las transformaciones siguientes:
-
-* Agregar una columna de índice
-* Combinar y anexar columnas de tablas diferentes con dos orígenes diferentes
-* Cambiar el tipo de datos de una columna
-
-Una buena pauta que conviene recordar es que, si se puede traducir una transformación en una instrucción SQL Select, que incluya operadores y cláusulas como GROUP BY, SORT BY, WHERE, UNION ALL y JOIN, se puede usar el plegado de consultas.
-
 ![image](https://user-images.githubusercontent.com/11634026/183396212-2d2d7705-4e1a-460f-badb-ebc22b0c7a35.png)
 
-# Resolve Data Errors
+# Resolver errores de importación de datos
+
+## Tiempo de espera agotado para la consulta
+En los sistemas de origen relacional, es habitual que muchas personas usen simultáneamente los mismos datos de la misma base de datos. Algunos sistemas relacionales y sus administradores procuran restringir que un usuario monopolice todos los recursos de hardware. Para ello, establecen un tiempo de espera de consulta. Estos tiempos de espera se pueden configurar para cualquier intervalo de tiempo, desde tan solo cinco segundos hasta un máximo de 30 minutos.
+
+![image](https://user-images.githubusercontent.com/11634026/185246283-4432a55c-1d03-490c-9201-319f2a1762ea.png)
+
+## No se han encontrado datos en formato de tabla
+En ocasiones, es posible que aparezca el error "No se han encontrado datos en formato de tabla" al importar datos de Microsoft Excel. Afortunadamente, el error se explica por sí mismo. Power BI espera encontrar datos con formato de tabla de Excel. El evento de error indica la solución. Lleve a cabo los pasos siguientes para resolver el problema:
+
+* Abra el libro de Excel y resalte los datos que quiere importar.
+
+* Presione el método abreviado de teclado Ctrl+T. La primera fila probablemente incluirá los encabezados de columna.
+
+* Compruebe que los encabezados de columna reflejan el nombre que quiere asignar a las columnas. Después, pruebe a volver a importar los datos de Excel. Esta vez debería funcionar.
+
+![image](https://user-images.githubusercontent.com/11634026/185246398-3be31711-f366-465b-8065-8b406499cadb.png)
+
+## No se encontró el archivo
+Al importar datos de un archivo, podría obtener un error de tipo "No se encontró el archivo".
+
+![image](https://user-images.githubusercontent.com/11634026/185246429-da3e3de0-fd6a-49d4-8298-c05b9c3de091.png)
+
+Normalmente, este error se produce porque las ubicaciones o los permisos de los archivos han cambiado.
+
+## Errores de tipo de datos
+A veces, al importar datos en Power BI, las columnas aparecen en blanco. Esta situación se produce como consecuencia de un error al interpretar el tipo de datos en Power BI. La solución de este error es única del origen de datos. Por ejemplo, si está importando datos de SQL Server y ve columnas en blanco, podría intentar realizar una conversión al tipo de datos correcto en la consulta.
+
+En lugar de usar esta consulta:
+
+> SELECT CustomerPostalCode FROM Sales.Customers
+
+Use esta:
+
+> SELECT CAST(CustomerPostalCode as varchar(10)) FROM Sales.Customers
+
+_**Al especificar el tipo correcto en el origen de datos, se eliminan muchos de estos errores comunes en los orígenes de datos.**_
 
 ![image](https://user-images.githubusercontent.com/11634026/183396492-4bb5dbbd-09d4-418f-8b96-6ae991ceaaa0.png)
 
