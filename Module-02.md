@@ -66,6 +66,22 @@ Algunas organizaciones no usan bases de datos relacionales, sino una base de dat
 
 ![image](https://user-images.githubusercontent.com/11634026/183395671-ee614935-fa8a-4d71-963c-759bad50195b.png)
 
+###  Importación de un archivo JSON
+Es necesario extraer y normalizar los registros de tipo JSON para poder informar sobre ellos, por lo que debe transformar los datos antes de cargarlos en Power BI Desktop.
+Una vez que se haya conectado a la cuenta de la base de datos, se abrirá la ventana  Navegador , en la que se mostrará una lista de las bases de datos en dicha cuenta. Seleccione la tabla que quiere importar.
+
+![image](https://user-images.githubusercontent.com/11634026/185242418-b02d163a-15f4-498b-9127-6f5914e85d13.png)
+
+En Power Query, seleccione el botón  ampliador situado a la derecha del encabezado  Column1 , que mostrará el menú contextual con una lista de campos. Seleccione los campos que quiere cargar en Power BI Desktop, desactive la casilla  Usar el nombre de columna original como prefijo  y seleccione  Aceptar.
+
+![image](https://user-images.githubusercontent.com/11634026/185242508-fdcd3714-2da8-4e55-af2a-553d1250bdc9.png)
+
+![image](https://user-images.githubusercontent.com/11634026/185242541-ab8acbee-84d2-4076-8a0e-30b4a5895878.png)
+
+Los datos ahora parecen una tabla con filas y columnas. Los datos de Cosmos DB ya pueden relacionarse con los de otros orígenes de datos y usarse en un informe de Power BI.
+
+## Servicios en línea
+
 ![image](https://user-images.githubusercontent.com/11634026/183395719-d547daa3-c97c-4ef0-b932-9933f8c8a5e5.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183395776-7f92b69c-446a-481e-9f59-d3169c15843f.png)
