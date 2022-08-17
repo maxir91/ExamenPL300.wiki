@@ -102,8 +102,28 @@ Las principales diferencias entre los cubos de Azure Analysis Services y SQL Ser
 * Los cubos de Analysis Services ya tienen cálculos.
 * Si no necesita una tabla completa, puede consultar los datos directamente. En lugar de usar Transact-SQL (T-SQL) para consultar los datos, como haría en SQL Server, puede usar expresiones multidimensionales (MDX) o expresiones de análisis de datos (DAX).
 
-## Conexión con los datos de Azure Analysis Services  
+## Azure Analysis Services 
+Azure Analysis Services es un producto de Azure que permite ingerir datos de varios orígenes de datos, generar relaciones entre los datos y crear cálculos en ellos. Los cálculos se generan mediante el uso de expresiones de análisis de datos (DAX). Azure Analysis Services es similar a la tecnología de almacenamiento y modelado de datos de Power BI.
+
+La obtención de datos de cubos de Azure Analysis Services es similar a la obtención de datos de SQL Server, en el sentido de que se puede hacer lo siguiente:
+
+* Autenticarse en el servidor.
+
+* Elegir el cubo que se quiere usar.
+
+* Seleccionar las tablas que se necesitan.
+
+Las principales diferencias entre los cubos de Azure Analysis Services y SQL Server son estas:
+
+* Los cubos de Analysis Services ya tienen cálculos.
+
+* Si no necesita una tabla completa, puede consultar los datos directamente. En lugar de usar Transact-SQL (T-SQL) para consultar los datos, como haría en SQL Server, puede usar expresiones multidimensionales (MDX) o expresiones de análisis de datos (DAX).
+
+### Conexión con los datos de Azure Analysis Services
 Al seleccionar Analysis Services, se le solicitará la dirección del servidor y el nombre de la base de datos con dos opciones: Importar y Conectar en directo.
+
+![image](https://user-images.githubusercontent.com/11634026/185244288-8c9dd53c-afd0-4f2e-841d-7c694ceb70fb.png)
+
 El uso de la opción Conectar en directo ayuda a mantener los datos y los cálculos de DAX en su ubicación original, sin necesidad de importarlos todos en Power BI. Azure Analysis Services puede tener una programación de actualización rápida, lo que significa que, cuando se actualizan los datos en el servicio, los informes de Power BI se actualizan de inmediato, sin que haya que iniciar una programación de actualización de Power BI. Este proceso puede mejorar la pertinencia de los datos del informe.
 
 ![image](https://user-images.githubusercontent.com/11634026/183395888-4f73a8fc-f649-473c-8e8f-50f4d69042a2.png)
@@ -121,13 +141,13 @@ Puede elegir entre tres tipos de modos de almacenamiento diferentes:
 
 Para acceder a los modos de almacenamiento, cambie a la vista Modelo, seleccione una tabla de datos y, en el panel Propiedades que aparece, elija el modo que quiere usar en la lista desplegable Modo de almacenamiento.
 
-## Modo Importar
+### Modo Importar
 El modo Importar permite crear una copia local de Power BI de los conjuntos de datos desde el origen de datos. Puede usar todas las características del servicio Power BI con este modo de almacenamiento, como Preguntas y respuestas y Conclusiones rápidas. Las actualizaciones de datos se pueden programar a petición. El modo Importar es el valor predeterminado a la hora de crear informes de Power BI.
 
-## Modo DirectQuery
+### Modo DirectQuery
 La opción DirectQuery es útil si no quiere guardar copias locales de los datos porque los datos no se almacenarán en caché. En su lugar, puede consultar las tablas específicas que necesite mediante consultas nativas de Power BI y los datos necesarios se recuperarán del origen de datos subyacente. Básicamente, está creando una conexión directa al origen de datos. El uso de este modelo garantiza que se vean siempre los datos más actualizados y que se cumplan todos los requisitos de seguridad. Además, este modo es adecuado cuando se tienen grandes conjuntos de datos de los que extraer datos. En lugar de cargar grandes cantidades de datos en Power BI, ya que ralentiza el rendimiento, puede usar DirectQuery para crear una conexión al origen y, al mismo tiempo, resolver los problemas de latencia de los datos.
 
-## Dual (modo compuesto)
+### Dual (modo compuesto)
 En el modo dual, puede identificar los datos que se van a importar directamente y los datos que se deben consultar. Todas las tablas que se incluyan en el informe serán el resultado de los modos Importar y DirectQuery. El uso del modo dual permite a Power BI elegir la forma más eficaz de recuperar los datos.
 
 ![image](https://user-images.githubusercontent.com/11634026/183396048-d55a8a1f-359e-42dc-8e89-43ff0abae668.png)
