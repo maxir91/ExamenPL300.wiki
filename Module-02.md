@@ -98,12 +98,6 @@ Después de especificar la dirección URL, seleccione  Aceptar. Power BI debe au
 ![image](https://user-images.githubusercontent.com/11634026/183395776-7f92b69c-446a-481e-9f59-d3169c15843f.png)
 
 Azure Analysis Services es un producto de Azure que permite ingerir datos de varios orígenes de datos, generar relaciones entre los datos y crear cálculos en ellos. Los cálculos se generan mediante el uso de expresiones de análisis de datos (DAX). Azure Analysis Services es similar a la tecnología de almacenamiento y modelado de datos de Power BI.
-Las principales diferencias entre los cubos de Azure Analysis Services y SQL Server son estas:
-* Los cubos de Analysis Services ya tienen cálculos.
-* Si no necesita una tabla completa, puede consultar los datos directamente. En lugar de usar Transact-SQL (T-SQL) para consultar los datos, como haría en SQL Server, puede usar expresiones multidimensionales (MDX) o expresiones de análisis de datos (DAX).
-
-## Azure Analysis Services 
-Azure Analysis Services es un producto de Azure que permite ingerir datos de varios orígenes de datos, generar relaciones entre los datos y crear cálculos en ellos. Los cálculos se generan mediante el uso de expresiones de análisis de datos (DAX). Azure Analysis Services es similar a la tecnología de almacenamiento y modelado de datos de Power BI.
 
 La obtención de datos de cubos de Azure Analysis Services es similar a la obtención de datos de SQL Server, en el sentido de que se puede hacer lo siguiente:
 
