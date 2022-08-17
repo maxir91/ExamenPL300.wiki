@@ -22,7 +22,7 @@ Puede haber archivos de Excel en las siguientes ubicaciones:
 
 ![image](https://user-images.githubusercontent.com/11634026/185240891-c9bec73e-0e3f-49dd-be6d-5da9ce786fbf.png)
 
-# Cambio del archivo de origen
+### Cambio del archivo de origen
 Es posible que tenga que cambiar la ubicación de un archivo de origen para un origen de datos durante el desarrollo o en caso de que la ubicación de almacenamiento de un archivo cambie. Para mantener los informes actualizados, deberá actualizar las rutas de conexión de los archivos en Power BI.
 Power Query proporciona varias formas de llevar a cabo esta tarea para que pueda realizar este tipo de cambio cuando sea necesario.
 
@@ -46,7 +46,13 @@ Una vez que haya agregado los nombres del servidor y de la base de datos, se le 
 
 3) _**Cuenta de Microsoft**_ : use las credenciales de la cuenta de Microsoft. Esta opción suele usarse para los servicios de Azure.
 
-## Modificación de la configuración del origen de datos  
+### Importación de los datos mediante la escritura de una consulta SQL  
+Otra manera de importar datos consiste en escribir una consulta SQL para especificar solo las tablas y las columnas que se necesitan.
+Para escribir una consulta SQL, en la ventana  Base de datos SQL Server , escriba los nombres del servidor y de la base de datos y, luego, seleccione la flecha situada junto a  Opciones avanzadas para expandir esta sección y ver las opciones. En el cuadro  Instrucción SQL , escriba la instrucción de consulta y seleccione Aceptar.
+
+![image](https://user-images.githubusercontent.com/11634026/185241852-8de5b6bb-87e0-4d44-bc75-c546f02ec7a2.png)
+
+### Modificación de la configuración del origen de datos  
 Después de crear una conexión a un origen de datos y de cargar los datos en Power BI Desktop, puede regresar en cualquier momento y cambiar la configuración de conexión. Esta acción suele ser necesaria cuando lo requiere una directiva de seguridad de la organización, por ejemplo, si es necesario actualizar la contraseña cada 90 días. Puede cambiar el origen de datos, editar los permisos o borrarlos.
 
 ![image](https://user-images.githubusercontent.com/11634026/183454716-5c821e08-11ae-4795-b856-fa503d781d12.png)
