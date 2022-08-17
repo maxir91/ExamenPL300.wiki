@@ -93,8 +93,6 @@ Después de especificar la dirección URL, seleccione  Aceptar. Power BI debe au
 
 ![image](https://user-images.githubusercontent.com/11634026/185243465-3c5a8853-4cb9-4e2a-ba82-af27a6ecfcaf.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183395719-d547daa3-c97c-4ef0-b932-9933f8c8a5e5.png)
-
 ## Azure Analysis Services
 
 ![image](https://user-images.githubusercontent.com/11634026/183395776-7f92b69c-446a-481e-9f59-d3169c15843f.png)
@@ -110,7 +108,8 @@ El uso de la opción Conectar en directo ayuda a mantener los datos y los cálcu
 
 ![image](https://user-images.githubusercontent.com/11634026/183395888-4f73a8fc-f649-473c-8e8f-50f4d69042a2.png)
 
-# Optimize Performance
+# Selección de un modo de almacenamiento
+La forma más popular de usar datos en Power BI consiste en importarlos en un conjunto de datos de Power BI. La importación de datos conlleva su almacenamiento en el archivo de Power BI y su publicación junto con los informes de Power BI.
 
 ![image](https://user-images.githubusercontent.com/11634026/183395961-1905e1c5-21f4-45a3-b74d-d0fe8e8276ec.png)
 
