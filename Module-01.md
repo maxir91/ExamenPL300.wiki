@@ -1,4 +1,5 @@
-# Data Analytics and Microsoft
+# Información general sobre el análisis de datos
+Antes de que los datos se puedan usar para contar una historia, se deben someter a un proceso que permita usarlos en la historia. El análisis de datos es el proceso de identificar, limpiar, transformar y modelar los datos para detectar información significativa y útil. Después, los datos se convierten en una historia a través de informes para el análisis con el fin de admitir el proceso crítico de toma de decisiones.
 
 ![image](https://user-images.githubusercontent.com/11634026/183394746-cc6c966e-952a-4175-bfad-58d0e24fbbb6.png)
 
