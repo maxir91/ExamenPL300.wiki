@@ -84,6 +84,17 @@ Microsoft Power BI es una colección de servicios de software, aplicaciones y co
 Power BI consta de una aplicación de escritorio de Microsoft Windows denominada Power BI Desktop, un servicio SaaS (software como servicio) en línea denominado servicio Power BI, y aplicaciones móviles de Power BI disponibles en cualquier dispositivo, con aplicaciones de BI nativas para Windows, iOS y Android.
 Estos tres elementos, Desktop, el servicio y las aplicaciones móviles, están diseñados para permitir a los usuarios crear, compartir y utilizar información empresarial de la forma que les resulte más eficaz para su rol.
 
+# Uso de Power BI
+El flujo habitual de actividad presenta un aspecto similar al siguiente:
+
+1) Integrar datos en Power BI Desktop y crear un informe.
+
+2) Publicarlo en el servicio Power BI, donde podrá crear nuevas visualizaciones o compilar paneles.
+
+3) Compartir los paneles con otros usuarios, especialmente con personas que se estén desplazando.
+
+4) Ver informes y paneles compartidos e interactuar con ellos en aplicaciones de Power BI Mobile.
+
 # Bloques de creación de Power BI
 
 * Visualizaciones
