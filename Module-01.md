@@ -72,9 +72,12 @@ La administración del contenido ayuda a fomentar la colaboración entre equipos
 
 ![image](https://user-images.githubusercontent.com/11634026/183394845-4e3d0533-e18e-43c3-bd92-7e35c112bc80.png)
 
-# Getting Started with Power BI
+# Introducción Power BI
+Microsoft Power BI es una colección de servicios de software, aplicaciones y conectores que funcionan conjuntamente para convertir orígenes de datos sin relación entre sí en información coherente, interactiva y atractiva visualmente. Tanto si se trata de un sencillo libro de Microsoft Excel como de una colección de almacenes de datos híbridos locales o basados en la nube, Power BI le permite conectar fácilmente los orígenes de datos, visualizar o descubrir lo más importante y compartirlo con quien quiera.
 
 ![image](https://user-images.githubusercontent.com/11634026/183394889-7125fd50-d98f-4134-8343-6833e3f923bc.png)
+
+## Partes de Power BI
 
 ![image](https://user-images.githubusercontent.com/11634026/183394925-e0803a4a-edb1-46dd-8853-6ccd758f2a0c.png)
 
