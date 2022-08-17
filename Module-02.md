@@ -2,7 +2,25 @@
 
 ![image](https://user-images.githubusercontent.com/11634026/183395557-4735b8d6-92da-4df2-9323-fd329beef0a7.png)
 
+## Archivos
+A menudo, las organizaciones exportan y almacenan datos en archivos. Uno de los posibles formatos de archivo es el archivo plano. Un archivo plano es aquel que solo tiene una tabla de datos y en el que cada fila de datos está en la misma estructura. El archivo no contiene jerarquías. Probablemente, estará familiarizado con los tipos más comunes de archivos planos: los archivos de valores separados por comas (.csv), los archivos de texto delimitado (.txt) y los archivos de ancho fijo. Otro tipo serían los archivos de salida de diversas aplicaciones, como los libros de Microsoft Excel (.xlsx).
+
 ![image](https://user-images.githubusercontent.com/11634026/183395612-732bfa53-1913-4482-ba34-7e9ab2a218a9.png)
+
+Ubicación del archivo plano
+El primer paso es determinar qué ubicación de archivo desea utilizar para exportar y almacenar los datos.
+
+Puede haber archivos de Excel en las siguientes ubicaciones:
+
+* _**Local**_: puede importar datos de un archivo local en Power BI. El archivo no se mueve a Power BI y no permanece vinculado. En su lugar, se crea un conjunto de datos en Power BI, donde se cargan los datos del archivo de Excel. Por lo tanto, los cambios que se realicen en el archivo de Excel original no se reflejarán en el conjunto de datos de Power BI. Puede usar la importación de datos locales para los datos que no cambien.
+
+* _**OneDrive para la Empresa**_ : puede extraer datos de OneDrive para la Empresa en Power BI. Este método es eficaz para mantener sincronizados un archivo de Excel y el conjunto de datos, los informes y los paneles de Power BI. Power BI se conecta periódicamente al archivo en OneDrive. Si se encuentra algún cambio, el conjunto de datos, los informes y los paneles se actualizan automáticamente en Power BI.
+
+* _**OneDrive - Personal**_ : puede usar datos de archivos en una cuenta personal de OneDrive y aprovechar muchas de las ventajas que disfrutaría con OneDrive para la Empresa. Aun así, deberá iniciar sesión con su cuenta personal de OneDrive y seleccionar la opción Mantener la sesión iniciada.
+
+* _**SharePoint: **_el proceso de guardar archivos de Power BI Desktop en sitios de grupo de SharePoint es similar al de guardar en OneDrive para la Empresa. La principal diferencia es cómo se conecta al archivo desde Power BI. Puede especificar una dirección URL o conectarse a la carpeta raíz.
+
+![image](https://user-images.githubusercontent.com/11634026/185240891-c9bec73e-0e3f-49dd-be6d-5da9ce786fbf.png)
 
 # Cambio del archivo de origen
 Es posible que tenga que cambiar la ubicación de un archivo de origen para un origen de datos durante el desarrollo o en caso de que la ubicación de almacenamiento de un archivo cambie. Para mantener los informes actualizados, deberá actualizar las rutas de conexión de los archivos en Power BI.
@@ -11,6 +29,8 @@ Power Query proporciona varias formas de llevar a cabo esta tarea para que pueda
 * Configuración del origen de datos  
 * Configuración de consulta  
 * Editor avanzado
+
+> Si va a cambiar una ruta de acceso de archivo, asegúrese de volver a conectarse al mismo archivo con la misma estructura de archivos. Cualquier cambio estructural en un archivo, como eliminar columnas del archivo de origen o cambiarles el nombre, interrumpirá el modelo de informes.
 
 ![image](https://user-images.githubusercontent.com/11634026/183454135-18c6da01-0fb9-4e54-8b9b-8598822c8f87.png)
 
