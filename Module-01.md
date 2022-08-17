@@ -29,34 +29,34 @@ Las inferencias no son consultas estructuradas basadas en una base de datos de r
 ![image](https://user-images.githubusercontent.com/11634026/183394776-e0ec76c1-a2f1-4d18-b7da-0306bbcc7532.png)
 
 ## Analista de negocios
-Aunque existen algunas similitudes entre un analista de datos y un analista de negocios, el diferenciador clave entre ambos es lo que hacen con los datos. Un analista de negocios está más cerca de la empresa y es un especialista en la interpretación de los datos que proceden de la visualización.
+Aunque existen algunas similitudes entre un analista de datos y un analista de negocios, el diferenciador clave entre ambos es lo que hacen con los datos. _**Un analista de negocios está más cerca de la empresa y es un especialista en la interpretación de los datos que proceden de la visualización.**_
 
 ## Analista de datos
-Un analista de datos permite a las empresas maximizar el valor de sus recursos de datos a través de herramientas de visualización y creación de informes como Microsoft Power BI. El analista de datos es responsable de la generación de perfiles, la limpieza y la transformación de los datos. Sus responsabilidades también incluyen el diseño y la creación de modelos de datos escalables y eficaces, y la habilitación e implementación de las funciones de análisis avanzado en informes para su análisis. 
+_**Un analista de datos permite a las empresas maximizar el valor de sus recursos de datos a través de herramientas de visualización y creación de informes como Microsoft Power BI.**_ El analista de datos es responsable de la generación de perfiles, la limpieza y la transformación de los datos. Sus responsabilidades también incluyen el diseño y la creación de modelos de datos escalables y eficaces, y la habilitación e implementación de las funciones de análisis avanzado en informes para su análisis. 
 También es responsable de administrar los recursos de Power BI, incluidos los informes, paneles, áreas de trabajo y los conjuntos de datos subyacentes que se usan en los informes.
 
 ## Ingeniero de datos
-Los ingenieros de datos aprovisionan y configuran las tecnologías de plataforma de datos locales y en la nube. 
+_**Los ingenieros de datos aprovisionan y configuran las tecnologías de plataforma de datos locales y en la nube. **_
 Administran y protegen el flujo de datos estructurados y no estructurados procedentes de múltiples orígenes.
 Entre sus responsabilidades principales se incluye el uso de servicios datos locales y en la nube, y herramientas para la ingesta, la salida y la transformación de datos procedentes de múltiples orígenes.
 
 ## Científico de datos
-Los científicos de datos realizan un análisis avanzado para extraer valor de los datos. Su trabajo puede variar del análisis descriptivo al análisis predictivo. El análisis descriptivo evalúa los datos a través de un proceso conocido como análisis de datos exploratorio (EDA). El análisis predictivo se usa en el aprendizaje automático para aplicar técnicas de modelado que pueden detectar anomalías o patrones. Estos análisis son una parte importante de los modelos de previsión.
+_**Los científicos de datos realizan un análisis avanzado para extraer valor de los datos.**_ Su trabajo puede variar del análisis descriptivo al análisis predictivo. El análisis descriptivo evalúa los datos a través de un proceso conocido como análisis de datos exploratorio (EDA). El análisis predictivo se usa en el aprendizaje automático para aplicar técnicas de modelado que pueden detectar anomalías o patrones. Estos análisis son una parte importante de los modelos de previsión.
 
 ## Administrador de base de datos
-Un administrador de bases de datos implementa y administra los aspectos operativos de las soluciones de plataforma de datos híbridas y nativas de la nube que se basan en servicios de datos de Microsoft Azure y Microsoft SQL Server. También es responsable de la disponibilidad general y de las optimizaciones y el rendimiento coherentes de las soluciones de base de datos.
+_**Un administrador de bases de datos implementa y administra los aspectos operativos de las soluciones de plataforma de datos híbridas y nativas de la nube que se basan en servicios de datos de Microsoft Azure y Microsoft SQL Server.**_ También es responsable de la disponibilidad general y de las optimizaciones y el rendimiento coherentes de las soluciones de base de datos.
 El administrador de bases de datos también es responsable de administrar la seguridad general de los datos, y de conceder y restringir el acceso y los privilegios de los usuarios a los datos en función de las necesidades y los requisitos empresariales.
-
-![image](https://user-images.githubusercontent.com/11634026/183394812-485640af-8752-4db1-b54d-590f007b76f2.png)
 
 # Tareas del Analista de Datos
 
+![image](https://user-images.githubusercontent.com/11634026/183394812-485640af-8752-4db1-b54d-590f007b76f2.png)
+
 ## Preparación
-La preparación de datos consiste en tomar datos sin procesar y convertirlos en información de confianza y comprensible. Implica, entre otras cosas, garantizar la integridad de los datos, corregir datos incorrectos o inexactos, identificar los datos que falten, convertir datos de una estructura a otra o de un tipo a otro, o incluso una tarea tan sencilla como hacer que los datos sean más legibles.
+_**La preparación de datos consiste en tomar datos sin procesar y convertirlos en información de confianza y comprensible.**_ Implica, entre otras cosas, garantizar la integridad de los datos, corregir datos incorrectos o inexactos, identificar los datos que falten, convertir datos de una estructura a otra o de un tipo a otro, o incluso una tarea tan sencilla como hacer que los datos sean más legibles.
 Las garantías de privacidad y seguridad también son importantes. Estas pueden incluir la anonimización de los datos para evitar que se compartan en exceso o impedir que los usuarios vean información de identificación personal cuando no es necesario.
 
 ## Modelado
-Cuando los datos están en un estado correcto, están listos para modelarse. El modelado de datos es el proceso de determinar cómo se relacionan las tablas entre sí. Este proceso se realiza mediante la definición y creación de relaciones entre las tablas. A partir de ahí, puede mejorar el modelo si define métricas y agrega cálculos personalizados para enriquecer los datos.
+Cuando los datos están en un estado correcto, están listos para modelarse. E_**l modelado de datos es el proceso de determinar cómo se relacionan las tablas entre sí.**_ Este proceso se realiza mediante la definición y creación de relaciones entre las tablas. A partir de ahí, puede mejorar el modelo si define métricas y agrega cálculos personalizados para enriquecer los datos.
 El modelo es otro componente importante que tiene un efecto directo en el rendimiento del informe y el análisis de datos global. Un modelo mal diseñado puede tener un impacto drásticamente negativo en la precisión general y el rendimiento del informe. Por el contrario, un modelo bien diseñado con datos bien preparados garantizará un informe eficaz y de confianza.
 
 ## Visualización
@@ -64,7 +64,7 @@ Con las visualizaciones e interacciones adecuadas, puede proporcionar un informe
 Un aspecto importante de la visualización de datos es el diseño y la creación de informes para la accesibilidad. A medida que crea informes, es importante pensar en las personas que van a acceder a ellos y leerlos.
 
 ## Análisis
-La tarea de análisis es el paso importante de entender e interpretar la información que se muestra en el informe. En su rol como analista de datos, debe comprender las funciones analíticas de Power BI y usarlas para buscar conclusiones, identificar patrones y tendencias, predecir resultados y, después, comunicar esas conclusiones de una forma comprensible para todos.
+_**La tarea de análisis es el paso importante de entender e interpretar la información que se muestra en el informe. **_En su rol como analista de datos, debe comprender las funciones analíticas de Power BI y usarlas para buscar conclusiones, identificar patrones y tendencias, predecir resultados y, después, comunicar esas conclusiones de una forma comprensible para todos.
 
 ## Administración
 Power BI consta de muchos componentes, como informes, paneles, áreas de trabajo, conjuntos de datos y mucho más. Como analista de datos, es responsable de administrar estos recursos de Power BI, de supervisar el uso compartido y la distribución de elementos como informes y paneles, y de garantizar la seguridad de los recursos de Power BI.
