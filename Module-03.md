@@ -1,4 +1,4 @@
-# Shaping Data
+# Forma de los datos iniciales
 
 ![image](https://user-images.githubusercontent.com/11634026/183398760-5f753584-c90e-4d04-9b21-18245cff206b.png)
 
