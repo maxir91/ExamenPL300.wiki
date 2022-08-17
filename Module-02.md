@@ -18,7 +18,7 @@ Puede haber archivos de Excel en las siguientes ubicaciones:
 
 * _**OneDrive - Personal**_ : puede usar datos de archivos en una cuenta personal de OneDrive y aprovechar muchas de las ventajas que disfrutaría con OneDrive para la Empresa. Aun así, deberá iniciar sesión con su cuenta personal de OneDrive y seleccionar la opción Mantener la sesión iniciada.
 
-* _**SharePoint: **_el proceso de guardar archivos de Power BI Desktop en sitios de grupo de SharePoint es similar al de guardar en OneDrive para la Empresa. La principal diferencia es cómo se conecta al archivo desde Power BI. Puede especificar una dirección URL o conectarse a la carpeta raíz.
+* _**SharePoint**_ : el proceso de guardar archivos de Power BI Desktop en sitios de grupo de SharePoint es similar al de guardar en OneDrive para la Empresa. La principal diferencia es cómo se conecta al archivo desde Power BI. Puede especificar una dirección URL o conectarse a la carpeta raíz.
 
 ![image](https://user-images.githubusercontent.com/11634026/185240891-c9bec73e-0e3f-49dd-be6d-5da9ce786fbf.png)
 
