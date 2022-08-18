@@ -195,8 +195,6 @@ Por tanto, se puede lograr una reducción de datos incluso más significativa me
 En Power BI Desktop, un diseño de modo mixto genera un modelo compuesto. Básicamente, permite determinar el modo de almacenamiento de cada tabla. Por tanto, se puede establecer la propiedad Modo de almacenamiento de cada tabla en Importar o DirectQuery.
 Una técnica eficaz para reducir el tamaño del modelo consiste en establecer la propiedad Modo de almacenamiento para tablas de tipos de hechos mayores en DirectQuery. Este enfoque de diseño puede funcionar bien junto con las técnicas que se usan para resumir los datos. Por ejemplo, los datos de ventas resumidos se podrían usar para lograr informes de "resumen" de alto rendimiento. Se podría crear una página de obtención de detalles para mostrar las ventas pormenorizadas de un contexto de filtro específico (y reducido) y mostrar todos los pedidos de ventas en contexto. La página de obtención de detalles incluiría objetos visuales basados en una tabla de DirectQuery para recuperar los datos del pedido de ventas (los detalles).
 
-![image](https://user-images.githubusercontent.com/11634026/183407862-35e8f7f3-ca4c-4612-ac32-2efb6859d00f.png)
-
 ![image](https://user-images.githubusercontent.com/11634026/183407901-54964237-c521-4c1e-beac-8e7e1f3e7f79.png)
 
 # Optimización de modelos de DirectQuery con el almacenamiento de nivel de tabla
