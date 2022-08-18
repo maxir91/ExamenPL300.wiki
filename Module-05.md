@@ -10,10 +10,12 @@ Para realizar estas tareas, usaría una medida.
 
 ![image](https://user-images.githubusercontent.com/11634026/183403577-60d4df49-fbfb-441b-852e-6b6470e4dd35.png)
 
+# Uso de columnas calculadas
+DAX permite aumentar los datos que se incorporan desde distintos orígenes de datos mediante la creación de una columna calculada que no existía originalmente en el origen de datos.
 
 ![image](https://user-images.githubusercontent.com/11634026/183403630-5ddd1e95-43ff-4c4d-874f-d5821211ace2.png)
 
-# Creación de una columna personalizada
+## Creación de una columna personalizada
 Las tres formas de crear una columna personalizada en Power BI son las siguientes:
 
 * Cree la columna en la consulta de origen al obtener los datos, por ejemplo, agregando el cálculo a una vista en una base de datos relacional.
@@ -23,7 +25,8 @@ Usar el lenguaje SQL es una forma eficaz de crear una columna, ya que de este mo
 
 * Cree una columna calculada con DAX en Power BI Desktop.
 
-Las columnas calculadas se materializan en la extensión de archivo. pbix de Power BI, lo que significa que cada vez que se agrega una columna calculada, se aumenta el tamaño del archivo global. Tener demasiadas columnas calculadas ralentizará el rendimiento y hará que se alcance antes el tamaño máximo de archivo de Power BI.
+Las columnas calculadas se materializan en la extensión de archivo. pbix de Power BI, lo que significa que cada vez que se agrega una columna calculada, se aumenta el tamaño del archivo global. 
+Tener demasiadas columnas calculadas ralentizará el rendimiento y hará que se alcance antes el tamaño máximo de archivo de Power BI.
 Cuando se crea una columna calculada mediante DAX, no es necesario actualizar el conjunto de datos para ver la nueva columna. En el resto de métodos, necesitaría una actualización para ver los cambios.
 La columna calculada DAX no se comprime tan bien como los otros métodos. Los demás tipos de columna se comprimen, lo que hace que el archivo. pbix sea más pequeño y el rendimiento normalmente sea mejor.
 Además, una manera de evitar el uso de una columna calculada es usar una de las funciones X, como SUMX, COUNTX, MINX.
