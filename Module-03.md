@@ -186,11 +186,11 @@ Vaya a  Inicio en la cinta de opciones del Editor de Power Query y seleccione el
 
 También puede elegir cómo combinar las dos tablas, un proceso que también es similar a las instrucciones JOIN en SQL. Entre las opciones de combinación se incluyen las siguientes: 
 
-* Externa izquierda: muestra todas las filas de la primera tabla y solo las filas coincidentes de la segunda.
+* _**Externa izquierda**_: muestra todas las filas de la primera tabla y solo las filas coincidentes de la segunda.
 
-* Externa completa: muestra todas las filas de ambas tablas.
+* _**Externa completa**_: muestra todas las filas de ambas tablas.
 
-* Interna: muestra las filas coincidentes entre las dos tablas.
+* _**Interna**_: muestra las filas coincidentes entre las dos tablas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183761999-2996560f-1f3c-4d9e-93bb-412069b9fb9b.png)
 
