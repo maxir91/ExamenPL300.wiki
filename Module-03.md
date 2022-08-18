@@ -2,6 +2,17 @@
 
 El Editor de Power Query de Power BI Desktop permite dar forma (transformar) los datos importados. Se pueden realizar acciones como, por ejemplo, cambiar el nombre de columnas o tablas, convertir texto en números, quitar filas, configurar la primera fila como encabezado y mucho más.
 
+## Introducción al Editor de Power Query  
+Para empezar a dar forma a los datos, abra el Editor de Power Query seleccionando la opción Transformar datos en la pestaña Inicio de Power BI Desktop.
+
+![image](https://user-images.githubusercontent.com/11634026/185402385-354dd333-f0b8-4d50-9b42-e2d1cd273e42.png)
+
+En el Editor de Power Query, los datos de la consulta seleccionada se muestran en el centro de la pantalla y, en el lado izquierdo, el panel Consultas muestra las consultas disponibles (tablas).  
+
+Al trabajar en el Editor de Power Query, se registran todos los pasos que se realizan para dar forma a los datos. Después, cada vez que la consulta se conecta al origen de datos, aplica automáticamente los pasos, por lo que los datos siempre tendrán la forma especificada. El Editor de Power Query solo realiza cambios en una vista determinada de los datos, de modo que pueda tener confianza en los cambios que se han realizado en el origen de datos original. Se puede ver una lista de los pasos en el lado derecho de la pantalla, en el panel Configuración de la consulta, junto con las propiedades de la consulta. 
+
+
+
 ![image](https://user-images.githubusercontent.com/11634026/183398760-5f753584-c90e-4d04-9b21-18245cff206b.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183398813-4cee21d8-0d0c-4503-aa26-63b9c2e9323b.png)
