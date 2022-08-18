@@ -43,13 +43,49 @@ También puede seleccionar las columnas que quiere mantener y, después, en la p
 
 ![image](https://user-images.githubusercontent.com/11634026/185403364-cbc0905c-8fd7-44a5-9727-a1a2fd64a72e.png)
 
+# Anulación de dinamización de columnas
+La anulación de dinamización es una característica útil de Power BI. Se puede usar esta característica con datos de cualquier origen de datos, pero lo más frecuente es usarlo al importar datos desde Excel. En el ejemplo siguiente se muestra un documento de Excel de ejemplo con datos de ventas.
 
+![image](https://user-images.githubusercontent.com/11634026/185404080-24dd9b09-def1-4e50-b623-a697da7b61b0.png)
 
+Aunque los datos inicialmente pueden tener sentido, sería difícil crear un total de todas las ventas combinadas de 2018 y 2019. El objetivo sería usar estos datos en Power BI con tres columnas: **Month, Year y SalesAmount**.
 
+Al importar los datos en Power Query, tendrán un aspecto similar al de la imagen siguiente.
 
+![image](https://user-images.githubusercontent.com/11634026/185404240-5250dff0-3a41-4ad7-9469-d55e60347f2c.png)
 
+Después, cambie el nombre de la primera columna a Month. No se ha etiquetado correctamente el nombre de esta columna porque el encabezado de Excel etiquetaba las columnas 2018 y 2019. Resalte las columnas 2018 y 2019, seleccione la pestaña Transformar en Power Query y, después, Anular dinamización.
 
-![image](https://user-images.githubusercontent.com/11634026/183398841-5ae68493-73c3-4d59-bfa5-cb9d1e591067.png)
+![image](https://user-images.githubusercontent.com/11634026/185404333-754a56c7-c30b-4035-832a-24979fd08f53.png)
+
+Puede cambiar el nombre de la columna Attribute a Year y la columna Value a SalesAmount.
+
+La anulación de dinamización simplifica el proceso de creación de medidas DAX en los datos posteriormente. Al completar este proceso, ahora ha creado una forma más sencilla de segmentar los datos con las columnas Year y Month.
+
+# Columnas dinámicas 
+Si los datos a los que se van a dar forma son planos (es decir, tienen mucho detalle pero no se organizan ni agrupan de ninguna manera), la falta de estructura puede complicar la capacidad de identificar patrones en estos datos.
+
+Puede usar la característica Columna dinámica para convertir los datos planos en una tabla que contenga un valor agregado para cada valor único de una columna. Por ejemplo, tal vez se quiera usar esta característica para resumir los datos mediante funciones matemáticas diferentes, como  Recuento, Mínimo, Máximo, Mediana, Media o Suma. 
+
+En el siguiente ejemplo
+
+![image](https://user-images.githubusercontent.com/11634026/185404812-5ee7c2c4-8635-4cb3-bc00-39e3b0bb2fd5.png)
+
+Se pueden dinamizar las columnas para obtener la cantidad de subcategorías de producto en cada categoría de producto.
+
+En la pestaña Transformar, seleccione Transformar > Columnas dinámicas.
+
+![image](https://user-images.githubusercontent.com/11634026/185404897-ab55f766-a88a-4fbb-aa97-1bbf82cf60e8.png)
+
+En la ventana Columna dinámica que se muestra, seleccione una columna de la lista  Columna de valores, como Nombre de subcategoría. Expanda las opciones avanzadas y seleccione una opción de la lista  Función de valor agregado como, por ejemplo, Recuento (todos) y, después, seleccione Aceptar. 
+
+![image](https://user-images.githubusercontent.com/11634026/185404944-55c1887f-f9d4-4e6d-827a-2a353dd0ee64.png)
+
+En la imagen siguiente se ilustra el modo en que la característica Columna dinámica cambia la manera en que se organizan los datos.
+
+![image](https://user-images.githubusercontent.com/11634026/185404994-a27a3793-5dfb-4dbf-ab92-dc4631128fab.png)
+
+El Editor de Power Query registra todos los pasos que se llevan a cabo para dar forma a los datos y la lista de pasos se muestra en el panel  Configuración de la consulta.
 
 ![image](https://user-images.githubusercontent.com/11634026/183398884-0deb2ff7-eda5-4df3-b469-71b8e60dc25a.png)
 
