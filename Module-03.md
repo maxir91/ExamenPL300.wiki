@@ -11,11 +11,43 @@ En el Editor de Power Query, los datos de la consulta seleccionada se muestran e
 
 Al trabajar en el Editor de Power Query, se registran todos los pasos que se realizan para dar forma a los datos. Después, cada vez que la consulta se conecta al origen de datos, aplica automáticamente los pasos, por lo que los datos siempre tendrán la forma especificada. El Editor de Power Query solo realiza cambios en una vista determinada de los datos, de modo que pueda tener confianza en los cambios que se han realizado en el origen de datos original. Se puede ver una lista de los pasos en el lado derecho de la pantalla, en el panel Configuración de la consulta, junto con las propiedades de la consulta. 
 
-
-
-![image](https://user-images.githubusercontent.com/11634026/183398760-5f753584-c90e-4d04-9b21-18245cff206b.png)
+# Identificación de encabezados y nombres de columna 
+El primer paso para dar forma a los datos iniciales es identificar los encabezados y nombres de columna en los datos y, después, evaluar dónde se encuentran para asegurarse de que están en el lugar correcto.
 
 ![image](https://user-images.githubusercontent.com/11634026/183398813-4cee21d8-0d0c-4503-aa26-63b9c2e9323b.png)
+
+## Promoción de encabezados
+Cuando se crea una tabla en Power BI Desktop, el Editor de Power Query da por hecho que todos los datos pertenecen a las filas de la tabla. Sin embargo, un origen de datos podría tener una primera fila que contenga nombres de columna, que es lo que ha ocurrido en el ejemplo SalesTarget anterior. Para corregir esta imprecisión, se debe promover la primera fila de la tabla en los encabezados de columna.
+
+![image](https://user-images.githubusercontent.com/11634026/185402850-431adaf3-1341-4b9a-814a-dcc02f8bb35c.png)
+
+## Cambio de nombre de columnas 
+El paso siguiente para dar forma a los datos es examinar los encabezados de columna. Es posible que descubra que una o más columnas tienen encabezados incorrectos, que un encabezado contiene un error ortográfico o que la convención de nomenclatura del encabezado no es coherente o descriptivo. 
+Se puede cambiar el nombre de los encabezados de columna de dos maneras. Un enfoque consiste en hacer clic con el botón secundario en el encabezado, seleccionar Cambiar nombre, editar el nombre y luego presionar Entrar. De forma alternativa, puede hacer doble clic en el encabezado de columna y sobrescribir el nombre que quiere cambiar por el correcto. 
+
+## Eliminación de filas superiores 
+Al dar forma a los datos, es posible que tenga que quitar algunas de las filas superiores, por ejemplo, si están en blanco o si contienen datos que no se necesitan en los informes. 
+
+![image](https://user-images.githubusercontent.com/11634026/185403135-fbae0d99-82f2-4ae9-8414-b1996bae42c4.png)
+
+## Eliminación de columnas
+Un paso clave en el proceso de dar forma a los datos consiste en quitar las columnas innecesarias. Es mucho mejor quitar las columnas lo antes posible. Una manera de quitar columnas sería limitar la columna al obtener los datos del origen de datos.
+
+Examine cada columna y pregúntese si realmente necesita los datos que contiene. Si no tiene previsto usar esos datos en un informe, la columna no agrega ningún valor al modelo de datos. Por lo tanto, se debería quitar. Siempre tiene la opción de agregar la columna más adelante, si sus requisitos cambian con el tiempo. 
+
+Se pueden quitar las columnas de dos maneras. El primer método consiste en seleccionar las columnas que quiere quitar y, después, en la pestaña Inicio, seleccionar Quitar columnas. 
+
+![image](https://user-images.githubusercontent.com/11634026/185403327-a9494104-2e83-4c02-85e8-a45bd3a31296.png)
+
+También puede seleccionar las columnas que quiere mantener y, después, en la pestaña Inicio , seleccionar Quitar columnas > Quitar otras columnas.
+
+![image](https://user-images.githubusercontent.com/11634026/185403364-cbc0905c-8fd7-44a5-9727-a1a2fd64a72e.png)
+
+
+
+
+
+
 
 ![image](https://user-images.githubusercontent.com/11634026/183398841-5ae68493-73c3-4d59-bfa5-cb9d1e591067.png)
 
