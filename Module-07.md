@@ -1,4 +1,4 @@
-# Design a Report
+# Trazar un diseño de informe
 
 ![image](https://user-images.githubusercontent.com/11634026/183410093-06fee743-d893-42a4-aaa6-8af479868c1e.png)
 
