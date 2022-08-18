@@ -1,8 +1,9 @@
 # Trazar un diseño de informe
+El diseño de página de los informes que cree en Power BI Desktop probablemente dependerá de los requisitos empresariales, del contexto de los datos subyacentes y de los requisitos del resultado.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410093-06fee743-d893-42a4-aaa6-8af479868c1e.png)
 
-Otras directrices clave para crear un buen diseño de informe:
+## Procedimientos recomendados para el diseño de informes
 
 * Dibuje un boceto del diseño del informe. Esto le ayudará a hacerse una idea del aspecto que tendrá y le evitará dedicarle mucho tiempo a diseñarlo físicamente. 
 También puede dibujar varios bocetos, probar ideas diferentes en ellos y analizar estas ideas con su equipo para ayudarle a elegir el mejor diseño.
@@ -10,6 +11,8 @@ También puede dibujar varios bocetos, probar ideas diferentes en ellos y analiz
 * Céntrese en la información más importante. Resalte las partes principales del informe con un color llamativo o un icono de resumen para que destaquen y para dirigir la atención de los usuarios a las métricas clave.
 
 * Seleccione el fondo adecuado para el contexto del informe. Un fondo blanco puede hacer que el informe tenga una apariencia limpia y profesional, mientras que un fondo negro puede dirigir la atención a los elementos resaltados y coloridos del informe. El uso de imágenes de fondo puede agregar interés visual.
+
+En la imagen siguiente se muestra un diseño de informe mal realizado que conviene debe evitar.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410139-3e0624b6-a914-43e3-a713-71fbc2dbecf1.png)
 
