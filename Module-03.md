@@ -201,7 +201,15 @@ Cada vez que se da forma a los datos en Power Query, se crea un paso en el proce
 
 ![image](https://user-images.githubusercontent.com/11634026/183400185-4b3120e4-4e7c-4bae-8039-e7d5f6e7bb45.png)
 
-# Profiling the Data
+# Generación de perfiles de datos en Power BI
+La generación de perfiles de datos se trata de analizar los matices de los datos: la determinación de anomalías, el examen y el desarrollo de las estructuras de datos subyacentes, así como la consulta de estadísticas de datos, como recuentos de filas, distribuciones de valores, valores mínimos y máximos, promedios y mucho más.
+
+## Examen de las estructuras de datos
+Antes de empezar a examinar los datos en el Editor de Power Query, en primer lugar debe obtener información sobre las estructuras de datos subyacentes en las que se organizan los datos. Se puede ver el modelo de datos actual en la pestaña Modelo de Power BI Desktop.
+
+![image](https://user-images.githubusercontent.com/11634026/185409951-a8abe050-11db-4938-a3ed-6db94e4ed693.png)
+
+En la pestaña Modelo se pueden editar propiedades de tabla y columna específicas seleccionando una tabla o columnas, y puede transformar los datos mediante el botón  Transformar datos, que le lleva al Editor de Power Query. Asimismo, puede administrar, crear, editar y eliminar relaciones entre diferentes tablas mediante la opción Administrar relaciones, que se encuentra en la cinta de opciones. 
 
 ![image](https://user-images.githubusercontent.com/11634026/183400381-56429d2f-2cbc-4f69-9abe-261dc6b55145.png)
 
