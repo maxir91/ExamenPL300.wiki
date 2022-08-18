@@ -1,4 +1,5 @@
-# Optimize the Data Model for Performance
+# Introducción a la optimización del rendimiento
+La optimización del rendimiento, también conocida como ajuste del rendimiento, implica la realización de cambios en el estado actual del modelo de datos para que se ejecute de forma más eficaz. Básicamente, cuando el modelo de datos está optimizado, funciona mejor.
 
 ![image](https://user-images.githubusercontent.com/11634026/183407561-56c451cc-3032-4c86-92c0-def539945d5c.png)
 
