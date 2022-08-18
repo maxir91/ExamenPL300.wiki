@@ -146,11 +146,17 @@ En el Editor de Power Query, se puede cambiar el tipo de datos de columna de dos
 
 Otro método consiste en seleccionar el icono de tipo de datos situado junto al encabezado de columna y, después, el tipo de datos correcto en la lista.
 
-![image](https://user-images.githubusercontent.com/11634026/183400102-06c46f03-a0a9-43b2-a0c4-dcc747ff24e7.png)
+![image](https://user-images.githubusercontent.com/11634026/185407206-8ef48feb-2cab-4c9e-ba3d-dd7c9cd370ea.png)
 
 Como ocurre con cualquier otro cambio que realice en el Editor de Power Query, el cambio que realice en el tipo de datos de columna se guardará como un paso programado. Este paso se denomina _**Tipo cambiado**_ y se repetirá cada vez que se actualicen los datos.
 
-# Anexo de consultas
+# Combinación de varias tablas en una sola
+La capacidad de combinar consultas es eficaz, ya que permite anexar o combinar diferentes tablas o consultas.
+Se pueden combinar las tablas de dos maneras diferentes: _**combinación y anexo**_.
+
+![image](https://user-images.githubusercontent.com/11634026/183400102-06c46f03-a0a9-43b2-a0c4-dcc747ff24e7.png)
+
+## Anexo de consultas
 Al anexar consultas, se agregarán filas de datos a otra tabla o consulta. Por ejemplo, se podrían tener dos tablas, una con 300 filas y otra con 100, y al anexar las consultas, acabará con 400 filas. Al combinar consultas, se agregarán columnas de una tabla (o consulta) a otra. Para combinar dos tablas, se debe tener una columna que sea la clave entre las dos tablas.
 Antes de empezar a combinar consultas, se pueden quitar de las tablas las columnas extrañas que no se necesiten para esta tarea. 
 
