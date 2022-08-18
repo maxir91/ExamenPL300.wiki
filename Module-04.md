@@ -2,11 +2,11 @@
 
 ![image](https://user-images.githubusercontent.com/11634026/183401761-21831edf-cb3c-4c9b-9aba-6210638c9678.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183401815-17e7705b-673c-46a2-8317-dcb0c5d374d3.png)
+# Esquema Estrella
 
 ![image](https://user-images.githubusercontent.com/11634026/183401855-34842382-ca84-4dff-9686-e4bc702840f1.png)
 
-En un esquema de estrella, cada tabla del conjunto de datos se define como una tabla de hechos o de dimensiones.
+En un esquema de estrella, cada tabla del conjunto de datos se define como una tabla de _**hechos o de dimensiones**_.
 Las tablas de hechos contienen valores de datos de eventos o de observación: pedidos de ventas, recuentos de productos, precios, fechas y horas de transacciones, y cantidades. Las tablas de hechos pueden contener varios valores repetidos. Por ejemplo, un producto puede aparecer varias veces en varias filas para diferentes clientes en fechas distintas.
 Las tablas de dimensiones contienen los detalles sobre los datos de las tablas de hechos: productos, ubicaciones, empleados y tipos de pedido. Estas tablas están conectadas a la tabla de hechos a través de columnas de clave. Las tablas de dimensiones se usan para filtrar y agrupar los datos de las tablas de hechos. Por el contrario, las tablas de dimensiones contienen valores únicos.
 
