@@ -158,8 +158,6 @@ En el caso de las relaciones de varios a varios, puede elegir filtrar por una so
 
 ![image](https://user-images.githubusercontent.com/11634026/183402228-25873891-ec90-4b46-9ede-5ae7f8db5b16.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183402277-39e6e5fb-b4fb-470e-92c3-4fb81f11e96d.png)
-
 ![image](https://user-images.githubusercontent.com/11634026/183402344-7122f7bb-9cb6-451c-aa56-ddc51b3dad6f.png)
 
 # Uso de dimensiones
