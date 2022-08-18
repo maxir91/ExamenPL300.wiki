@@ -70,7 +70,7 @@ Se puede crear una tabla de fechas común de estas formas:
 
 * _**DAX**_: Puede usar las funciones de expresión de análisis de datos (DAX) CALENDARAUTO() o CALENDAR() para crear la tabla de fechas común. CALENDAR() devuelve un intervalo de fechas contiguo en función de fechas de inicio y de finalización que se especifican como argumentos en la función. Como alternativa, la función CALENDARAUTO() devuelve un intervalo de fechas completo y contiguo que se determina de forma automática a partir del conjunto de datos. La fecha de inicio se elige como la más temprana del conjunto de datos y la fecha de finalización es la última, además de los datos que se han rellenado para el mes fiscal, que puede optar por incluir como argumento en la función CALENDARAUTO().
 
-* 1. * Power Query: Para definir una tabla de fechas común, puede utilizar M, el lenguaje de desarrollo que se usa para generar consultas en Power Query.
+* _**Power Query**_: Para definir una tabla de fechas común, puede utilizar M, el lenguaje de desarrollo que se usa para generar consultas en Power Query.
 En la vista Nueva consulta, escriba la siguiente fórmula de M para crear una tabla de calendario:
 
 ![image](https://user-images.githubusercontent.com/11634026/183766951-3dd74c9d-478c-4303-b6ec-6d5ce007d039.png)
