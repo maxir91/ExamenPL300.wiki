@@ -116,22 +116,39 @@ También se pueden quitar los duplicados de las columnas para conservar solo los
 
 ![image](https://user-images.githubusercontent.com/11634026/183760445-a02e3109-fabe-4e00-ac63-a9bfafcbfb41.png)
 
-# Enhance the Data Structure
+# Evaluación y cambio de tipos de datos de columna
+Al importar una tabla desde cualquier origen de datos, Power BI Desktop inicia automáticamente el examen de las primeras 1000 filas (configuración predeterminada) e intenta detectar el tipo de datos en las columnas. Pueden producirse algunas situaciones en las que Power BI Desktop no detecte el tipo de datos correcto. Si se producen tipos de datos incorrectos, experimentará incidencias de rendimiento.
 
 ![image](https://user-images.githubusercontent.com/11634026/183400064-588fa151-ecfb-4e9e-ad4d-f522e3d1d747.png)
 
-# Implicaciones de los tipos de datos incorrectos
+## Implicaciones de los tipos de datos incorrectos
+La información siguiente proporciona conclusiones sobre los problemas que pueden surgir cuando Power BI no detecta el tipo de datos correcto.
+
 Los tipos de datos incorrectos impedirán la creación de determinados cálculos, la derivación de jerarquías o la creación de relaciones adecuadas con otras tablas.
+
+Por ejemplo, si se intenta calcular la cantidad de pedidos del año hasta la fecha se obtendrá el error siguiente, que indica que el tipo de datos de la columna OrderDate no es de fecha, lo cual es necesario en los cálculos basados en el tiempo.
+
+Quantity of Orders YTD = TOTALYTD(SUM('Sales'[OrderQty]), 'Sales'[OrderDate])
+
+![image](https://user-images.githubusercontent.com/11634026/185406699-ffc9a9bc-5d33-48ec-87fe-b9712606932c.png)
+
 Otra incidencia con el hecho de tener un tipo de datos incorrecto aplicado en un campo de fecha es la incapacidad de crear una jerarquía de fechas, que permite analizar los datos de manera anual, mensual o semanal.
+
+![image](https://user-images.githubusercontent.com/11634026/185406762-32a3eca8-b6cd-4907-8f3e-684bae413426.png)
 
 ## Cambio del tipo de datos de columna
 El tipo de datos de una columna se puede cambiar en dos lugares: en el Editor de Power Query y en la vista Informe de Power BI Desktop mediante las herramientas de columna. Es mejor cambiar el tipo de datos en el Editor de Power Query antes de cargar los datos.
 
-Cambio en el Editor de Power Query
+### Cambio en el Editor de Power Query
+En el Editor de Power Query, se puede cambiar el tipo de datos de columna de dos maneras. Una forma consiste en seleccionar la columna en la que ocurre la incidencia, luego Tipo de datos en la pestaña Transformar y, por último, el tipo de datos correcto en la lista.
 
 ![image](https://user-images.githubusercontent.com/11634026/183761240-29d8e975-d8da-4bf8-91e1-e202403574ea.png)
 
+Otro método consiste en seleccionar el icono de tipo de datos situado junto al encabezado de columna y, después, el tipo de datos correcto en la lista.
+
 ![image](https://user-images.githubusercontent.com/11634026/183400102-06c46f03-a0a9-43b2-a0c4-dcc747ff24e7.png)
+
+Como ocurre con cualquier otro cambio que realice en el Editor de Power Query, el cambio que realice en el tipo de datos de columna se guardará como un paso programado. Este paso se denomina _**Tipo cambiado**_ y se repetirá cada vez que se actualicen los datos.
 
 # Anexo de consultas
 Al anexar consultas, se agregarán filas de datos a otra tabla o consulta. Por ejemplo, se podrían tener dos tablas, una con 300 filas y otra con 100, y al anexar las consultas, acabará con 400 filas. Al combinar consultas, se agregarán columnas de una tabla (o consulta) a otra. Para combinar dos tablas, se debe tener una columna que sea la clave entre las dos tablas.
