@@ -12,13 +12,58 @@ Las tablas de dimensiones contienen los detalles sobre los datos de las tablas d
 
 ![image](https://user-images.githubusercontent.com/11634026/183401890-d18380b1-03eb-4ad1-8f4a-c5c5af30fe37.png)
 
-# Working with Tables
+# Uso de tablas
 
-![image](https://user-images.githubusercontent.com/11634026/183402001-b91c47ef-9f70-4bbf-8038-4d518f0e94ea.png)
+## Configuración del modelo de datos y creación de relaciones entre tablas
+Suponiendo que ya ha recuperado los datos y los ha limpiado en Power Query, puede ir a la pestaña Modelo, donde se encuentra el modelo de datos.
+En la imagen siguiente se muestra cómo se puede ver la relación entre las tablas Order (Pedido) y Sales (Ventas) a través de la columna OrderDate (FechaDePedido).
+
+![image](https://user-images.githubusercontent.com/11634026/185413959-a2440d09-79ed-4059-83e7-36eebe39d0bc.png)
+
+Para administrar estas relaciones, vaya a Administrar relaciones en la cinta, donde aparecerá la siguiente ventana.
+
+![image](https://user-images.githubusercontent.com/11634026/185413986-493c666f-969a-4acf-b8f0-7392a1c4f7a4.png)
+
+En esta vista, puede crear, editar y eliminar relaciones entre las tablas y también detectar automáticamente las relaciones que ya existen. Al cargar los datos en Power BI, la característica Detección automática le ayudará a establecer relaciones entre columnas con nombres similares. Las relaciones pueden estar inactivas o activas. Solo puede existir una relación activa entre las tablas.
+
+## Configuración de propiedades de tablas y columnas
+En la vista Modelo de Power BI Desktop se proporcionan muchas opciones en las propiedades de columna que puede ver o actualizar. Un método sencillo para acceder a este menú y actualizar las tablas y los campos consiste en hacer clic con la tecla Ctrl o Mayús presionada en los elementos de esta página.
+
+![image](https://user-images.githubusercontent.com/11634026/185414192-c192e400-3b3b-4888-b60b-7c11c8f27eba.png)
+
+En la pestaña General, puede:
+
+* Editar el nombre y la descripción de la columna.
+
+* _**Agregar sinónimos que se pueden usar para identificar la columna cuando se use la característica Preguntas y respuestas.**_
+
+* Agregar una columna a una carpeta para organizar aún más la estructura de las tablas.
+
+* Ocultar o mostrar la columna.
+
+En la pestaña Formato, puede hacer lo siguiente:
+
+* Cambiar el tipo de datos.
+
+* Aplicar formato a la fecha.
+
+En la pestaña Avanzado, puede hacer lo siguiente:
+
+* Ordenar por una columna específica.
+
+* Asignar una categoría específica a los datos.
+
+* Resumir los datos.
+
+* Determinar si la columna o la tabla contiene valores NULL.
+
+> Además, Power BI tiene una nueva funcionalidad para actualizar estas propiedades en muchas tablas y campos si hace clic con la tecla Ctrl o Mayús presionada en los elementos.
+
+
+# Creación de una tabla de fechas común
 
 ![image](https://user-images.githubusercontent.com/11634026/183402040-0176335f-64c1-4b05-af14-894944c4d481.png)
 
-# Creación de una tabla de fechas común
 Se puede crear una tabla de fechas común de estas formas:
 
 * Datos de origen: Las tablas de datos de origen están consolidadas y listas para su uso inmediato. Si tiene una tabla de este tipo, agréguela al modelo de datos y no use otros métodos descritos en esta sección. Se recomienda usar una tabla de fechas de origen porque es probable que se comparta con otras herramientas que podría utilizar además de Power BI.
