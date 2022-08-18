@@ -205,14 +205,14 @@ DirectQuery es una manera de obtener datos en Power BI Desktop. El método Direc
 
 ![image](https://user-images.githubusercontent.com/11634026/183408203-1af47ae8-897e-443c-8f07-e8501ba86ce5.png)
 
-Cuando se usa el método DirectQuery, la experiencia global del usuario depende en gran medida del rendimiento del origen de datos subyacente.
+_**Cuando se usa el método DirectQuery, la experiencia global del usuario depende en gran medida del rendimiento del origen de datos subyacente.**_
 Los tiempos de respuesta de consulta lentos darán lugar a una experiencia del usuario negativa y, en el peor de los casos, las consultas podrían agotar el tiempo de espera. Además, el número de usuarios que abren los informes en un momento dado afectará a la carga que se coloca en el origen de datos. Por ejemplo, si el informe tiene 20 objetos visuales y lo usan 10 personas, habrá 200 consultas o más en el origen de datos, ya que cada objeto visual emitirá una o más.
 
 Desafortunadamente, el rendimiento del modelo de Power BI no solo se verá afectado por el del origen de datos subyacente, sino también por otros factores que no se pueden controlar, como los siguientes:
 
-* Latencia de red; las redes más rápidas devuelven datos con más rapidez.
+* _**Latencia de red**_; las redes más rápidas devuelven datos con más rapidez.
 
-* El rendimiento del servidor del origen de datos y la cantidad de cargas de trabajo adicionales en ese servidor. Por ejemplo, considere las implicaciones de una actualización de servidor que se realiza mientras cientos de usuarios utilizan el mismo servidor por distintos motivos.
+* _**El rendimiento del servidor del origen de datos y la cantidad de cargas de trabajo adicionales en ese servidor**_. Por ejemplo, considere las implicaciones de una actualización de servidor que se realiza mientras cientos de usuarios utilizan el mismo servidor por distintos motivos.
 
 ## Implicaciones del uso de DirectQuery
 
