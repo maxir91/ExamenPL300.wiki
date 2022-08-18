@@ -284,11 +284,10 @@ Están disponibles las siguientes opciones de reducción de consulta:
 
 ![image](https://user-images.githubusercontent.com/11634026/183408370-0b1f89a2-b8e7-4268-aca3-2f997fb4a33f.png)
 
-# Create and Manage Aggregations
-Cuando se agregan datos, se resumen y se presentan con un detalle (nivel) más alto.
-El proceso de agregación reduce los tamaños de tabla en el modelo de datos, lo que le permite centrarse en los datos importantes y mejora el rendimiento de las consultas.
+# Creación y administración de agregaciones
+Cuando se agregan datos, se resumen y se presentan con un detalle (nivel) más alto. Por ejemplo, puede resumir todos los datos de ventas y agruparlos por fecha, cliente, producto, etc. El proceso de agregación reduce los tamaños de tabla en el modelo de datos, lo que le permite centrarse en los datos importantes y mejora el rendimiento de las consultas.
 
-![image](https://user-images.githubusercontent.com/11634026/183408526-1182c186-8483-4473-b34e-822bd9cc4042.png)
+![image](https://user-images.githubusercontent.com/11634026/185500922-d1714ab4-ad33-4ac1-a5e3-c0465ee6ccef.png)
 
 La organización podría decidir usar agregaciones en sus modelos de datos por los motivos siguientes:
 
@@ -301,7 +300,9 @@ La organización podría decidir usar agregaciones en sus modelos de datos por l
 * Si prevé que el modelo de datos va a aumentar de tamaño, puede usar agregaciones como paso proactivo hacia la revisión futura del modelo de datos, lo que reduce el potencial de incidencias de rendimiento y actualización, así como de problemas de consulta generales.
 
 ## Creación de agregaciones
-Puede crearlas de maneras diferentes y cada método producirá los mismos resultados, por ejemplo:
+Antes de empezar a crear agregaciones, debe decidir el detalle (nivel) con el que quiere crearlas. En este ejemplo, quiere agregar los datos de ventas en el nivel del día.
+
+Cuando decida el detalle, el paso siguiente consiste en elegir cómo quiere crear las agregaciones. Puede crearlas de maneras diferentes y cada método producirá los mismos resultados, por ejemplo:
 
 * Si tiene acceso a la base de datos, puede crear una tabla con la agregación y, después, importar esa tabla en Power BI Desktop.
 
@@ -309,9 +310,35 @@ Puede crearlas de maneras diferentes y cada método producirá los mismos result
 
 * En Power BI Desktop, puede usar el Editor de Power Query para crear las agregaciones paso a paso.
 
-![image](https://user-images.githubusercontent.com/11634026/183408573-3f8142f8-55df-4661-9be3-99700618afdf.png)
+En este ejemplo, se abre una consulta en el Editor de Power Query y se observa que los datos no se han agregado; tiene más de 999 filas, como se muestra en la captura de pantalla siguiente.
 
-![image](https://user-images.githubusercontent.com/11634026/183408615-b6e3e51d-07b9-46b7-bff4-dbcf336ca1e1.png)
+![image](https://user-images.githubusercontent.com/11634026/185501120-42e66073-901a-4ca5-ab6c-7fe34fdeec20.png)
+
+Quiere agregar los datos por la columna OrderDate y ver las columnas OrderQuantity y SalesAmount. Para empezar, seleccione Elegir columnas en la pestaña Inicio. En la ventana que se muestra, seleccione las columnas que quiera en la agregación y, después, seleccione Aceptar.
+
+![image](https://user-images.githubusercontent.com/11634026/185501152-cab9fccd-a637-4861-865c-71f5465f64ee.png)
+
+Cuando las columnas seleccionadas se muestren en la página, seleccione la opción Agrupar por de la pestaña Inicio. En la ventana que se muestra, seleccione la columna por la que quiera realizar la agrupación (OrderDate) y escriba un nombre para la nueva columna (OnlineOrdersCount).
+
+Seleccione la opción Avanzado y después el botón Agregar agregación para mostrar otra fila de columna. Escriba un nombre para la columna de agregación, seleccione la operación de la columna y, después, la columna a la que quiera vincular la agregación. Repita estos pasos hasta que haya agregado todas las agregaciones y, después, seleccione Aceptar.
+
+![image](https://user-images.githubusercontent.com/11634026/185501199-59ede921-29a5-459e-bf20-9e76b4c36757.png)
+
+La agregación puede tardar unos minutos en mostrarse, pero cuando lo haga, verá cómo se han transformado los datos. Los datos se agregarán a cada fecha y podrá ver los valores del recuento de pedidos, así como la suma respectiva del importe de ventas y la cantidad de pedidos.
+
+![image](https://user-images.githubusercontent.com/11634026/185501223-52f786a1-6da2-4227-ad5f-ca8a8cb3ad4d.png)
+
+En la pantalla, observe un breve mensaje en el que se mostrará el número de filas que tiene ahora el modelo de datos. Este número de filas debe ser significativamente menor que el número con el que ha empezado. También puede ver este número cuando vuelva a abrir el Editor de Power Query, como se muestra en la captura de pantalla siguiente. En este ejemplo, el número de filas se ha reducido a 30.
+
+![image](https://user-images.githubusercontent.com/11634026/185501284-9106dbe6-d0d8-450e-bfa0-be54d2ee9b20.png)
+
+## Administración de agregaciones
+Cuando haya creado agregaciones, puede administrarlas en Power BI Desktop y realizar cambios en su comportamiento, si es necesario.
+Puede abrir la ventana Administrar agregaciones desde cualquier vista de Power BI Desktop. En el panel Campos, haga clic con el botón derecho en la tabla y seleccione Administrar agregaciones.
+
+![image](https://user-images.githubusercontent.com/11634026/185501338-cf64c145-f18a-4fc4-82c1-3a153174615d.png)
+
+Para cada columna de agregación, puede seleccionar una opción en la lista desplegable Resumen y realizar cambios en la tabla y columna de detalles seleccionadas. Cuando haya terminado de administrar las agregaciones, seleccione Aplicar todo.
 
 ![image](https://user-images.githubusercontent.com/11634026/183408647-fdf57a85-df21-4cb9-8caf-c5cf76029d0c.png)
 
