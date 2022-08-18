@@ -233,11 +233,11 @@ Cuando se usa DirectQuery para conectarse a los datos de Power BI Desktop, la co
 
 * Al usar inicialmente la característica Obtener datos de Power BI Desktop, se selecciona el origen. Si se conecta a un origen relacional, puede seleccionar un conjunto de tablas y cada una de ellas definirá una consulta que devuelve un conjunto de datos de forma lógica. Si selecciona un origen multidimensional, como SAP BW, solo puede seleccionar el origen.
 
-* Al cargar los datos, no se importan en Power BI Desktop; solo se carga el esquema. Al crear un objeto visual dentro de Power BI Desktop, se envían consultas al origen subyacente para recuperar los datos necesarios. El tiempo que se tarda en actualizar el objeto visual depende del rendimiento del origen de datos subyacente.
+* _**Al cargar los datos, no se importan en Power BI Desktop; solo se carga el esquema**_. Al crear un objeto visual dentro de Power BI Desktop, se envían consultas al origen subyacente para recuperar los datos necesarios. El tiempo que se tarda en actualizar el objeto visual depende del rendimiento del origen de datos subyacente.
 
 * Si se realizan cambios en los datos subyacentes, no se reflejarán inmediatamente en los objetos visuales existentes en Power BI debido al almacenamiento en caché. Tendrá que realizar una actualización para ver esos cambios. Las consultas necesarias se muestran para cada uno de los objetos visuales, que se actualizan en consecuencia.
 
-* Al publicar el informe en el servicio Power BI, se genera un conjunto de datos, como sucede con la importación. Pero con ese conjunto de datos no se incluye ningún dato.
+* _**Al publicar el informe en el servicio Power BI, se genera un conjunto de datos, como sucede con la importación. Pero con ese conjunto de datos no se incluye ningún dato**_.
 
 * Cuando se abre un informe existente en el servicio Power BI (o se crea uno) se vuelve a consultar el origen subyacente para recuperar los datos necesarios. En función de la ubicación del origen original, es posible que tenga que configurar una puerta de enlace de datos local.
 
@@ -246,15 +246,15 @@ Cuando se usa DirectQuery para conectarse a los datos de Power BI Desktop, la co
 ## Limitaciones de las conexiones de DirectQuery
 El uso de DirectQuery puede tener implicaciones negativas. Las limitaciones varían en función del origen de datos específico que se use. Debe tener en cuenta los aspectos siguientes:
 
-* Rendimiento: como se ha indicado antes, la experiencia global del usuario depende en gran medida del rendimiento del origen de datos subyacente.
+* _**Rendimiento**_: como se ha indicado antes, la experiencia global del usuario depende en gran medida del rendimiento del origen de datos subyacente.
 
-* Seguridad: si usa varios orígenes de datos en un modelo de DirectQuery, es importante comprender cómo se mueven los datos entre los orígenes de datos subyacentes y las implicaciones de seguridad asociadas. También debe identificar si se aplican reglas de seguridad a los datos del origen subyacente porque, en Power BI todos los usuarios pueden ver los datos.
+* _**Seguridad**_: si usa varios orígenes de datos en un modelo de DirectQuery, es importante comprender cómo se mueven los datos entre los orígenes de datos subyacentes y las implicaciones de seguridad asociadas. También debe identificar si se aplican reglas de seguridad a los datos del origen subyacente porque, en Power BI todos los usuarios pueden ver los datos.
 
-* Transformación de datos: en comparación con los datos importados, los datos que se originen desde DirectQuery tienen limitaciones en cuanto a la aplicación de técnicas de transformación de datos en el Editor de Power Query. Por ejemplo, si se conecta a un origen OLAP, como SAP BW, no puede hacer ninguna transformación; se toma el modelo externo completo del origen de datos. Si quiere realizar cualquier transformación en los datos, tendrá que hacerlo en el origen de datos subyacente.
+* _**Transformación de datos**_: en comparación con los datos importados, los datos que se originen desde DirectQuery tienen limitaciones en cuanto a la aplicación de técnicas de transformación de datos en el Editor de Power Query. Por ejemplo, si se conecta a un origen _**OLAP**_, como SAP BW, no puede hacer ninguna transformación; se toma el modelo externo completo del origen de datos. Si quiere realizar cualquier transformación en los datos, tendrá que hacerlo en el origen de datos subyacente.
 
-* Modelado: algunas de las funcionalidades de modelado que tiene con los datos importados no están disponibles, o están limitadas, cuando se usa DirectQuery.
+* _**Modelado**_: algunas de las funcionalidades de modelado que tiene con los datos importados no están disponibles, o están limitadas, cuando se usa DirectQuery.
 
-* Generación de informes: casi todas las funcionalidades de generación de informes que tiene con los datos importados también se admiten para los modelos de DirectQuery, siempre que el origen subyacente ofrezca un nivel de rendimiento adecuado. Pero cuando el informe se publica en el servicio Power BI, no se admiten las características Conclusiones rápidas y Preguntas y respuestas. Además, el uso de la característica Explorar en Excel probablemente generará un rendimiento más bajo.
+* _**Generación de informes**_: casi todas las funcionalidades de generación de informes que tiene con los datos importados también se admiten para los modelos de DirectQuery, siempre que el origen subyacente ofrezca un nivel de rendimiento adecuado. Pero cuando el informe se publica en el servicio Power BI, _**no se admiten las características Conclusiones rápidas y Preguntas y respuestas**_. Además, el uso de la característica Explorar en Excel probablemente generará un rendimiento más bajo.
 
 # Optimización del origen de datos subyacente (base de datos conectada)
 La primera parada es el origen de datos. Tendrá que optimizar la base de datos de origen tanto como sea posible, ya que todo lo que haga para mejorar su rendimiento mejorará también DirectQuery en Power BI. Las acciones que realice en la base de datos serán las más beneficiosas.
@@ -270,11 +270,11 @@ Power BI Desktop le ofrece la posibilidad de enviar menos consultas y de deshabi
 
 Están disponibles las siguientes opciones de reducción de consulta:
 
-* Reducción del número de consultas enviadas: de forma predeterminada, cada objeto visual interactúa con todos los demás objetos visuales. Al activar esta casilla, se deshabilita la interacción predeterminada. Opcionalmente, puede elegir qué objetos visuales interactúan entre sí mediante la característica Editar interacciones.
+* _**Reducción del número de consultas enviadas**_: de forma predeterminada, cada objeto visual interactúa con todos los demás objetos visuales. Al activar esta casilla, se deshabilita la interacción predeterminada. Opcionalmente, puede elegir qué objetos visuales interactúan entre sí mediante la característica Editar interacciones.
 
-* Segmentaciones: la opción Aplicar cambios en la segmentación al instante está seleccionada de manera predeterminada. Para forzar que los usuarios del informe apliquen manualmente los cambios de la segmentación, seleccione la opción Agregue un botón Aplicar a cada segmentación para aplicar los cambios cuando esté a punto.
+* _**Segmentaciones**_: la opción Aplicar cambios en la segmentación al instante está seleccionada de manera predeterminada. Para forzar que los usuarios del informe apliquen manualmente los cambios de la segmentación, seleccione la opción Agregue un botón Aplicar a cada segmentación para aplicar los cambios cuando esté a punto.
 
-* Filtros: la opción Aplicar los cambios del filtro básico al instante está seleccionada de manera predeterminada. Para forzar a los usuarios del informe a que apliquen manualmente los cambios de filtro, seleccione una de las opciones alternativas:
+* _**Filtros**_: la opción Aplicar los cambios del filtro básico al instante está seleccionada de manera predeterminada. Para forzar a los usuarios del informe a que apliquen manualmente los cambios de filtro, seleccione una de las opciones alternativas:
 
 1) Agregar botones Aplicar a todos los filtros básicos para aplicar los cambios cuando esté listo
 
