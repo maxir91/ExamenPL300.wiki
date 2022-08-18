@@ -154,23 +154,28 @@ Como ocurre con cualquier otro cambio que realice en el Editor de Power Query, e
 La capacidad de combinar consultas es eficaz, ya que permite anexar o combinar diferentes tablas o consultas.
 Se pueden combinar las tablas de dos maneras diferentes: _**combinación y anexo**_.
 
-![image](https://user-images.githubusercontent.com/11634026/183400102-06c46f03-a0a9-43b2-a0c4-dcc747ff24e7.png)
+## Anexo de consultas (Append queries)
+Al anexar consultas, se agregarán filas de datos a otra tabla o consulta. Por ejemplo, se podrían tener dos tablas, una con 300 filas y otra con 100, y al anexar las consultas, acabará con 400 filas. Al combinar consultas, se agregarán columnas de una tabla (o consulta) a otra. 
 
-## Anexo de consultas
-Al anexar consultas, se agregarán filas de datos a otra tabla o consulta. Por ejemplo, se podrían tener dos tablas, una con 300 filas y otra con 100, y al anexar las consultas, acabará con 400 filas. Al combinar consultas, se agregarán columnas de una tabla (o consulta) a otra. Para combinar dos tablas, se debe tener una columna que sea la clave entre las dos tablas.
+_**Para combinar dos tablas, se debe tener una columna que sea la clave entre las dos tablas.**_
+
 Antes de empezar a combinar consultas, se pueden quitar de las tablas las columnas extrañas que no se necesiten para esta tarea. 
 
 ![image](https://user-images.githubusercontent.com/11634026/183761582-a95e3d54-eddf-4009-a4fc-d4a30cb0ea37.png)
 
 Una vez que haya terminado el nuevo formato, se pueden combinar las consultas.
 
+En la pestaña Inicio de la cinta de opciones del Editor de Power Query, seleccione la lista desplegable para Anexar consultas. Puede seleccionar Anexar las consultas como una consulta nueva, lo que significa que la salida del anexo dará como resultado una nueva consulta o tabla, o bien  Anexar consultas, que agregará las filas de una tabla existente a otra.
+
 ![image](https://user-images.githubusercontent.com/11634026/183761711-193655d3-1747-4fb9-aaad-084e761e5f0a.png)
+
+Una vez agregadas las tablas que se quieren anexar, seleccione Aceptar. Se le enrutará a una consulta nueva que contiene todas las filas de las tres tablas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183761739-97aa7f9a-11d4-4fb4-887d-52a400a90cff.png)
 
 Ahora se ha creado correctamente una tabla maestra que contiene la información de los empleados, proveedores y clientes.
 
-# Combinación de consultas
+## Combinación de consultas (Merge queries)
 Al combinar consultas, lo que se hace es combinar los datos de varias tablas en una basándose en una columna que es común entre las tablas. Este proceso es similar a la cláusula JOIN en SQL.
 
 ![image](https://user-images.githubusercontent.com/11634026/183761853-6ed6b254-4e78-409c-a01e-47122c5c4f84.png)
