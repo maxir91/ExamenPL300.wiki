@@ -97,10 +97,12 @@ Ejemplo Pivot - Unpivot
 Cuando se importan datos de varios orígenes en Power BI Desktop, los datos conservan sus nombres de tabla y de columna predefinidos. Puede que se quieran cambiar algunos de estos nombres para que estén en un formato coherente, con el que sea más fácil trabajar y más claro para el usuario. Se puede usar el Editor de Power Query en Power BI Desktop para realizar estos cambios de nombre y simplificar la estructura de datos. 
 
 ## Cambio de nombre de una consulta 
+Es recomendable cambiar los nombres de consulta poco comunes o de escasa utilidad por nombres que sean más obvios o con los que el usuario esté familiarizado.
 
 ![image](https://user-images.githubusercontent.com/11634026/183760271-b0c9f9ae-6755-49ad-a8d1-8d731f869391.png)
 
 ## Reemplazo de valores
+Puede usar la característica Reemplazar valores en el Editor de Power Query para reemplazar cualquier valor por otro en la columna seleccionada. 
 
 ![image](https://user-images.githubusercontent.com/11634026/183760310-bba6e658-d94c-491d-b6be-7022a4e8a85c.png)
 
@@ -110,6 +112,7 @@ En ocasiones, es posible que los orígenes de datos contengan valores NULL. Por 
 ![image](https://user-images.githubusercontent.com/11634026/183760411-a1ddfd5b-41f5-41e5-a62d-fba39b297c7d.png)
 
 ## Eliminación de duplicados 
+También se pueden quitar los duplicados de las columnas para conservar solo los nombres únicos en una columna seleccionada mediante la característica Quitar duplicados en Power Query. 
 
 ![image](https://user-images.githubusercontent.com/11634026/183760445-a02e3109-fabe-4e00-ac63-a9bfafcbfb41.png)
 
