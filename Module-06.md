@@ -114,28 +114,31 @@ Puede usar el Editor de Power Query en Power BI Desktop para examinar columnas, 
 
 Entre las opciones de Power Query se incluyen las siguientes:
 
-* Columnas innecesarias: evalúa la necesidad de cada columna. Si una o más columnas no se van a usar en el informe y, por tanto, no son necesarias, debe quitarlas mediante la opción Quitar columnas de la pestaña Inicio.
+* _**Columnas innecesarias**_: evalúa la necesidad de cada columna. Si una o más columnas no se van a usar en el informe y, por tanto, no son necesarias, debe quitarlas mediante la opción Quitar columnas de la pestaña Inicio.
 
-* Filas innecesarias: comprueba las primeras filas del conjunto de datos para ver si están vacías o si contienen datos que no se necesitan en los informes; en ese caso, quita esas filas mediante la opción Quitar filas de la pestaña Inicio.
+* _**Filas innecesarias**_: comprueba las primeras filas del conjunto de datos para ver si están vacías o si contienen datos que no se necesitan en los informes; en ese caso, quita esas filas mediante la opción Quitar filas de la pestaña Inicio.
 
-* Tipo de datos: evalúa los tipos de datos de columna para asegurarse de que todos sean correctos. Si identifica un tipo de datos incorrecto, puede cambiarlo si selecciona la columna, selecciona Tipo de datos en la pestaña Transformación y después el tipo de datos correcto en la lista.
+* _**Tipo de datos**_: evalúa los tipos de datos de columna para asegurarse de que todos sean correctos. Si identifica un tipo de datos incorrecto, puede cambiarlo si selecciona la columna, selecciona Tipo de datos en la pestaña Transformación y después el tipo de datos correcto en la lista.
 
-* Nombres de consulta: examina los nombres de consulta (tabla) en el panel Consultas. Como ha hecho con los nombres de encabezado de columna, debe cambiar los nombres de consulta poco comunes o útiles por otros más obvios o con los que el usuario esté familiarizado. Puede cambiar el nombre de una consulta si hace clic con el botón derecho en ella, selecciona Cambiar nombre, edita el nombre según corresponda y presiona Entrar.
+* _**Nombres de consulta**_: examina los nombres de consulta (tabla) en el panel Consultas. Como ha hecho con los nombres de encabezado de columna, debe cambiar los nombres de consulta poco comunes o útiles por otros más obvios o con los que el usuario esté familiarizado. Puede cambiar el nombre de una consulta si hace clic con el botón derecho en ella, selecciona Cambiar nombre, edita el nombre según corresponda y presiona Entrar.
 
-* Detalles de columna: el Editor de Power Query tienen las tres opciones de vista previa de datos siguientes que puede usar para analizar los metadatos asociados a las columnas. Puede encontrar estas opciones en la pestaña Vista, como se muestra en la siguiente captura de pantalla.
+* _**Detalles de columna**_: el Editor de Power Query tienen las tres opciones de vista previa de datos siguientes que puede usar para analizar los metadatos asociados a las columnas. Puede encontrar estas opciones en la pestaña Vista, como se muestra en la siguiente captura de pantalla.
 
-1) Calidad de columnas: determina qué porcentaje de elementos de la columna son válidos, tienen errores o están vacíos. Si el porcentaje válido no es 100, debe investigar el motivo, corregir los errores y rellenar los valores vacíos.
+> 1) _**Calidad de columnas**_: determina qué porcentaje de elementos de la columna son válidos, tienen errores o están vacíos. Si el porcentaje válido no es 100, debe investigar el motivo, corregir los errores y rellenar los valores vacíos.
 
-2) Distribución de columnas: identifica el número de elementos distintos que tiene y el número de elementos únicos. Esta información es útil cuando se quiere identificar la cardinalidad de una columna. Lo investigará más adelante en este módulo.
+> 2) _**Distribución de columnas**_: identifica el número de elementos distintos que tiene y el número de elementos únicos. Esta información es útil cuando se quiere identificar la cardinalidad de una columna. Lo investigará más adelante en este módulo.
 
-3) Perfil de columna: muestra más estadísticas de la columna y un gráfico en el que se muestra la distribución de los elementos únicos.
+> 3) _**Perfil de columna**_: muestra más estadísticas de la columna y un gráfico en el que se muestra la distribución de los elementos únicos.
+
+![image](https://user-images.githubusercontent.com/11634026/185497533-536dbf7f-dd1c-437e-affc-ad3a744d4f18.png)
 
 Otros metadatos que debe tener en cuenta son la información sobre la totalidad del modelo de datos, como el tamaño de archivo y las frecuencias de actualización de los datos. Estos metadatos se pueden encontrar en el archivo de Power BI Desktop asociado (.pbix). Los datos que se cargan en Power BI Desktop se comprimen y almacenan en el disco mediante el motor de almacenamiento VertiPaq. El tamaño del modelo de datos tiene un impacto directo sobre su rendimiento; un modelo de datos de menor tamaño usa menos recursos (memoria) y aumenta la velocidad de las actualizaciones de datos, los cálculos y la representación de los objetos visuales en los informes.
 
 # Característica Fecha y hora automáticas
-Otro elemento que se debe tener en cuenta al optimizar el rendimiento es la opción Fecha y hora automáticas de Power BI Desktop. De forma predeterminada, esta característica está habilitada globalmente, lo que significa que Power BI Desktop crea automáticamente una tabla calculada oculta para cada columna de fecha, siempre que se cumplan determinadas condiciones. Las nuevas tablas ocultas se agregan a las que ya existen en el conjunto de datos.
+Otro elemento que se debe tener en cuenta al optimizar el rendimiento es la opción Fecha y hora automáticas de Power BI Desktop. De forma predeterminada, esta característica está habilitada globalmente, lo que significa que _**Power BI Desktop crea automáticamente una tabla calculada oculta para cada columna de fecha, siempre que se cumplan determinadas condiciones. Las nuevas tablas ocultas se agregan a las que ya existen en el conjunto de datos**_.
 La opción Fecha y hora automáticas le permite trabajar con la inteligencia de tiempo al filtrar, agrupar y explorar los períodos de tiempo del calendario. Se recomienda mantener habilitada la opción Fecha y hora automáticas solo cuando se trabaje con períodos de tiempo de calendario y cuando tenga requisitos de modelo sencillos en lo que respecta al tiempo.
-Si el origen de datos ya define una tabla de dimensiones de fecha, se debe usar esa tabla para definir el tiempo de forma coherente dentro de la organización, y debe deshabilitar la opción Fecha y hora automáticas global. Deshabilitar esta opción puede reducir el tamaño del modelo de datos y la frecuencia de actualización.
+Si el origen de datos ya define una tabla de dimensiones de fecha, se debe usar esa tabla para definir el tiempo de forma coherente dentro de la organización, y debe deshabilitar la opción Fecha y hora automáticas global. 
+Deshabilitar esta opción puede reducir el tamaño del modelo de datos y la frecuencia de actualización.
 
 ![image](https://user-images.githubusercontent.com/11634026/183858770-2cbf91a4-f3fe-48f8-8b76-182b8b522692.png)
 
