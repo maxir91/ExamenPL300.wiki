@@ -87,9 +87,7 @@ En la imagen siguiente se ilustra el modo en que la característica Columna din�
 
 El Editor de Power Query registra todos los pasos que se llevan a cabo para dar forma a los datos y la lista de pasos se muestra en el panel  Configuración de la consulta.
 
-![image](https://user-images.githubusercontent.com/11634026/183398884-0deb2ff7-eda5-4df3-b469-71b8e60dc25a.png)
-
-Ejemplo
+Ejemplo Pivot - Unpivot
 
 ![image](https://user-images.githubusercontent.com/11634026/183759749-59fe8477-0653-4841-a273-8ea5b8f0b2f0.png)
 
