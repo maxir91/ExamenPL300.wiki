@@ -7,8 +7,10 @@
 ![image](https://user-images.githubusercontent.com/11634026/183401855-34842382-ca84-4dff-9686-e4bc702840f1.png)
 
 En un esquema de estrella, cada tabla del conjunto de datos se define como una tabla de _**hechos o de dimensiones**_.
-Las tablas de hechos contienen valores de datos de eventos o de observación: pedidos de ventas, recuentos de productos, precios, fechas y horas de transacciones, y cantidades. Las tablas de hechos pueden contener varios valores repetidos. Por ejemplo, un producto puede aparecer varias veces en varias filas para diferentes clientes en fechas distintas.
-Las tablas de dimensiones contienen los detalles sobre los datos de las tablas de hechos: productos, ubicaciones, empleados y tipos de pedido. Estas tablas están conectadas a la tabla de hechos a través de columnas de clave. Las tablas de dimensiones se usan para filtrar y agrupar los datos de las tablas de hechos. Por el contrario, las tablas de dimensiones contienen valores únicos.
+Las _**tablas de hechos**_ contienen valores de datos de eventos o de observación: pedidos de ventas, recuentos de productos, precios, fechas y horas de transacciones, y cantidades. Las tablas de hechos pueden contener varios valores repetidos. Por ejemplo, un producto puede aparecer varias veces en varias filas para diferentes clientes en fechas distintas.
+Las _**tablas de dimensiones**_ contienen los detalles sobre los datos de las tablas de hechos: productos, ubicaciones, empleados y tipos de pedido. Estas tablas están conectadas a la tabla de hechos a través de columnas de clave. Las tablas de dimensiones se usan para filtrar y agrupar los datos de las tablas de hechos. Por el contrario, las tablas de dimensiones contienen valores únicos.
+
+Las tablas de hechos suelen ser mucho mayores que las de dimensiones porque en ellas se producen numerosos eventos, como ventas individuales. Las tablas de dimensiones suelen ser más pequeñas porque está limitado al número de elementos que puede filtrar y agrupar.
 
 ![image](https://user-images.githubusercontent.com/11634026/183401890-d18380b1-03eb-4ad1-8f4a-c5c5af30fe37.png)
 
