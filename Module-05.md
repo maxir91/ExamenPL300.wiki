@@ -32,14 +32,14 @@ La columna calculada DAX no se comprime tan bien como los otros métodos. Los de
 Además, una manera de evitar el uso de una columna calculada es usar una de las funciones X, como SUMX, COUNTX, MINX.
 Estas funciones permiten crear medidas que son conscientes de los datos de filas individuales y calculan los totales en función de los totales de la fila. Estas funciones se denominan funciones de iterador porque, aunque se usan en medidas, recorren en iteración las filas individuales para realizar los cálculos. Una función X funcionará mejor y usará menos espacio en disco que una columna calculada.
 
-![image](https://user-images.githubusercontent.com/11634026/183403647-eae08f7c-7ee1-4394-82f1-17d7f7eb14f5.png)
-
 # Diferencias entre una columna calculada y una medida
 La diferencia fundamental entre una columna calculada y una medida es que una columna calculada crea un valor para cada fila de una tabla. Por ejemplo, si la tabla tiene 1000 filas, tendrá 1000 valores en la columna calculada. Los valores de las columna calculada se almacenan en el archivo .pbix de Power BI. Cada columna calculada aumentará el espacio que se usa en ese archivo y, potencialmente, aumentará el tiempo de actualización.
 
 Las medidas se calculan a petición. Power BI calcula el valor correcto cuando el usuario lo solicita. Cuando antes arrastró la medida Total Sales (Total de ventas) al informe, Power BI calculó el total correcto y mostró el objeto visual. Las medidas no se agregan al espacio en disco total del archivo .pbix de Power BI.
 
 Las medidas se calculan en función de los filtros utilizados por el usuario del informe. Estos filtros se combinan para crear el contexto de filtro.
+
+![image](https://user-images.githubusercontent.com/11634026/183403647-eae08f7c-7ee1-4394-82f1-17d7f7eb14f5.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183403699-9240e136-2ec3-4bdb-b667-a958a3aa26e7.png)
 
