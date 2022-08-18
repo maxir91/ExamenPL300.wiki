@@ -73,7 +73,7 @@ En este ejemplo, CALCULATE está agregando la columna Total Price (Precio total)
 
 ![image](https://user-images.githubusercontent.com/11634026/183403872-f649dbab-1a4b-4712-bd1b-e34896b2eaa2.png)
 
-# Advanced DAX
+# DAX Avanzado
 
 ## Uso de relaciones de forma eficaz
 
@@ -82,6 +82,8 @@ Otra función DAX que le permite invalidar el comportamiento predeterminado es U
 ![image](https://user-images.githubusercontent.com/11634026/183403960-b5823935-c6c0-4b5d-bf30-5198b8429ec8.png)
 
 La captura de pantalla anterior muestra una relación establecida entre las columnas  **Date (Fecha) y ** OrderDate (Fecha de pedido), tal como se muestra en la línea resaltada que conecta las dos. La línea continua entre las dos tablas indica que se trata de la relación activa, lo que significa que, de forma predeterminada, cualquier división en la tabla de fechas en la que se muestren las medidas de los datos de ventas estará a lo largo de la columna OrderDate (Fecha de pedido). Existe una relación discontinua entre las columnas Date (Fecha) y ShipDate (Fecha de envío), lo que indica que se trata de una relación inactiva. Esta relación nunca se usará a menos que se declare explícitamente en una medida.
+
+> Sales by Ship Date = CALCULATE(Sum(Sales[TotalPrice]), USERELATIONSHIP(Sales[ShipDate],'Calendar'[Date]))
 
 ![image](https://user-images.githubusercontent.com/11634026/183404025-07b0c57e-78cb-4319-894a-a4a77b47aa1f.png)
 
