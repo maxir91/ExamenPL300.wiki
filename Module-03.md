@@ -1,5 +1,7 @@
 # Forma de los datos iniciales
 
+El Editor de Power Query de Power BI Desktop permite dar forma (transformar) los datos importados. Se pueden realizar acciones como, por ejemplo, cambiar el nombre de columnas o tablas, convertir texto en números, quitar filas, configurar la primera fila como encabezado y mucho más.
+
 ![image](https://user-images.githubusercontent.com/11634026/183398760-5f753584-c90e-4d04-9b21-18245cff206b.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183398813-4cee21d8-0d0c-4503-aa26-63b9c2e9323b.png)
