@@ -159,7 +159,19 @@ Los datos se pueden filtrar en cualquier lado de esta relación y generar un val
 En el caso de las _**relaciones de varios a varios**_, puede elegir filtrar por una sola dirección única o las dos mediante el filtrado cruzado bidireccional. La ambigüedad asociada con el filtrado cruzado bidireccional se amplifica en una relación de varios a varios porque existen varias rutas entre diferentes tablas. Si crea una medida, un cálculo o un filtro, se pueden producir consecuencias no deseadas en las que se filtran los datos y, en función de la relación que elija el motor de Power BI al aplicar el filtro, el resultado final podría ser diferente. 
 Esta situación también se produce con las relaciones bidireccionales y es un motivo para tener cuidado al usarlas.
 
-![image](https://user-images.githubusercontent.com/11634026/183402175-d4b20fd0-26c1-44fe-a25e-6a423582b691.png)
+# Resolución de desafíos de modelado
+El modelado de datos consiste en establecer y mantener relaciones para que pueda visualizar eficazmente los datos en el formato que requiera la empresa. Al crear estas relaciones, un problema común que podría encontrarse es la existencia de relaciones circulares.
+
+## Dependencias de relaciones
+Para entender las relaciones circulares, primero debe comprender las dependencias.
+
+Por ejemplo, imagine que tiene la siguiente columna calculada Totales en la tabla Ventas.
+
+> Ventas["CostoTotal"] = Ventas["Cantidad"] * Ventas["Precio"]
+
+CostoTotal depende de Cantidad y Precio, por lo que si se produce un cambio en la cantidad o el precio, también se producirá un cambio en CostoTotal. En este ejemplo se describe una dependencia de una columna en otras, pero también puede tener dependencias entre medidas, tablas y relaciones.
+
+Tenga en cuenta las siguientes relaciones entre SalesPerson, Sales y Customer. Un cambio en Customer producirá un cambio en Sales, lo que provocará cambios en SalesPerson. Estos tipos de dependencias pueden existir dentro de las relaciones.
 
 ![image](https://user-images.githubusercontent.com/11634026/183402228-25873891-ec90-4b46-9ede-5ae7f8db5b16.png)
 
