@@ -194,6 +194,9 @@ También puede elegir cómo combinar las dos tablas, un proceso que también es 
 
 ![image](https://user-images.githubusercontent.com/11634026/183761999-2996560f-1f3c-4d9e-93bb-412069b9fb9b.png)
 
+# Uso del Editor avanzado para modificar el código M
+Cada vez que se da forma a los datos en Power Query, se crea un paso en el proceso de Power Query. Estos pasos se pueden reordenar, eliminar y modificar donde tenga sentido. Es probable que cada paso de limpieza que ha realizado se haya creado mediante la interfaz gráfica, pero Power Query usa el lenguaje M en segundo plano. Los pasos combinados están disponibles para su lectura mediante el Editor avanzado de Power Query. El lenguaje M siempre está disponible para su lectura y modificación de forma directa. 
+
 ![image](https://user-images.githubusercontent.com/11634026/183400153-c64ac2ce-2dc9-4fef-b81e-9cfdc1991da4.png)
 
 ![image](https://user-images.githubusercontent.com/11634026/183400185-4b3120e4-4e7c-4bae-8039-e7d5f6e7bb45.png)
