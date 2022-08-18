@@ -169,7 +169,7 @@ Anteriormente, cuando ha usado el Editor de Power Query para analizar los metada
 
 ![image](https://user-images.githubusercontent.com/11634026/183407823-68d476e3-2d03-4531-93eb-f31251dcfad4.png)
 
-> _**Una columna con muchos valores repetidos en su rango (el recuento de elementos distintos es bajo) tendrá un nivel bajo de cardinalidad. **_
+> _**Una columna con muchos valores repetidos en su rango (el recuento de elementos distintos es bajo) tendrá un nivel bajo de cardinalidad.**_
 > _**Por el contrario, una columna con muchos valores únicos en su rango (el recuento de elementos únicos es alto) tendrá un nivel de cardinalidad alto.**_
 
 > _**La cardinalidad baja genera un rendimiento más optimizado, por lo que es posible que tenga que reducir el número de columnas de cardinalidad alta del conjunto de datos.**_
