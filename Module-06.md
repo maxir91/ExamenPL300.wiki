@@ -24,13 +24,13 @@ Algunas expresiones implican el uso de muchas funciones anidadas y la reutilizac
 
 El uso de variables en el modelo de datos proporciona las ventajas siguientes:
 
-* Rendimiento mejorado: las variables pueden hacer que las medidas sean más eficaces porque eliminan la necesidad de que Power BI evalúe varias veces la misma expresión. Puede lograr los mismos resultados en una consulta en aproximadamente la mitad del tiempo de procesamiento original.
+* _**Rendimiento mejorado**_: las variables pueden hacer que las medidas sean más eficaces porque eliminan la necesidad de que Power BI evalúe varias veces la misma expresión. Puede lograr los mismos resultados en una consulta en aproximadamente la mitad del tiempo de procesamiento original.
 
-* Mejora de la legibilidad: las variables tienen nombres cortos y autodescriptivos, y se usan en lugar de una expresión ambigua de varias palabras. Al usar variables, es posible que le resulte más fácil leer y comprender las fórmulas.
+* _**Mejora de la legibilidad**_: las variables tienen nombres cortos y autodescriptivos, y se usan en lugar de una expresión ambigua de varias palabras. Al usar variables, es posible que le resulte más fácil leer y comprender las fórmulas.
 
-* Depuración simplificada: puede usar variables para depurar una fórmula y probar expresiones, lo que puede resultar útil durante la solución de problemas.
+* _**Depuración simplificada**_: puede usar variables para depurar una fórmula y probar expresiones, lo que puede resultar útil durante la solución de problemas.
 
-* Complejidad reducida: las variables no requieren el uso de las funciones DAX EARLIER o EARLIEST, que son difíciles de comprender. Estas funciones eran necesarias antes de que se introdujeran las variables y se escribieron en expresiones complejas que incorporaban nuevos contextos de filtro. Ahora que puede usar variables en lugar de esas funciones, puede escribir menos fórmulas complejas.
+* _**Complejidad reducida**_: las variables no requieren el uso de las funciones DAX EARLIER o EARLIEST, que son difíciles de comprender. Estas funciones eran necesarias antes de que se introdujeran las variables y se escribieron en expresiones complejas que incorporaban nuevos contextos de filtro. Ahora que puede usar variables en lugar de esas funciones, puede escribir menos fórmulas complejas.
 
 ## Uso de variables para mejorar el rendimiento
 
@@ -39,6 +39,21 @@ El uso de variables en el modelo de datos proporciona las ventajas siguientes:
 En la primera definición de medida de la tabla, la fórmula es ineficaz porque requiere que Power BI evalúe dos veces la misma expresión. La segunda definición es más eficiente porque, debido a la variable, Power BI solo debe evaluar la expresión PARALLELPERIOD una vez.
 
 Si el modelo de datos tiene varias consultas con varias medidas, el uso de variables podría reducir el tiempo total de procesamiento de consultas a la mitad y mejorar el rendimiento general del modelo de datos. Además, esta solución es sencilla; imagínese el ahorro a medida que las fórmulas son más complicadas, por ejemplo, cuando se trata de porcentajes y totales acumulados.
+
+## Uso de variables para mejorar la legibilidad
+Además de mejorar el rendimiento, es posible que observe cómo el uso de variables hace que el código sea más fácil de leer.
+
+## Uso de variables para solucionar problemas de varios pasos
+Puede usar variables para ayudarle a depurar una fórmula e identificar cuál es el problema. Las variables ayudan a simplificar la tarea de solucionar problemas del cálculo de DAX mediante la evaluación de cada variable por separado, que luego se vuelven a llamar después de la expresión RETURN.
+
+En el ejemplo siguiente, se prueba una expresión asignada a una variable. Para realizar la depuración, se reescribe temporalmente la expresión RETURN para escribir en la variable. La definición de medida devuelve solo la variable SalesPriorYear porque es lo que viene después de la expresión RETURN.
+
+> Sales YoY Growth % =
+> VAR SalesPriorYear =  CALCULATE([Sales], PARALLELPERIOD('Date'[Date], -12, MONTH))
+> VAR SalesPriorYear% = DIVIDE(([Sales] - SalesPriorYear), SalesPriorYear)  
+> RETURN  SalesPriorYear%
+
+La expresión RETURN solo mostrará el valor SalesPriorYear. Esta técnica permite revertir la expresión cuando se ha completado la depuración. También hace que los cálculos sean más fáciles de comprender debido a la complejidad reducida del código de DAX.
 
 # Revisión del rendimiento de medidas, relaciones y objetos visuales
 Si el modelo de datos tiene varias tablas, relaciones y cálculos complejos, varios objetos visuales y datos redundantes, existe la posibilidad de que el rendimiento de los informes sea deficiente. El bajo rendimiento de un informe da lugar a una experiencia del usuario negativa.
