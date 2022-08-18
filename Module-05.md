@@ -1,4 +1,5 @@
-# Introduction to DAX
+# Introducción a DAX
+Expresiones de análisis de datos (DAX) es un lenguaje de programación que se utiliza en Microsoft Power BI para crear columnas calculadas, medidas y tablas personalizadas. Es una colección de funciones, operadores y constantes que se pueden usar en una fórmula, o expresión, para calcular y devolver uno o más valores.
 
 ![image](https://user-images.githubusercontent.com/11634026/183403527-904bfe74-a4ed-46a6-89b0-51f7567dcb63.png)
 
