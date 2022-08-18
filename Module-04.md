@@ -59,28 +59,29 @@ En la pestaña Avanzado, puede hacer lo siguiente:
 
 > Además, Power BI tiene una nueva funcionalidad para actualizar estas propiedades en muchas tablas y campos si hace clic con la tecla Ctrl o Mayús presionada en los elementos.
 
-
 # Creación de una tabla de fechas común
+Durante la creación de informes en Power BI, un requisito empresarial común consiste en realizar cálculos en función de fechas y horas. Las organizaciones quieren conocer el comportamiento de su empresa a lo largo de meses, trimestres, años fiscales, etc.
 
 ![image](https://user-images.githubusercontent.com/11634026/183402040-0176335f-64c1-4b05-af14-894944c4d481.png)
 
 Se puede crear una tabla de fechas común de estas formas:
 
-* Datos de origen: Las tablas de datos de origen están consolidadas y listas para su uso inmediato. Si tiene una tabla de este tipo, agréguela al modelo de datos y no use otros métodos descritos en esta sección. Se recomienda usar una tabla de fechas de origen porque es probable que se comparta con otras herramientas que podría utilizar además de Power BI.
+* _**Datos de origen**_: Las tablas de datos de origen están consolidadas y listas para su uso inmediato. Si tiene una tabla de este tipo, agréguela al modelo de datos y no use otros métodos descritos en esta sección. Se recomienda usar una tabla de fechas de origen porque es probable que se comparta con otras herramientas que podría utilizar además de Power BI.
 
-* DAX: Puede usar las funciones de expresión de análisis de datos (DAX) CALENDARAUTO() o CALENDAR() para crear la tabla de fechas común. CALENDAR() devuelve un intervalo de fechas contiguo en función de fechas de inicio y de finalización que se especifican como argumentos en la función. Como alternativa, la función CALENDARAUTO() devuelve un intervalo de fechas completo y contiguo que se determina de forma automática a partir del conjunto de datos. La fecha de inicio se elige como la más temprana del conjunto de datos y la fecha de finalización es la última, además de los datos que se han rellenado para el mes fiscal, que puede optar por incluir como argumento en la función CALENDARAUTO().
+* _**DAX**_: Puede usar las funciones de expresión de análisis de datos (DAX) CALENDARAUTO() o CALENDAR() para crear la tabla de fechas común. CALENDAR() devuelve un intervalo de fechas contiguo en función de fechas de inicio y de finalización que se especifican como argumentos en la función. Como alternativa, la función CALENDARAUTO() devuelve un intervalo de fechas completo y contiguo que se determina de forma automática a partir del conjunto de datos. La fecha de inicio se elige como la más temprana del conjunto de datos y la fecha de finalización es la última, además de los datos que se han rellenado para el mes fiscal, que puede optar por incluir como argumento en la función CALENDARAUTO().
 
-* Power Query: Para definir una tabla de fechas común, puede utilizar M, el lenguaje de desarrollo que se usa para generar consultas en Power Query.
+* 1. * Power Query: Para definir una tabla de fechas común, puede utilizar M, el lenguaje de desarrollo que se usa para generar consultas en Power Query.
 En la vista Nueva consulta, escriba la siguiente fórmula de M para crear una tabla de calendario:
 
 ![image](https://user-images.githubusercontent.com/11634026/183766951-3dd74c9d-478c-4303-b6ec-6d5ce007d039.png)
 
-# Marcado de la tabla de fechas como oficial
+## Marcado de la tabla de fechas como oficial
 La primera tarea para marcar la tabla como la tabla de fechas oficial consiste en encontrarla en el panel Campos. Haga clic con el botón derecho en el nombre de la tabla y, después, seleccione Marcar como tabla de fechas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183767083-ff4089fe-7cf2-4089-939c-810c97df4e41.png)
 
-Al marcar la tabla como una tabla de fechas, Power BI realiza validaciones para asegurarse de que los datos no contienen valores NULL, son únicos y contienen valores de fecha continuos a lo largo de un período. También puede elegir columnas específicas de la tabla para marcarlas como la fecha, lo que puede resultar útil si tiene muchas columnas dentro de la tabla. Haga clic con el botón derecho en la tabla, seleccione Marcar como tabla de fechas y después Configuración de la tabla de fechas.
+Al marcar la tabla como una tabla de fechas, Power BI realiza validaciones para asegurarse de que los datos no contienen valores NULL, son únicos y contienen valores de fecha continuos a lo largo de un período. 
+También puede elegir columnas específicas de la tabla para marcarlas como la fecha, lo que puede resultar útil si tiene muchas columnas dentro de la tabla. Haga clic con el botón derecho en la tabla, seleccione Marcar como tabla de fechas y después Configuración de la tabla de fechas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183767132-1f24e978-457a-4162-913f-e3b1db4dd57d.png)
 
