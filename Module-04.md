@@ -162,31 +162,41 @@ En el caso de las relaciones de varios a varios, puede elegir filtrar por una so
 
 ![image](https://user-images.githubusercontent.com/11634026/183402344-7122f7bb-9cb6-451c-aa56-ddc51b3dad6f.png)
 
-# Dimensions and Hierarchies
+# Uso de dimensiones
+Al crear un esquema de estrella, tendrá tablas de dimensiones y de hechos. Las tablas de hechos contienen información sobre eventos como pedidos de ventas, fechas de envío, distribuidores y proveedores. Las tablas de dimensiones almacenan detalles sobre entidades comerciales, como productos o tiempo, y se conectan a las tablas de hechos a través de una relación.
 
-![image](https://user-images.githubusercontent.com/11634026/183402437-e62aeb7c-3e69-4018-8b41-478f78e628df.png)
+Puede usar jerarquías como un origen para facilitar la obtención de detalles en las tablas de dimensiones. Estas jerarquías forman segmentos naturales en los datos. Por ejemplo, puede tener una jerarquía de fechas en la que se puedan segmentar en años, meses, semanas y días. Las jerarquías son útiles porque permiten explorar en profundidad detalles concretos de los datos en lugar de verlos solo de forma general.
 
-Estas jerarquías forman segmentos naturales en los datos. Por ejemplo, puede tener una jerarquía de fechas en la que se puedan segmentar en años, meses, semanas y días. Las jerarquías son útiles porque permiten explorar en profundidad detalles concretos de los datos en lugar de verlos solo de forma general.
+## Jerarquías
+Al crear objetos visuales, Power BI escribe de forma automática valores del tipo de fecha como una jerarquía (si la tabla no se ha marcado como tabla de fechas).
 
-Para crear una jerarquía, vaya al panel Campos de Power BI y, después, haga clic con el botón derecho en la columna para la que quiera la jerarquía. Seleccione Nueva jerarquía
+![image](https://user-images.githubusercontent.com/11634026/185416675-b3e13161-09bb-4857-8aa7-2750f4f6a3e8.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183767810-b400ddbc-9cd8-4902-9541-55f5220bd097.png)
+En la columna Date anterior, la fecha se muestra progresivamente con más detalles mediante el año, el trimestre, el mes y el día. También puede crear jerarquías de forma manual.
+
+Por ejemplo, imagine que quiere crear un gráfico de barras apiladas de Ventas totales por categoría y subcategoría. Puede realizar esta tarea si crea una jerarquía en la tabla Product (Producto) para categorías y subcategorías. Para crear una jerarquía, vaya al panel Campos de Power BI y, después, haga clic con el botón derecho en la columna para la que quiera la jerarquía. Seleccione Nueva jerarquía, como se muestra en la imagen siguiente.
+
+![image](https://user-images.githubusercontent.com/11634026/185416790-04f10574-22d6-4dc1-b9a0-51a6a7df0063.png)
 
 Después, arrastre y coloque la columna de subcategoría en la jerarquía que ha creado. Esta columna se agregará como un subnivel en la jerarquía.
 
-![image](https://user-images.githubusercontent.com/11634026/183767847-3c1e19e7-08ee-4268-b1b3-a653bde2560c.png)
+![image](https://user-images.githubusercontent.com/11634026/185416819-3b9b2239-7a15-4f6d-ab90-5d722d2a0f2f.png)
+
+Ahora, puede crear el objeto visual si selecciona un gráfico de barras apiladas en el panel Visualizaciones. Agregue la jerarquía Nombre de categoría en el campo Eje y Total Sales en el campo Valores.
+
+![image](https://user-images.githubusercontent.com/11634026/185416844-4740c42f-92d6-4248-bb40-b13e442cf622.png)
 
 Puede explorar en profundidad el objeto visual para ver Categoría y Subcategoría, en función de lo que quiera ver. Las jerarquías permiten ver niveles de datos crecientes en una sola vista.
 
-![image](https://user-images.githubusercontent.com/11634026/183767876-1b062099-9c3b-45a8-8c3d-a9576353db58.png)
+![image](https://user-images.githubusercontent.com/11634026/185416870-84014722-ba48-4239-b5ea-36f45f853fcc.png)
 
-# Jerarquía de elementos primarios y secundarios
+## Jerarquía de elementos primarios y secundarios
 
 ![image](https://user-images.githubusercontent.com/11634026/183768387-6d9b3799-e106-43e7-832a-e20f57f5b7b6.png)
 
 La columna Manager determina la jerarquía y, por tanto, es el elemento primario, mientras que los empleados son los "elementos secundarios". En este ejemplo, quiere poder ver todos los niveles de esta jerarquía. Power BI no muestra de forma predeterminada todos los niveles de la jerarquía, por lo que su responsabilidad es asegurarse de que los ve todos, o bien de "aplanar" la jerarquía para que pueda verlos con más detalle.
 
-## Aplanamiento de la jerarquía de elementos primarios y secundarios
+### Aplanamiento de la jerarquía de elementos primarios y secundarios
 El proceso de visualización de varios niveles secundarios en función de un elemento primario de nivel superior se conoce como aplanamiento de la jerarquía. En este proceso, se crean varias columnas en una tabla para mostrar la ruta jerárquica del elemento primario al secundario en el mismo registro. Usará PATH(), una función DAX simple que devuelve una versión de texto de la ruta de administración de cada empleado, y PATHITEM() para separar esta ruta en cada nivel jerárquico de administración.
 
 Path = PATH(Employee[Employee ID], Employee[Manager ID])
@@ -213,9 +223,10 @@ Ahora ha aplanado correctamente una jerarquía para poder ver los niveles indivi
 
 Anteriormente, se ha han descrito dimensiones que solo tienen una relación con una tabla de hechos. Pero hay situaciones en las que la tabla de dimensiones tendrá varias relaciones con una tabla de hechos.
 
+# Dimensiones realizadoras de roles (Role-playing dimensions)
+
 ![image](https://user-images.githubusercontent.com/11634026/183402473-aa928c05-6278-4fbd-8028-cd3c1d2bfd88.png)
 
-# Dimensiones realizadoras de roles
 Las dimensiones realizadoras de roles tienen varias relaciones válidas con las tablas de hechos, lo que significa que se puede usar la misma dimensión para filtrar varias columnas o tablas de datos. Como resultado, puede filtrar los datos de otra manera en función de la información que necesite recuperar.
 
 ![image](https://user-images.githubusercontent.com/11634026/183402644-48efbbca-47ee-4c32-bcbc-049de98e9bb0.png)
