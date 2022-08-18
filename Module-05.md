@@ -85,16 +85,21 @@ La captura de pantalla anterior muestra una relación establecida entre las colu
 
 > Sales by Ship Date = CALCULATE(Sum(Sales[TotalPrice]), USERELATIONSHIP(Sales[ShipDate],'Calendar'[Date]))
 
+## Creación de medidas de suma parcial
+En situaciones en las que no desee el comportamiento de evaluación estándar de Power BI, puede usar las funciones CALCULATE o USERELATIONSHIP. Sin embargo, existen más circunstancias en las que no desea el comportamiento estándar. Una de esas situaciones es cuando se tiene un problema de suma parcial que resolver. Las medidas estándar son conceptos simples, donde pueden usar las funciones SUM, AVERAGE, MIN y MAX.
+
 ![image](https://user-images.githubusercontent.com/11634026/183404025-07b0c57e-78cb-4319-894a-a4a77b47aa1f.png)
 
 En ocasiones, la suma de una medida no tiene sentido, por ejemplo, al realizar recuentos de inventario en un almacén. Por ejemplo, si el lunes tiene 100 bicicletas de montaña, y el martes tiene 125 bicicletas de montaña, no querrá sumar estos valores para indicar que ha tenido 225 bicicletas de montaña entre esos dos días. En este caso, si desea conocer los niveles de existencias de marzo, deberá indicar a Power BI que no agregue la medida, sino que tome el último valor del mes de marzo y lo asigne a cualquier objeto visual.
 
 Puede usar la función CALCULATE para completar esta acción, junto con la función LastDate, tal como se muestra en el ejemplo siguiente:
 
-Last Inventory Count =
-CALCULATE (
-    SUM ( 'Warehouse'[Inventory Count] ),
-    LASTDATE ( 'Date'[Date] ))
+> Last Inventory Count =
+> CALCULATE (
+>     SUM ( 'Warehouse'[Inventory Count] ),
+>     LASTDATE ( 'Date'[Date] ))
+
+Este enfoque hará que SUM deje de cruzar todas las fechas. En su lugar, solo utilizará la función SUM en la última fecha del período de tiempo, con lo que se crea eficazmente una medida de suma parcial.
 
 ![image](https://user-images.githubusercontent.com/11634026/183404118-13eed326-e117-42cf-82c1-3ef546e37450.png)
 
