@@ -40,12 +40,20 @@ En la primera definición de medida de la tabla, la fórmula es ineficaz porque 
 
 Si el modelo de datos tiene varias consultas con varias medidas, el uso de variables podría reducir el tiempo total de procesamiento de consultas a la mitad y mejorar el rendimiento general del modelo de datos. Además, esta solución es sencilla; imagínese el ahorro a medida que las fórmulas son más complicadas, por ejemplo, cuando se trata de porcentajes y totales acumulados.
 
-# Identificación de cuellos de botella de rendimiento del informe
+# Revisión del rendimiento de medidas, relaciones y objetos visuales
+Si el modelo de datos tiene varias tablas, relaciones y cálculos complejos, varios objetos visuales y datos redundantes, existe la posibilidad de que el rendimiento de los informes sea deficiente. El bajo rendimiento de un informe da lugar a una experiencia del usuario negativa.
 
-## Análisis del rendimiento
+![image](https://user-images.githubusercontent.com/11634026/185496396-9eec45f1-cbba-45be-b38b-57e9b5a3e296.png)
+
+Para optimizar el rendimiento, primero debe identificar la procedencia del problema; en otras palabras, averigüe qué elementos del informe y del modelo de datos provocan los problemas de rendimiento. Después, puede tomar medidas para resolver esos problemas y, por tanto, mejorar el rendimiento.
+
+## Identificación de cuellos de botella de rendimiento del informe
+Para lograr un rendimiento óptimo en los informes, debe crear un modelo de datos eficaz que tenga consultas y medidas que se ejecuten con rapidez. Si tiene una buena base, puede mejorar aún más el modelo mediante el análisis de los planes de consulta y las dependencias, y luego realizar cambios para optimizar todavía más el rendimiento.
+
+### Análisis del rendimiento
 Puede usar el Analizador de rendimiento de Power BI Desktop para ayudarle a determinar el rendimiento de cada uno de los elementos del informe cuando los usuarios interactúan con ellos.
 
-Antes de ejecutar el Analizador de rendimiento, para obtener los resultados más precisos en el análisis (la prueba), asegúrese de empezar con una caché vacía, tanto para los de objetos visuales como para el motor de datos.
+Antes de ejecutar el Analizador de rendimiento, para obtener los resultados más precisos en el análisis (la prueba), _**asegúrese de empezar con una caché vacía, tanto para los de objetos visuales como para el motor de datos.**_
 
 * Caché de objetos visuales: cuando se carga un objeto visual, esta caché no se puede borrar sin cerrar Power BI Desktop y abrirlo de nuevo. Para evitar cualquier tipo de almacenamiento en caché, debe iniciar el análisis con una caché de objetos visuales limpia.
 
@@ -59,29 +67,30 @@ Para comenzar el proceso de análisis, seleccione Iniciar grabación, seleccione
 
 ![image](https://user-images.githubusercontent.com/11634026/183407653-cbd78b91-e1b0-475a-974d-10797b119168.png)
 
-## Revisión de los resultados
+### Revisión de los resultados
 Puede revisar los resultados de la prueba de rendimiento en el panel Analizador de rendimiento. Para revisar las tareas en orden de duración, de mayor a menor, haga clic con el botón derecho en el icono Ordenar situado junto al encabezado de columna Duración (ms) y, después, seleccione Tiempo total en orden Descendente.
 
 ![image](https://user-images.githubusercontent.com/11634026/183855839-d03aa950-100e-46a6-a40b-91d233782b71.png)
 
 La información de registro de cada uno de los objetos visuales muestra cuánto tiempo se ha tardado (duración) en completar las siguientes categorías de tareas:
 
-* Consulta DAX: el tiempo que ha tardado el objeto visual en enviar la consulta, junto con el tiempo que ha tardado Analysis Services en devolver los resultados.
+* _**Consulta DAX**_: el tiempo que ha tardado el objeto visual en enviar la consulta, junto con el tiempo que ha tardado Analysis Services en devolver los resultados.
 
-* Presentación visual: el tiempo que ha tardado el objeto visual en representarse en la pantalla, incluido el tiempo necesario para la recuperación de imágenes web o la geocodificación.
+* _**Presentación visual**_: el tiempo que ha tardado el objeto visual en representarse en la pantalla, incluido el tiempo necesario para la recuperación de imágenes web o la geocodificación.
 
-* Otros: el tiempo que ha tardado el objeto visual en preparar las consultas, esperar a que se completen otros objetos visuales o realizar otras tareas de procesamiento en segundo plano. Si en esta categoría se muestra una duración larga, la única manera real de reducirla consiste en optimizar las consultas DAX para otros objetos visuales, o bien reducir el número de objetos visuales en el informe.
+* _**Otros**_: el tiempo que ha tardado el objeto visual en preparar las consultas, esperar a que se completen otros objetos visuales o realizar otras tareas de procesamiento en segundo plano. Si en esta categoría se muestra una duración larga, la única manera real de reducirla consiste en optimizar las consultas DAX para otros objetos visuales, o bien reducir el número de objetos visuales en el informe.
 
 ![image](https://user-images.githubusercontent.com/11634026/183407685-df876f74-4341-4fe3-b0ee-9ff5ab12c6be.png)
 
 Para analizar las consultas con más detalle, puede usar DAX Studio, una herramienta gratuita de código abierto proporcionada por otro servicio.
 
 # Resolución de problemas y optimización del rendimiento
+Los resultados del análisis identificarán áreas de mejora y oportunidades de optimización del rendimiento. Es posible que tenga que realizar mejoras en los objetos visuales, la consulta DAX u otros elementos del modelo de datos.
 
 ## Objetos visuales
 Si identifica objetos visuales como el cuello de botella que genera un rendimiento deficiente, debería encontrar una manera de mejorar el rendimiento con un impacto mínimo en la experiencia del usuario.
-Tenga en cuenta el número de objetos visuales en la página del informe; menos objetos visuales equivale a un mejor rendimiento. Pregúntese si un objeto visual es realmente necesario y si agrega valor al usuario final. Si la respuesta es no, debe quitar ese objeto visual.
-Examine el número de campos de cada uno de los objetos visuales. Cuanto más objetos visuales tenga en el informe, más probabilidades de problemas de rendimiento. Además, cuanto mayor sea el número de objetos visuales, más abarrotado puede aparecer el informe y perder claridad. El límite superior de los objetos visuales es de 100 campos (medidas o columnas), por lo que un objeto visual con más de 100 campos se cargará con lentitud.
+Tenga en cuenta el número de objetos visuales en la página del informe; _**menos objetos visuales equivale a un mejor rendimiento**_. Pregúntese si un objeto visual es realmente necesario y si agrega valor al usuario final. Si la respuesta es no, debe quitar ese objeto visual.
+Examine el número de campos de cada uno de los objetos visuales. Cuanto más objetos visuales tenga en el informe, más probabilidades de problemas de rendimiento. Además, cuanto mayor sea el número de objetos visuales, más abarrotado puede aparecer el informe y perder claridad. El límite superior de los objetos visuales es de _**100 campos**_ (medidas o columnas), por lo que un objeto visual con más de 100 campos se cargará con lentitud.
 
 ## Consulta DAX
 Un buen punto de partida es cualquier consulta DAX que tarde más de 120 milisegundos.
