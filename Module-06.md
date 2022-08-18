@@ -163,32 +163,33 @@ La cardinalidad es un término que se usa para describir la unicidad de los valo
 ## Identificación de niveles de cardinalidad en columnas
 Anteriormente, cuando ha usado el Editor de Power Query para analizar los metadatos, en la opción Distribución de columnas de la pestaña Vista se mostraban estadísticas de la cantidad de elementos diferentes y únicos de cada columna de los datos.
 
-* Recuento de valores distintos: el número total de valores distintos en una columna concreta.
+* _**Recuento de valores distintos**_: el número total de valores distintos en una columna concreta.
 
-* Recuento de valores únicos: el número total de valores que solo aparecen una vez en una columna concreta.
+* _**Recuento de valores únicos**_: el número total de valores que solo aparecen una vez en una columna concreta.
 
 ![image](https://user-images.githubusercontent.com/11634026/183407823-68d476e3-2d03-4531-93eb-f31251dcfad4.png)
 
-Una columna con muchos valores repetidos en su rango (el recuento de elementos distintos es bajo) tendrá un nivel bajo de cardinalidad. Por el contrario, una columna con muchos valores únicos en su rango (el recuento de elementos únicos es alto) tendrá un nivel de cardinalidad alto.
+> _**Una columna con muchos valores repetidos en su rango (el recuento de elementos distintos es bajo) tendrá un nivel bajo de cardinalidad. **_
+> _**Por el contrario, una columna con muchos valores únicos en su rango (el recuento de elementos únicos es alto) tendrá un nivel de cardinalidad alto.**_
 
-> La cardinalidad baja genera un rendimiento más optimizado, por lo que es posible que tenga que reducir el número de columnas de cardinalidad alta del conjunto de datos.
+> _**La cardinalidad baja genera un rendimiento más optimizado, por lo que es posible que tenga que reducir el número de columnas de cardinalidad alta del conjunto de datos.**_
 
 ## Reducción de la cardinalidad de las relaciones
 
 Las relaciones pueden tener una cardinalidad diferente. La cardinalidad es la dirección de la relación y cada relación del modelo se debe definir con un tipo de cardinalidad. Las opciones de cardinalidad en Power BI son las siguientes:
 
-* Varios a uno (*:1): esta relación es el tipo predeterminado más común. Significa que la columna de una tabla puede tener más de una instancia de un valor y que la otra tabla relacionada, a menudo conocida como tabla de búsqueda, solo tiene una instancia de un valor.
+* _**Varios a uno (*:1)**_: esta relación es el tipo predeterminado más común. Significa que la columna de una tabla puede tener más de una instancia de un valor y que la otra tabla relacionada, a menudo conocida como tabla de búsqueda, solo tiene una instancia de un valor.
 
-* Uno a uno (1:1): en este tipo de relación, la columna de una tabla solo tiene una instancia de un valor determinado y la otra tabla relacionada solo tiene una instancia de un valor determinado.
+* _**Uno a uno (1:1)**_: en este tipo de relación, la columna de una tabla solo tiene una instancia de un valor determinado y la otra tabla relacionada solo tiene una instancia de un valor determinado.
 
-* Uno a varios (1:*): en este tipo de relación, la columna de una tabla solo tiene una instancia de un valor determinado y la otra tabla relacionada puede tener más de una instancia de un valor.
+* _**Uno a varios (1:*)**_: en este tipo de relación, la columna de una tabla solo tiene una instancia de un valor determinado y la otra tabla relacionada puede tener más de una instancia de un valor.
 
-* Varios a varios (:): en los modelos compuestos, puede establecer una relación de varios a varios entre las tablas, lo que elimina los requisitos de valores únicos en las tablas. También quita las soluciones alternativas anteriores, como la incorporación de tablas nuevas solo para establecer relaciones.
+* _**Varios a varios (:)**_: en los modelos compuestos, puede establecer una relación de varios a varios entre las tablas, lo que elimina los requisitos de valores únicos en las tablas. También quita las soluciones alternativas anteriores, como la incorporación de tablas nuevas solo para establecer relaciones.
 
 Durante el desarrollo, creará y editará las relaciones en el modelo, de modo que, cuando cree relaciones en él, independientemente de la cardinalidad que haya elegido, debe asegurarse siempre de que las dos columnas que usa para participar en una relación compartan el mismo tipo de datos. El modelo no funcionará si intenta crear una relación entre dos columnas, donde una tiene un tipo de datos de texto y la otra un tipo de datos entero.
 
 ## Mejora del rendimiento mediante la reducción de los niveles de cardinalidad
-Power BI Desktop ofrece distintas técnicas que se pueden usar para reducir los datos que se cargan en los modelos de datos, como la de resumen. La reducción de los datos que se cargan en el modelo mejorará la cardinalidad de las relaciones del informe. Por esta razón, es importante que se esfuerce por minimizar los datos que se cargarán en los modelos. Esto es especialmente cierto para los modelos grandes o los modelos que prevé que crecerán de tamaño con el tiempo.
+Power BI Desktop ofrece distintas técnicas que se pueden usar para reducir los datos que se cargan en los modelos de datos, como la de resumen. _**La reducción de los datos que se cargan en el modelo mejorará la cardinalidad de las relaciones del informe**_. Por esta razón, es importante que se esfuerce por minimizar los datos que se cargarán en los modelos. Esto es especialmente cierto para los modelos grandes o los modelos que prevé que crecerán de tamaño con el tiempo.
 Posiblemente la técnica más eficaz para reducir el tamaño de un modelo sea usar una tabla de resumen del origen de datos. Mientras que una tabla de detalles puede contener todas las transacciones, una tabla de resumen contendrá un registro por día, semana o mes. Podría ser un promedio de todas las transacciones diarias, por ejemplo.
 Por tanto, se puede lograr una reducción de datos incluso más significativa mediante la agrupación por fecha a nivel de mes. Podría lograr una reducción posible del 99 % del tamaño del modelo; pero ya no se podrían crear informes en el nivel de día o de pedido individual. La decisión de resumir los datos de tipo de hechos siempre implicará una compensación con los detalles de los datos. Una desventaja es que podría perder la capacidad de profundizar en los datos porque el detalle ya no existe. Esta contrapartida se podría mitigar mediante el uso de un diseño de modelo mixto.
 En Power BI Desktop, un diseño de modo mixto genera un modelo compuesto. Básicamente, permite determinar el modo de almacenamiento de cada tabla. Por tanto, se puede establecer la propiedad Modo de almacenamiento de cada tabla en Importar o DirectQuery.
@@ -198,7 +199,7 @@ Una técnica eficaz para reducir el tamaño del modelo consiste en establecer la
 
 ![image](https://user-images.githubusercontent.com/11634026/183407901-54964237-c521-4c1e-beac-8e7e1f3e7f79.png)
 
-# Optimize DirectQuery Models
+# Optimización de modelos de DirectQuery con el almacenamiento de nivel de tabla
 
 DirectQuery es una manera de obtener datos en Power BI Desktop. El método DirectQuery implica la conexión directa a los datos en su repositorio de origen desde Power BI Desktop. Es una alternativa a la importación de datos en Power BI Desktop.
 
