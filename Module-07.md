@@ -259,6 +259,9 @@ Otra forma de usar la información sobre herramientas es para mostrar informaci�
 
 # Uso de interacciones básicas
 En Power BI Desktop, los informes son dinámicos. Al hacer una selección en un solo objeto visual del informe, otros objetos visuales podrían cambiar para reflejar esa selección. Del mismo modo, si hay jerarquías en los datos, puede moverse hacia arriba y hacia abajo en la jerarquía para ver los datos en diferentes niveles.
+
+## Visualización de interacciones
+
 Cuando existen varios objetos visuales en la misma página del informe, todos ellos interactúan entre sí. Por ese motivo, debe familiarizarse con estas interacciones para ver cómo cambia el informe.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410333-3e368971-60ce-4c69-accf-ca814ac60457.png)
@@ -271,26 +274,38 @@ En lo que respecta a las fechas, Power BI crea las jerarquías automáticamente.
 
 Cuando agrega otro campo al objeto visual, este se convierte en un recurso útil y puede usar los iconos de jerarquía para navegar por la jerarquía.
 
-En la imagen, el campo Ventas brutas se ha agregado al objeto visual y puede ver los datos en el nivel más alto (año). Después, si selecciona el botón Expandir todo un nivel en la jerarquía, la jerarquía se amplía un nivel (trimestre). Si volviera a seleccionar ese botón, el objeto visual se actualizaría para mostrar el siguiente nivel inferior en la jerarquía (mes), y así sucesivamente.
+En la imagen, el campo Ventas brutas se ha agregado al objeto visual y puede ver los datos en el nivel más alto (año). Después, si selecciona el botón _**Expandir todo un nivel en la jerarquía**_, la jerarquía se amplía un nivel (trimestre). Si volviera a seleccionar ese botón, el objeto visual se actualizaría para mostrar el siguiente nivel inferior en la jerarquía (mes), y así sucesivamente.
 
 ![image](https://user-images.githubusercontent.com/11634026/183972606-3c6161fe-b659-4abd-a591-bb8087be8b58.png)
 
-Otra opción de navegación es el botón Ir al siguiente nivel de la jerarquía. Después de seleccionar cualquiera de las opciones de jerarquía, seleccione el botón Resumir para retroceder a un nivel superior en la jerarquía.
+Otra opción de navegación es el botón _**Ir al siguiente nivel de la jerarquía**_. Después de seleccionar cualquiera de las opciones de jerarquía, seleccione el botón _**Resumir**_ para retroceder a un nivel superior en la jerarquía.
 
-# Edición de interacciones
+## Edición de interacciones
 Puede usar controles de interacción de los objetos visuales para personalizar el impacto de las visualizaciones en la página del informe, en otras palabras, para filtrarlas y resaltarlas.
-Por ejemplo, al seleccionar un elemento de un objeto visual, los otros objetos visuales se actualizan para mostrar los datos de ese elemento; pueden resaltar o filtrar los datos seleccionados. Puede evitar que esto suceda o cambiar una acción de resaltado a una acción de filtrado y viceversa. Por lo tanto, tiene la capacidad de determinar qué datos se muestran para una selección específica que ha realizado.
+Por ejemplo, al seleccionar un elemento de un objeto visual, los otros objetos visuales se actualizan para mostrar los datos de ese elemento; _**pueden resaltar o filtrar los datos seleccionados**_. Puede evitar que esto suceda o cambiar una acción de resaltado a una acción de filtrado y viceversa. Por lo tanto, tiene la capacidad de determinar qué datos se muestran para una selección específica que ha realizado.
 Para habilitar los controles de interacción de los objetos visuales, seleccione una visualización, vaya a la pestaña Formato de la cinta de opciones y seleccione Editar interacciones.
 
 ![image](https://user-images.githubusercontent.com/11634026/184092395-eafbb858-4230-47ab-858f-eb458c362dd2.png)
 
-El botón Editar interacciones se vuelve gris para mostrar que está habilitado, y los iconos Filtrar, Resaltar o Ninguno se agregan al resto de visualizaciones de la página del informe.
-El icono que se muestra en negrita es el que se está aplicando.
+El botón _**Editar interacciones**_ se vuelve gris para mostrar que está habilitado, y los iconos _**Filtrar, Resaltar o Ninguno**_ se agregan al resto de visualizaciones de la página del informe.
 
-# Obtención de detalles
-Puede usar la característica Obtener detalles  para crear una página en el informe que se centre en una entidad específica, como un producto, una categoría o una región. Después, puede acceder a esta página al obtener detalles de los objetos visuales relacionados que están en otras páginas del informe. La información que se muestra en la página de obtención de detalles será específica del elemento que seleccione en el objeto visual.
+Para cambiar la interacción de un objeto visual seleccionado, seleccione el icono de interacción requerido. Recuerde que la interacción aplicada se muestra en negrita.
 
-En este ejemplo, creará una página de obtención de detalles para la entidad Categoría del producto. Para empezar, cree una página en el informe y cambie su nombre a Página de detalles. En esa página, agregue un objeto visual para la entidad para la que quiere proporcionar la obtención de detalles (una tabla que muestra los datos de los campos Categoría, Subcategoría, País, Ventas brutas y Ventas netas).
+* La interacción seleccionada tiene un filtrado cruzado porque el icono _**Filtrar **_se muestra en negrita.
+
+* Puede cambiar la interacción al resaltado cruzado si selecciona el icono _**Resaltado**_.
+
+* Puede quitar todas las interacciones seleccionando el icono _**Ninguno**_.
+
+_**Tenga en cuenta que el número de interacciones entre los objetos visuales afectará al rendimiento del informe**_. 
+Para optimizar el rendimiento del informe, debe tener en cuenta las opciones de _**reducción de consultas**_ disponibles en Power BI Desktop. Tiene la opción de enviar menos consultas (lo que reducirá el consumo de ancho de banda de las consultas) si deshabilita el resaltado o el filtrado cruzados de forma predeterminada. 
+También puede deshabilitar algunas interacciones que dan lugar a una experiencia deficiente si las consultas resultantes tardan mucho tiempo en ejecutarse.
+
+## Obtención de detalles
+Puede usar la característica _**Obtener detalles**_  para crear una página en el informe que se centre en una entidad específica, como un producto, una categoría o una región. Después, puede acceder a esta página al obtener detalles de los objetos visuales relacionados que están en otras páginas del informe. La información que se muestra en la página de obtención de detalles será específica del elemento que seleccione en el objeto visual.
+
+En este ejemplo, creará una página de obtención de detalles para la entidad Categoría del producto. 
+Para empezar, cree una página en el informe y cambie su nombre a Página de detalles. En esa página, agregue un objeto visual para la entidad para la que quiere proporcionar la obtención de detalles (una tabla que muestra los datos de los campos Categoría, Subcategoría, País, Ventas brutas y Ventas netas).
 
 ![image](https://user-images.githubusercontent.com/11634026/184092865-72f7d5b3-bd9b-4f65-a7e5-2e508c82b1ba.png)
 
@@ -298,16 +313,17 @@ Después, desde la sección Valores del panel Visualizaciones, arrastre el campo
 
 ![image](https://user-images.githubusercontent.com/11634026/184092894-cd398caf-1511-442f-b197-94b479b923e9.png)
 
-Asegúrese de que la opción Mantener todos los filtros esté activada de modo que se apliquen los mismos filtros en la página Detalles al obtener detalles de un objeto visual.
+Asegúrese de que la opción _**Mantener todos los filtros**_ esté activada de modo que se apliquen los mismos filtros en la página Detalles al obtener detalles de un objeto visual.
 
 Power BI Desktop crea automáticamente un objeto visual de botón Atrás en la página. Este botón se crea con fines de navegación para que los usuarios del informe puedan volver a la página del informe en la que se encontraban.
 
 ![image](https://user-images.githubusercontent.com/11634026/184092958-765ec471-b016-40d3-973c-543302733a16.png)
 
 ## Obtención de detalles de varios informes
-La característica Obtención de detalles de varios informes permite pasar contextualmente de un informe a otro en la misma área de trabajo o aplicación del servicio Power BI. Esta característica permite conectar dos o más informes que tienen contenido relacionado. También puede pasar contexto de filtro junto con esa conexión entre informes.
+_**La característica Obtención de detalles de varios informes permite pasar contextualmente de un informe a otro en la misma área de trabajo o aplicación del servicio Power BI**_. Esta característica permite conectar dos o más informes que tienen contenido relacionado. 
+También puede pasar contexto de filtro junto con esa conexión entre informes.
 
-Para habilitar la característica Obtención de detalles de varios informes, primero debe validar los modelos de datos para los informes de origen y de destino. Aunque no es necesario que los esquemas de cada informe sean los mismos, ambos modelos de datos deben contener los campos que quiere pasar. Además, los nombres de los campos y los nombres de las tablas a las que pertenecen tienen que ser idénticos. Las cadenas deben coincidir, y distinguen mayúsculas de minúsculas. Si no son idénticas, debe actualizar el nombre del campo o de la tabla en el modelo subyacente.
+Para habilitar la característica Obtención de detalles de varios informes, primero debe validar los modelos de datos para los informes de origen y de destino. _**Aunque no es necesario que los esquemas de cada informe sean los mismos, ambos modelos de datos deben contener los campos que quiere pasar. Además, los nombres de los campos y los nombres de las tablas a las que pertenecen tienen que ser idénticos. Las cadenas deben coincidir, y distinguen mayúsculas de minúsculas. Si no son idénticas, debe actualizar el nombre del campo o de la tabla en el modelo subyacente.**_
 
 Una vez validados los modelos de datos, debe habilitar la característica Obtención de detalles de varios informes en Power BI Desktop. Vaya a Archivo > Opciones y configuración > Opciones, desplácese hacia abajo en las opciones de Archivo actual y seleccione Configuración de informes. En la sección Obtención de detalles de varios informes, active la casilla Permitir a los objetos visuales de este informe utilizar los destinos de obtención de detalles de otros informes y seleccione Aceptar.
 
@@ -317,9 +333,10 @@ Una vez configurada la página de destino, vaya a la sección Obtención de deta
 
 ![image](https://user-images.githubusercontent.com/11634026/184093639-f3e3ddc1-e7df-491d-b5f0-ac0844503e5c.png)
 
-Seleccione si quiere que la opción Mantener todos los filtros esté activada o desactivada para el objeto visual. Si no quiere que los filtros aplicados al objeto visual de origen se pasen al objeto visual de destino, desactive la opción.
+Seleccione si quiere que la opción Mantener todos los filtros esté activada o desactivada para el objeto visual. 
+Si no quiere que los filtros aplicados al objeto visual de origen se pasen al objeto visual de destino, desactive la opción.
 
-De manera similar a que cuando crea una página de obtención de detalles para un único informe, Power BI Desktop agrega automáticamente un botón Atrás a la página de obtención de detalles de destino. A pesar de ello, en este caso, debe eliminar el botón Atrás porque solo funciona para la navegación dentro de un informe.
+De manera similar a que cuando crea una página de obtención de detalles para un único informe, Power BI Desktop agrega automáticamente un botón Atrás a la página de obtención de detalles de destino. A pesar de ello, en este caso, _**debe eliminar el botón Atrás porque solo funciona para la navegación dentro de un informe.**_
 
 # Configuración del formato condicional
 El formato condicional en Power BI Desktop permite especificar colores de celda personalizados (incluidos degradados de color) basados en valores de campo. También puede usar el formato condicional para representar valores de celda con barras de datos, iconos de KPI o vínculos web activos.
