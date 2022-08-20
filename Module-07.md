@@ -83,7 +83,7 @@ Para presentar los datos, los gráficos circulares y los de anillos los dividen 
 
 ![image](https://user-images.githubusercontent.com/11634026/184102655-33a425c3-aeae-47cc-99e5-7477773779c9.png)
 
-_**Treemap **_es idóneo para visualizar lo siguiente:
+_**Treemap**_ es idóneo para visualizar lo siguiente:
 
 * _**Grandes cantidades de datos jerárquicos cuando un gráfico de barras no puede controlar de manera eficaz el gran número de valores**_.
 
