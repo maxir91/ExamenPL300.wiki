@@ -527,13 +527,21 @@ Para crear una versión del informe optimizada para dispositivos móviles, puede
 
 * Usar objetos visuales y segmentaciones que sean adecuados para su uso en pantallas pequeñas y dispositivos móviles.
 
-# Diseño de informes móviles
-Para diseñar una vista optimizada para dispositivos móviles de la página de un informe, primero abra la vista de diseño para móviles de esa página. En Power BI Desktop, abra una página específica del informe, seleccione la pestaña Vista y, luego, Diseño para móviles.
+Para publicar una versión del informe optimizada para dispositivos móviles, puede publicar el informe principal como hizo anteriormente. Las versiones web y móvil se publican al mismo tiempo.
 
-![image](https://user-images.githubusercontent.com/11634026/184100721-8b48f7be-193d-4883-a7ab-c002d8dcbc5c.png)
+## Diseño de informes móviles
+Para diseñar una vista optimizada para dispositivos móviles de la página de un informe, primero abra la vista de diseño para móviles de esa página. En Power BI Desktop, abra una página específica del informe, seleccione la pestaña Vista y, luego, Diseño para móviles.
+Esta selección hará que se muestre un lienzo desplazable en forma de teléfono y un panel Visualizaciones en el que se enumeran todos los objetos visuales que se encuentran en la página del informe original. Cada objeto visual aparece con su nombre, para facilitar su identificación, y un indicador de visibilidad que resulta útil cuando se trabaja con marcadores. El indicador de visibilidad de un objeto visual cambia en función del estado de visibilidad de dicho objeto en la vista actual del informe web.
+
+![image](https://user-images.githubusercontent.com/11634026/185740287-280d9737-3b14-4b3b-ab26-d14174d0f94d.png)
+
+Para agregar un objeto visual al lienzo del diseño para móviles, arrastre el objeto visual desde el panel Visualizaciones al lienzo del teléfono, o haga doble clic en el objeto visual en el panel Visualizaciones. Después, puede cambiar el tamaño y la posición del objeto visual igual que haría en una página de informe. Repita estos pasos para agregar otros objetos visuales al lienzo de diseño para dispositivos móviles.
+
+![image](https://user-images.githubusercontent.com/11634026/185740344-ae9e7d2c-ffb1-4880-b3a5-17c6caeee56d.png)
 
 ## Configuración de objetos visuales y segmentaciones para su uso en informes móviles
-De forma predeterminada, muchos objetos visuales de Power BI tienen un diseño dinámico, es decir, se adaptan dinámicamente para mostrar la mayor cantidad posible de datos e información, independientemente del tamaño de la pantalla. A medida que cambia el tamaño de un objeto visual, Power BI da prioridad a los datos y realiza pequeños cambios, como quitar el relleno o cambiar la posición de la leyenda, para que los datos permanezcan visibles. En lo que respecta a la configuración de objetos visuales para informes móviles, Power BI hace todo el trabajo. Aun así, si quiere desactivar este diseño dinámico, puede hacerlo en la sección General de la configuración del formato del objeto visual.
+De forma predeterminada, muchos objetos visuales de Power BI tienen un diseño dinámico, es decir, se adaptan dinámicamente para mostrar la mayor cantidad posible de datos e información, independientemente del tamaño de la pantalla. A medida que cambia el tamaño de un objeto visual, Power BI da prioridad a los datos y realiza pequeños cambios, como quitar el relleno o cambiar la posición de la leyenda, para que los datos permanezcan visibles. 
+En lo que respecta a la configuración de objetos visuales para informes móviles, Power BI hace todo el trabajo. Aun así, si quiere desactivar este diseño dinámico, puede hacerlo en la sección General de la configuración del formato del objeto visual.
 
 En cuanto a las segmentaciones, las cuales permiten filtrar en el lienzo los datos del informe, puede que quiera modificar algunos valores para optimizarlos para su uso en dispositivos móviles. Vuelva al modo de creación de informes normal para editar la configuración de la segmentación y, luego, considere los siguientes puntos:
 
