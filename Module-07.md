@@ -291,7 +291,7 @@ El botón _**Editar interacciones**_ se vuelve gris para mostrar que está habil
 
 Para cambiar la interacción de un objeto visual seleccionado, seleccione el icono de interacción requerido. Recuerde que la interacción aplicada se muestra en negrita.
 
-* La interacción seleccionada tiene un filtrado cruzado porque el icono _**Filtrar **_se muestra en negrita.
+* La interacción seleccionada tiene un filtrado cruzado porque el icono _**Filtrar **_ se muestra en negrita.
 
 * Puede cambiar la interacción al resaltado cruzado si selecciona el icono _**Resaltado**_.
 
