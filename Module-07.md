@@ -46,17 +46,17 @@ Los objetos visuales que se agregan al informe interactúan entre sí. Por ejemp
 Es probable que tenga varias jerarquías en los datos, así que debe tener en cuenta cómo afectan estas jerarquías a la manera en que se muestran los datos en los objetos visuales y a la experiencia de navegación de los usuarios del informe.
 
 # Elección de una visualización efectiva
-Power BI Desktop ofrece una serie de opciones de visualización integradas que están disponibles directamente desde el panel Visualizaciones. Al seleccionar los campos que quiere mostrar en una visualización, puede experimentar con todos los tipos de visualización diferentes para encontrar el que mejor se adapte a sus necesidades. Si no puede encontrar un objeto visual que satisfaga sus necesidades, puede descargar otros desde Microsoft AppSource, o bien importar objetos visuales personalizados propios.
+Power BI Desktop ofrece una serie de opciones de visualización integradas que están disponibles directamente desde el panel Visualizaciones. Al seleccionar los campos que quiere mostrar en una visualización, puede experimentar con todos los tipos de visualización diferentes para encontrar el que mejor se adapte a sus necesidades. Si no puede encontrar un objeto visual que satisfaga sus necesidades, puede descargar otros desde _**Microsoft AppSource**_, o bien importar objetos visuales personalizados propios.
 En función del tipo de datos de los campos seleccionados, puede que una o varias visualizaciones no sean adecuadas. Por ejemplo, los datos geográficos no se mostrarán correctamente como una visualización de gráfico de embudo o gráfico de líneas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410174-40b9cc3b-fd38-4673-86f9-0fa6fc10524d.png)
 
 ## Visualizaciones de tabla y matriz
-La tabla es una cuadrícula que contiene datos relacionados en una serie lógica de filas y columnas. La tabla admite dos dimensiones y también puede contener encabezados y una fila para los totales.
+La _**Tabla **_es una cuadrícula que contiene datos relacionados en una serie lógica de filas y columnas. La tabla admite dos dimensiones y también puede contener encabezados y una fila para los totales.
 
 ![image](https://user-images.githubusercontent.com/11634026/184102213-5a3ddae4-4d30-44b4-a0b6-51388c4d52d8.png)
 
-La visualización Matriz es similar a la de tabla, pero permite seleccionar uno o más elementos (filas, columnas, valores) en la matriz para resaltar otros objetos visuales en la página del informe.
+La visualización _**Matriz **_es similar a la de tabla, pero permite seleccionar uno o más elementos (filas, columnas, valores) en la matriz para resaltar otros objetos visuales en la página del informe.
 
 ![image](https://user-images.githubusercontent.com/11634026/184102246-40ae8586-f2cf-45f3-8dc6-f984cb5a498a.png)
 
@@ -66,26 +66,26 @@ Power BI Desktop tiene una variedad de visualizaciones de gráficos de barras y 
 ![image](https://user-images.githubusercontent.com/11634026/184102322-e1eece4f-d9ea-4ddf-acff-f122da99b0a0.png)
 
 ## Gráficos de líneas y de área
-Las visualizaciones de gráfico de líneas y gráfico de área son útiles para ayudarle a presentar tendencias a lo largo del tiempo. El gráfico de área básico se basa en el gráfico de líneas, y el área entre el eje y la línea está rellenada. La diferencia principal entre estos dos tipos de gráficos es que el gráfico de áreas resalta la magnitud del cambio en el tiempo.
+Las visualizaciones de gráfico de líneas y gráfico de área _**son útiles para ayudarle a presentar tendencias a lo largo del tiempo**_. El gráfico de área básico se basa en el gráfico de líneas, y el área entre el eje y la línea está rellenada. La diferencia principal entre estos dos tipos de gráficos es que el gráfico de áreas resalta la magnitud del cambio en el tiempo.
 
 ![image](https://user-images.githubusercontent.com/11634026/184102390-2704a526-d293-4ce5-8e69-6173dc0c7ef9.png)
 
 ## Gráfico circular, gráfico de anillos y Treemap
-Las visualizaciones de gráfico circular, gráfico de anillos y Treemap muestran la relación de las partes con el todo mediante la división de los datos en segmentos. Desde la perspectiva del análisis de datos, estos gráficos no son útiles porque la interpretación de los datos que presentan puede ser complicada. Pero estos gráficos se suelen usar por motivos estéticos debido a los segmentos multicolor que muestran. Son más adecuados para ilustrar porcentajes, como las cinco ventas principales por producto o país, o bien cualquier otra categoría disponible.
+Las visualizaciones de gráfico circular, gráfico de anillos y Treemap _**muestran la relación de las partes con el todo mediante la división de los datos en segmentos**_. Desde la perspectiva del análisis de datos, estos gráficos no son útiles porque la interpretación de los datos que presentan puede ser complicada. Pero estos gráficos se suelen usar por motivos estéticos debido a los segmentos multicolor que muestran. _**Son más adecuados para ilustrar porcentajes, como las cinco ventas principales por producto o país**_, o bien cualquier otra categoría disponible.
 
 El gráfico circular es un círculo sólido, mientras que el gráfico de anillos tiene un centro que está en blanco y deja espacio para una etiqueta o un icono.
 
 ![image](https://user-images.githubusercontent.com/11634026/184102572-d9f36269-b6cb-4aea-aa63-669ecc15dcfd.png)
 
-> Al usar gráficos circulares, gráficos de anillos y Treemap, intente evitar presentar demasiadas categorías, porque se generan segmentos finos (o rectángulos) que no proporcionan ningún valor añadido al usuario. Si tiene que presentar todas las categorías del conjunto de datos, es mejor usar otro tipo de objeto visual, como un gráfico de columnas.
+> _**Al usar gráficos circulares, gráficos de anillos y Treemap, intente evitar presentar demasiadas categorías, porque se generan segmentos finos (o rectángulos) que no proporcionan ningún valor añadido al usuario. Si tiene que presentar todas las categorías del conjunto de datos, es mejor usar otro tipo de objeto visual, como un gráfico de columnas.**_
 
-Para presentar los datos, los gráficos circulares y los de anillos los dividen en segmentos, mientras que la visualización Treemap muestra los datos como un conjunto de rectángulos anidados. Cada nivel de la jerarquía se representa mediante un rectángulo de color (rama) que contiene rectángulos más pequeños (hojas). El espacio dentro de cada rectángulo se asigna en función del valor que se mide. Los rectángulos se organizan por tamaño desde la esquina superior izquierda (el más grande) a la esquina inferior derecha (el más pequeño).
+Para presentar los datos, los gráficos circulares y los de anillos los dividen en segmentos, mientras que la visualización _**Treemap muestra los datos como un conjunto de rectángulos anidados**_. Cada nivel de la jerarquía se representa mediante un rectángulo de color (rama) que contiene rectángulos más pequeños (hojas). El espacio dentro de cada rectángulo se asigna en función del valor que se mide. _**Los rectángulos se organizan por tamaño desde la esquina superior izquierda (el más grande) a la esquina inferior derecha (el más pequeño).**_
 
 ![image](https://user-images.githubusercontent.com/11634026/184102655-33a425c3-aeae-47cc-99e5-7477773779c9.png)
 
-Treemap es idóneo para visualizar lo siguiente:
+_**Treemap **_es idóneo para visualizar lo siguiente:
 
-* Grandes cantidades de datos jerárquicos cuando un gráfico de barras no puede controlar de manera eficaz el gran número de valores.
+* _**Grandes cantidades de datos jerárquicos cuando un gráfico de barras no puede controlar de manera eficaz el gran número de valores**_.
 
 * Las proporciones entre las partes y el todo.
 
@@ -98,7 +98,7 @@ Treemap es idóneo para visualizar lo siguiente:
 ## Gráficos combinados
 La visualización de gráfico combinado es una combinación de un gráfico de columnas y un gráfico de líneas que puede tener uno o dos ejes Y. La combinación de los dos gráficos en uno permite:
 
-* Comparar varias medidas con distintos intervalos de valores.
+* _**Comparar varias medidas con distintos intervalos de valores**_.
 
 * Ilustrar la correlación entre dos medidas en un solo objeto visual.
 
@@ -109,7 +109,8 @@ La visualización de gráfico combinado es una combinación de un gráfico de co
 ![image](https://user-images.githubusercontent.com/11634026/184102861-6f919bb7-dd0c-47cd-97e0-b00694a8b4e8.png)
 
 ## Visualización de tarjeta
-La visualización de tarjeta muestra un solo valor: un único punto de datos. Este tipo de visualización es idóneo para mostrar estadísticas importantes de las que quiere realizar el seguimiento en el panel o informe de Power BI, como el valor total, las ventas del año actual o el cambio de año a año.
+La visualización de tarjeta _**muestra un solo valor**_: un único punto de datos. 
+Este tipo de visualización es idóneo para mostrar estadísticas importantes de las que quiere realizar el seguimiento en el panel o informe de Power BI, como el valor total, las ventas del año actual o el cambio de año a año.
 
 ![image](https://user-images.githubusercontent.com/11634026/184102920-d28f904b-b81d-415a-afee-317e184d13f0.png)
 
@@ -132,16 +133,16 @@ Los gráficos de embudo son opciones excelentes en los contextos siguientes:
 * Para mostrar cuellos de botella en un proceso lineal.
 
 ## Gráfico de medidor
-Un gráfico de medidor radial tiene un arco circular y muestra un único valor que mide el progreso hacia un objetivo o destino.
+Un gráfico de medidor radial tiene un arco circular y muestra un único valor que _**mide el progreso hacia un objetivo o destino**_.
 El valor al final del arco representa el valor máximo predeterminado, que siempre será el doble del valor real. Para crear un objeto visual realista, siempre debe especificar cada uno de los valores. Puede realizar esta tarea si coloca el campo correcto que contiene una cantidad en los campos Valor de destino, Valor mínimo y Valor máximo del panel Visualización.
 El sombreado del arco representa el progreso hacia ese destino. El valor dentro del arco representa el valor del progreso. Power BI distribuye todos los valores posibles de manera uniforme a lo largo del arco, desde el valor mínimo (en el extremo izquierdo) al máximo (en el extremo derecho).
 
 ![image](https://user-images.githubusercontent.com/11634026/184103212-c09f687b-8f08-4ccd-9c4a-d08c2da786a6.png)
 
-Los medidores radiales se pueden usar para mostrar el progreso que se realiza hacia un objetivo o destino, o bien pueden mostrar el estado de una única medida. Pero los medidores radiales ocupan mucho espacio en comparación con las conclusiones que proporcionan. Es más eficaz usar un par de medidores con un minigráfico para que los usuarios puedan ver la tendencia y saber qué hacer con ella.
+Los medidores radiales se pueden usar para mostrar el progreso que se realiza hacia un objetivo o destino, o bien pueden mostrar el estado de una única medida. Pero los medidores radiales _**ocupan mucho espacio en comparación con las conclusiones que proporcionan**_. Es más eficaz usar un par de medidores con un minigráfico para que los usuarios puedan ver la tendencia y saber qué hacer con ella.
 
 ## Visualización de cascada
-La visualización de cascada (también conocida como gráfico de puente) muestra un total acumulado a medida que se suman o restan valores, lo que resulta útil para mostrar una serie de cambios positivos y negativos. El gráfico se compone de columnas con codificación de colores, para que pueda identificar rápidamente los aumentos y las disminuciones. Las columnas de valores iniciales y finales suelen comenzar en el eje horizontal, mientras que los valores intermedios son columnas flotantes.
+La visualización de cascada (también conocida como gráfico de puente) muestra un total acumulado a medida que se suman o restan valores, lo que _**resulta útil para mostrar una serie de cambios positivos y negativos**_. El gráfico se compone de columnas con codificación de colores, para que pueda identificar rápidamente los aumentos y las disminuciones. Las columnas de valores iniciales y finales suelen comenzar en el eje horizontal, mientras que los valores intermedios son columnas flotantes.
 
 ![image](https://user-images.githubusercontent.com/11634026/184103339-6e22da39-1ce1-41da-a64d-03f3de806e15.png)
 
@@ -158,21 +159,21 @@ Los gráficos de cascada se pueden usar para:
 * Visualizar cuánto dinero ingresa y gasta cada mes, y el saldo de la cuenta.
 
 ## Gráfico de dispersión
-La visualización de gráfico de dispersión es efectiva cuando se compara un gran número de puntos de datos sin tener en cuenta el tiempo. El gráfico de dispersión tiene dos ejes de valores para mostrar: un conjunto de datos numéricos a lo largo de un eje horizontal y otro conjunto de valores numéricos a lo largo de un eje vertical. El gráfico muestra puntos en la intersección de un valor numérico X e Y, y combina estos valores en puntos de datos únicos. Estos puntos de datos pueden estar distribuidos de manera uniforme o desigual por el eje horizontal, en función de los datos. Puede establecer el número de puntos de datos, hasta un máximo de 10 000.
+_**La visualización de gráfico de dispersión es efectiva cuando se compara un gran número de puntos de datos sin tener en cuenta el tiempo**_. El gráfico de dispersión tiene dos ejes de valores para mostrar: un conjunto de datos numéricos a lo largo de un eje horizontal y otro conjunto de valores numéricos a lo largo de un eje vertical. El gráfico muestra puntos en la intersección de un valor numérico X e Y, y combina estos valores en puntos de datos únicos. Estos puntos de datos pueden estar distribuidos de manera uniforme o desigual por el eje horizontal, en función de los datos. Puede establecer el número de puntos de datos, hasta un _**máximo de 10 000**_.
 
 Es posible que quiera usar un gráfico de dispersión en lugar de uno de líneas, ya que le permite cambiar la escala del eje horizontal. Los gráficos de dispersión también permiten:
 
-* Mostrar relaciones entre dos valores numéricos.
+* _**Mostrar relaciones entre dos valores numéricos**_.
 
 * Trazar dos grupos de números como una serie de coordenadas x e y.
 
 * Convertir el eje horizontal en una escala logarítmica.
 
-* Mostrar los datos de hojas de cálculo que incluyen pares o conjuntos de valores agrupados.
+* _**Mostrar los datos de hojas de cálculo que incluyen pares o conjuntos de valores agrupados**_.
 
-* Mostrar patrones en grandes conjuntos de datos, por ejemplo, mediante la representación de tendencias lineales o no lineales, clústeres y valores atípicos.
+* _**Mostrar patrones en grandes conjuntos de datos, por ejemplo, mediante la representación de tendencias lineales o no lineales, clústeres y valores atípicos**_.
 
-* Comparar grandes número de puntos de datos sin tener en cuenta el tiempo. Cuanto más datos incluya en un gráfico de dispersión, mejores comparaciones podrá realizar.
+* _**Comparar grandes número de puntos de datos sin tener en cuenta el tiempo**_. Cuanto más datos incluya en un gráfico de dispersión, mejores comparaciones podrá realizar.
 
 ![image](https://user-images.githubusercontent.com/11634026/184103543-5f9a87c8-cfba-4f5b-bfa5-006f247a6aa8.png)
 
@@ -198,7 +199,7 @@ Las segmentaciones son idóneas para:
 
 * Crear informes más específicos mediante la colocación de segmentaciones junto a objetos visuales importantes.
 
-> El uso de una segmentación establecida en un formato desplegable aplazará las consultas que se envían al conjunto de datos y puede ayudar a mejorar el rendimiento.
+> _**El uso de una segmentación establecida en un formato desplegable aplazará las consultas que se envían al conjunto de datos y puede ayudar a mejorar el rendimiento.**_
 
 ## Visualización de Preguntas y respuestas
 La visualización Preguntas y respuestas permite formular preguntas en lenguaje natural y obtener respuestas en forma de un objeto visual. Esta capacidad de hacer preguntas es valiosa para los consumidores y para usted, el autor del informe. Este tipo de visualización puede ayudarle a crear objetos visuales en el informe y también se puede usar como una herramienta para que los consumidores obtengan respuestas con rapidez.
@@ -222,15 +223,15 @@ La visualización de Preguntas y respuestas consta de los cuatro componentes pri
 En Power BI Desktop, cada objeto visual se representa mediante un icono en el panel Visualizaciones. Entre los tipos de objetos visuales disponibles se incluyen gráficos, mapas, tarjetas, una tabla, una matriz y muchos más.
 
 # Importación de un objeto visual personalizado
-Además de las visualizaciones integradas en Power BI Desktop, cientos de desarrolladores han creado una gran variedad de objetos visuales entre los que puede elegir. Si tiene en mente un objeto visual concreto, es probable que lo encuentre en Marketplace. Si no lo puede encontrar, Power BI le permite crear uno propio.
-Los objetos visuales personalizados que están disponibles en Microsoft AppSource son creados por Microsoft y asociados de Microsoft. Algunos de estos objetos visuales personalizados están certificados y otros no. El estado certificado significa que el objeto visual cumple los requisitos de código del equipo de Microsoft Power BI; el código del objeto visual se prueba para comprobar que no accede a recursos o servicios externos, y que sigue instrucciones y patrones de codificación seguros. El proceso de certificación es opcional, lo que significa que un objeto visual sin certificar no necesariamente carece de seguridad.
+Además de las visualizaciones integradas en Power BI Desktop, cientos de desarrolladores han creado una gran variedad de objetos visuales entre los que puede elegir. Si tiene en mente un objeto visual concreto, es probable que lo encuentre en _**Marketplace**_. Si no lo puede encontrar, Power BI le permite crear uno propio.
+Los objetos visuales personalizados que están disponibles en _**Microsoft AppSource**_ son creados por Microsoft y asociados de Microsoft. Algunos de estos objetos visuales personalizados están certificados y otros no. El estado certificado significa que el objeto visual cumple los requisitos de código del equipo de Microsoft Power BI; el código del objeto visual se prueba para comprobar que no accede a recursos o servicios externos, y que sigue instrucciones y patrones de codificación seguros. El proceso de certificación es opcional, lo que significa que un objeto visual sin certificar no necesariamente carece de seguridad.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410252-f3f90e08-3bfc-417a-8d6e-97e81e8a469c.png)
 
 #Adición de un objeto visual de R o Python
 Si usa el lenguaje de programación R o Python, puede utilizarlos para visualizar los datos en Power BI Desktop. Power BI Desktop tiene una opción de visualización integrada para R y Python a la que puede acceder en el panel Visualizaciones y el proceso para crear estos objetos visuales es casi el mismo. También puede importar un objeto visual de R o Python personalizado desde Microsoft AppSource.
 
-> Si decide utilizar un objeto visual de R o Python, y quiere actualizar los datos en el servicio Power BI, tendrá que usar una puerta de enlace personal.
+> _**Si decide utilizar un objeto visual de R o Python, y quiere actualizar los datos en el servicio Power BI, tendrá que usar una puerta de enlace personal.**_
 
 ![image](https://user-images.githubusercontent.com/11634026/183410280-6e536d30-8c55-4bbd-9d11-bdeb3e9bc7fc.png)
 
@@ -248,12 +249,12 @@ En la sección Fondo puede establecer cualquier color o imagen como fondo para e
 
 En la sección Borde, puede establecer un borde alrededor del objeto visual para aislarlo de otros elementos del lienzo, lo que facilita la lectura y comprensión de los datos para el usuario. Puede cambiar el color del borde y el radio para que sean coherentes con la combinación de colores.
 
-# Información sobre herramientas
+## Información sobre herramientas
 El uso de la información sobre herramientas es una forma inteligente de proporcionar más información contextual y detalles a los puntos de datos de un objeto visual. Al agregar un objeto visual, la información sobre herramientas predeterminada muestra el valor y la categoría del punto de datos, pero puede personalizar esta información para que se adapte a sus necesidades. Por ejemplo, es posible que quiera proporcionar a los usuarios del informe información y contexto adicionales, o bien especificar más puntos de datos que quiera que los usuarios vean al mantener el mouse sobre el objeto visual.
 
 ![image](https://user-images.githubusercontent.com/11634026/184105512-b9f0415e-2883-423f-95bf-5a1aed0870b7.png)
 
-Otra forma de usar la información sobre herramientas es para mostrar información gráfica. (ToolTips)
+Otra forma de usar la información sobre herramientas es para mostrar información gráfica. (_**ToolTips**_)
 
 ![image](https://user-images.githubusercontent.com/11634026/184105638-32063f84-7a2e-43ab-8473-d474c12b31a6.png)
 
@@ -610,13 +611,14 @@ Acciones:
 ![image](https://user-images.githubusercontent.com/11634026/183410974-7311f7e5-44a4-400d-8e9e-fa2059ccd77c.png)
 
 # Uso de indicadores clave de rendimiento
-Los indicadores clave de rendimiento (KPI) son excelentes para ayudarle a realizar el seguimiento del progreso hacia un objetivo específico en el tiempo. Para usar un KPI, se necesitan tres datos:
+_**Los indicadores clave de rendimiento (KPI) son excelentes para ayudarle a realizar el seguimiento del progreso hacia un objetivo específico en el tiempo**_. 
+Para usar un KPI, se necesitan tres datos:
 
-* Una unidad de medida de la que se quiere realizar el seguimiento; por ejemplo, las ventas totales, el número de contrataciones de empleados, el número de préstamos o el de alumnos inscritos.
+* _**Una unidad de medida de la que se quiere realizar el seguimiento**_; por ejemplo, las ventas totales, el número de contrataciones de empleados, el número de préstamos o el de alumnos inscritos.
 
-* Un objetivo de la medida con el que se pueda comparar el progreso.
+* _**Un objetivo de la medida con el que se pueda comparar el progreso**_.
 
-* Una serie temporal; por ejemplo, diaria, mensual o anual.
+* _**Una serie temporal**_; por ejemplo, diaria, mensual o anual.
 
 ![image](https://user-images.githubusercontent.com/11634026/183411001-9d118e56-8a71-4934-894b-6340c50c4221.png)
 
