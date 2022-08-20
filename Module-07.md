@@ -486,12 +486,14 @@ Para ordenar un objeto visual, empiece por seleccionar el botón Más opciones�
 ![image](https://user-images.githubusercontent.com/11634026/184096502-b01d104d-943f-49eb-9a28-f5f782dff672.png)
 
 # Optimización del rendimiento de informes
-Una vez creado el informe, su rendimiento dependerá de la rapidez con la que se puedan cargar los datos en la página del informe. Se recomienda probar el informe en Power BI Report Server para ver cómo funciona desde la perspectiva del usuario.
+Una vez creado el informe, su rendimiento dependerá de la rapidez con la que se puedan cargar los datos en la página del informe. 
+Se recomienda probar el informe en Power BI Report Server para ver cómo funciona desde la perspectiva del usuario.
 
 ## Análisis del rendimiento
-Para investigar la causa de los problemas, el primer paso consiste en usar la herramienta Analizador de rendimiento de Power BI Desktop. El Analizador de rendimiento le permite conocer el rendimiento de cada uno de los elementos del informe, como los objetos visuales y las fórmulas DAX. Para ello, el Analizador de rendimiento proporciona registros que miden (en tiempo de duración) cómo funciona cada uno de los elementos del informe cuando los usuarios interactúan con ellos. Al examinar las duraciones de los registros, puede identificar qué elementos del informe consumen más o menos recursos. Puede descubrir dónde están los cuellos de botella, lo que ofrece un buen punto de partida para realizar cambios.
+Para investigar la causa de los problemas, el primer paso consiste en usar la herramienta _**Analizador de rendimiento**_ de Power BI Desktop. 
+El Analizador de rendimiento le permite conocer el rendimiento de cada uno de los elementos del informe, como los objetos visuales y las fórmulas DAX. Para ello, el Analizador de rendimiento proporciona registros que miden (en tiempo de duración) cómo funciona cada uno de los elementos del informe cuando los usuarios interactúan con ellos. Al examinar las duraciones de los registros, puede identificar qué elementos del informe consumen más o menos recursos. Puede descubrir dónde están los cuellos de botella, lo que ofrece un buen punto de partida para realizar cambios.
 
-> Antes de ejecutar el Analizador de rendimiento, asegúrese de borrar la caché de objetos visuales y la caché del motor de datos; de lo contrario, los resultados no serán precisos. Además, debe configurar el informe para que se abra en una página en blanco.
+> _**Antes de ejecutar el Analizador de rendimiento, asegúrese de borrar la caché de objetos visuales y la caché del motor de datos; de lo contrario, los resultados no serán precisos. Además, debe configurar el informe para que se abra en una página en blanco.**_
 
 Después de borrar las cachés y abrir el informe en una página en blanco, para ejecutar el Analizador de rendimiento, vaya a la pestaña Vista, seleccione Analizador de rendimiento y haga clic en Iniciar grabación.
 
@@ -502,6 +504,7 @@ Interactúe con el informe como lo haría un usuario y, después, detenga la gra
 ![image](https://user-images.githubusercontent.com/11634026/184099450-7c03cc25-9c6b-43cc-b47e-2f110ce7e07a.png)
 
 ## Mejora del rendimiento
+Los resultados del análisis identificarán áreas de mejora y resaltarán los elementos que necesita optimizar.
 Un motivo habitual de que haya un rendimiento deficiente es la presencia de demasiados objetos visuales en la misma página. 
 
 Si identifica los objetos visuales como el cuello de botella que ha provocado un rendimiento deficiente, tome estas medidas para optimizar el informe:
@@ -509,6 +512,10 @@ Si identifica los objetos visuales como el cuello de botella que ha provocado un
 * Reduzca el número de objetos visuales en la página del informe, ya que menos objetos visuales equivale a un mejor rendimiento. Si un objeto visual no es necesario y no agrega valor al usuario, debería quitarlo. En lugar de usar varios objetos visuales en la página, tenga en cuenta otras formas de proporcionar detalles adicionales, como páginas de obtención de detalles e información sobre herramientas de la página del informe.
 
 * Reduzca el número de campos de cada uno de los objetos visuales. El límite superior de los objetos visuales es de 100 campos, por lo que un objeto visual con más de 100 campos se cargará con lentitud (y tendrá un aspecto recargado y confuso). Identifique los campos que no son necesarios para el objeto visual y quítelos.
+
+Si descubre que los objetos visuales no son la causa del problema de rendimiento, examine detenidamente los resultados de la consulta DAX que se muestran en el panel Analizador de rendimiento y analícelos en profundidad. Por ejemplo, puede que necesite examinar otros elementos del modelo de datos, como las relaciones y las columnas.
+
+Si ha realizado cambios necesarios para optimizar el rendimiento del informe y ha determinado que el informe funciona bien, pero algunos usuarios siguen experimentando un rendimiento deficiente, el rendimiento podría verse afectado por otros factores. Entre ellos se incluyen el ancho de banda, el servidor, el firewall y otros factores externos que no se pueden controlar.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410864-d8087669-b876-4f79-ae0b-20b145fe405f.png)
 
