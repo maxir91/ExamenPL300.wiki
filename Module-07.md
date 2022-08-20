@@ -406,7 +406,7 @@ Para establecer el orden de tabulación, seleccione la pestaña Vista de la cint
 ![image](https://user-images.githubusercontent.com/11634026/183410665-b769360c-6a7d-4f31-b1fb-d7e99698d873.png)
 
 # Aplicación de criterios de segmentación, filtrado y ordenación
-Power BI Desktop proporciona tres herramientas que se pueden usar para editar y configurar las interacciones entre las visualizaciones que se agregan a un informe: segmentaciones, filtros y ordenación.
+Power BI Desktop proporciona tres herramientas que se pueden usar para editar y configurar las interacciones entre las visualizaciones que se agregan a un informe: _**segmentaciones, filtros y ordenación**_.
 El proceso de filtrado le permite quitar todos los datos que no necesita para poder centrarse en los que sí necesita. Puede aplicar el filtrado directamente mediante el panel Filtros, o bien agregando y usando una segmentación. Las segmentaciones y los filtros son similares, ya que ambos permiten filtrar los datos innecesarios. Experimente con ambas opciones para ver cuál es el mecanismo más adecuado para su informe. Puede usar una de las dos opciones o una combinación de ambas.
 Al contrario que el filtrado, el proceso de ordenación permite resaltar la información importante sin quitar ninguno de los datos.
 
@@ -430,18 +430,18 @@ Al agregar una segmentación de datos, puede cambiarla para rellenar una lista d
 
 Puede agregar todas las segmentaciones que quiera a una página de informe. Si usa un tipo de lista de segmentación, puede configurar los controles de selección. Seleccione la segmentación y, en el panel Formato, expanda la sección Controles de selección para ver las opciones siguientes:
 
-* Selección única: esta opción está desactivada de forma predeterminada. Garantiza que solo se puede seleccionar un elemento cada vez.
+* _**Selección única**_: esta opción está desactivada de forma predeterminada. Garantiza que solo se puede seleccionar un elemento cada vez.
 
-* Selección múltiple con Control: de forma predeterminada, esta opción está activada. Permite seleccionar varios elementos presionando la tecla CTRL.
+* _**Selección múltiple con Control**_: de forma predeterminada, esta opción está activada. Permite seleccionar varios elementos presionando la tecla CTRL.
 
-* Mostrar opción "Seleccionar todo": esta opción está desactivada de forma predeterminada. Si activa esta opción, se agregará una casilla Seleccionar todo a la segmentación. Es posible que quiera agregar esta opción para poder seleccionar o anular la selección de todos los elementos de la lista rápidamente. Al activar esta opción Seleccionar todo, si selecciona un elemento, se anula su selección, lo que permite un tipo de filtro is-not.
+* _**Mostrar opción "Seleccionar todo"**_: esta opción está desactivada de forma predeterminada. Si activa esta opción, se agregará una casilla Seleccionar todo a la segmentación. Es posible que quiera agregar esta opción para poder seleccionar o anular la selección de todos los elementos de la lista rápidamente. Al activar esta opción Seleccionar todo, si selecciona un elemento, se anula su selección, lo que permite un tipo de filtro is-not.
 
 Aunque las segmentaciones son útiles, si quiere filtrar los datos de forma básica, no necesita agregar segmentaciones a su informe. Power BI Desktop tiene un panel Filtros desde el que puede controlar las operaciones básicas de segmentación. Por lo tanto, en función de sus requisitos, puede ahorrar tiempo y esfuerzo si evita el uso de las segmentaciones y usa el panel Filtros. Al usar este panel, puede reducir el número total de objetos visuales de un informe, lo que mejorará su rendimiento.
 
 ![image](https://user-images.githubusercontent.com/11634026/184095520-0db93218-87cf-4c97-8f1f-d942a680a340.png)
 
 ## Personalización de filtros
-Desde la perspectiva del usuario del informe, el panel Filtros contiene los filtros que ha agregado al informe como diseñador del informe. Los filtros permiten a los usuarios interactuar con los objetos visuales a nivel de informe, página y objeto visual.
+Desde la perspectiva del usuario del informe, el panel Filtros contiene los filtros que ha agregado al informe como diseñador del informe. Los filtros permiten a los usuarios interactuar con los objetos visuales a _**nivel de informe, página y objeto visual**_.
 
 Como diseñador del informe, puede personalizar el panel Filtros en Power BI Desktop de la siguiente manera:
 
@@ -461,31 +461,29 @@ Como diseñador del informe, puede personalizar el panel Filtros en Power BI Des
 
 Puede expandir y contraer el panel Filtros, de modo que puede ocultarlo cuando no lo necesite. Al expandir el panel Filtros, en función del elemento del informe que haya seleccionado, verá las siguientes secciones:
 
-* Filtros de este objeto visual: filtros que se aplican únicamente al elemento visual seleccionado. Esta sección solo se muestra si tiene un objeto visual seleccionado.
+* _**Filtros de este objeto visual**_: filtros que se aplican únicamente al elemento visual seleccionado. Esta sección solo se muestra si tiene un objeto visual seleccionado.
 
-* Filtros de esta página: filtros que se aplican a toda la página que está abierta actualmente.
+* _**Filtros de esta página**_: filtros que se aplican a toda la página que está abierta actualmente.
 
-* Filtros de todas las páginas: filtros que se aplican a todas las páginas del informe.
+* _**Filtros de todas las páginas**_: filtros que se aplican a todas las páginas del informe.
 
-* Obtención de detalles: filtros que se aplican a una sola entidad en un informe.
+* _**Obtención de detalles**_: filtros que se aplican a una sola entidad en un informe.
 
 ![image](https://user-images.githubusercontent.com/11634026/184096158-997750e2-b3f2-43de-93a0-b642911a5e6e.png)
 
-# Ordenación de datos
+## Ordenación de datos
 Puede ordenar los datos que se muestran en los objetos visuales para que se muestren según sus especificaciones.
 La ordenación ayuda a mostrar los datos más importantes de la forma más lógica, como en orden alfabético o numérico.
 
 Para ordenar un objeto visual, empiece por seleccionar el botón Más opciones… en la esquina superior derecha de ese objeto visual, donde encontrará tres opciones de ordenación:
 
-* Orden descendente: ordena el objeto visual por la columna seleccionada de mayor a menor valor.
+* _**Orden descendente**_: ordena el objeto visual por la columna seleccionada de mayor a menor valor.
 
-* Orden ascendente: ordena el objeto visual por la columna seleccionada de menor a mayor valor.
+* _**Orden ascendente**_: ordena el objeto visual por la columna seleccionada de menor a mayor valor.
 
-* Ordenar por: ordena los datos por una columna específica. Mantenga el puntero sobre esta opción para mostrar la lista de columnas entre las que puede seleccionar.
+* _**Ordenar por**_: ordena los datos por una columna específica. Mantenga el puntero sobre esta opción para mostrar la lista de columnas entre las que puede seleccionar.
 
 ![image](https://user-images.githubusercontent.com/11634026/184096502-b01d104d-943f-49eb-9a28-f5f782dff672.png)
-
-![image](https://user-images.githubusercontent.com/11634026/183410746-c5de0470-32b0-4e6f-9015-a8219ace86a4.png)
 
 # Optimización del rendimiento de informes
 Una vez creado el informe, su rendimiento dependerá de la rapidez con la que se puedan cargar los datos en la página del informe. Se recomienda probar el informe en Power BI Report Server para ver cómo funciona desde la perspectiva del usuario.
