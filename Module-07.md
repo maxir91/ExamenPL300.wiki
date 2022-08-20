@@ -402,10 +402,6 @@ Para establecer el orden de tabulación, seleccione la pestaña Vista de la cint
 
 ![image](https://user-images.githubusercontent.com/11634026/183410598-8fa10418-9c4c-49fa-aefc-001b2e356281.png)
 
-# Enhance the Report
-
-![image](https://user-images.githubusercontent.com/11634026/183410665-b769360c-6a7d-4f31-b1fb-d7e99698d873.png)
-
 # Aplicación de criterios de segmentación, filtrado y ordenación
 Power BI Desktop proporciona tres herramientas que se pueden usar para editar y configurar las interacciones entre las visualizaciones que se agregan a un informe: _**segmentaciones, filtros y ordenación**_.
 El proceso de filtrado le permite quitar todos los datos que no necesita para poder centrarse en los que sí necesita. Puede aplicar el filtrado directamente mediante el panel Filtros, o bien agregando y usando una segmentación. Las segmentaciones y los filtros son similares, ya que ambos permiten filtrar los datos innecesarios. Experimente con ambas opciones para ver cuál es el mecanismo más adecuado para su informe. Puede usar una de las dos opciones o una combinación de ambas.
