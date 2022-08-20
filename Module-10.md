@@ -227,7 +227,18 @@ _**El objeto visual Influenciadores clave permite comprender los factores que af
 # Uso del objeto visual Esquema jerárquico para desglosar una medida
 El objeto visual Esquema jerárquico agrega automáticamente los datos y le permite profundizar en las dimensiones para poder verlos en varias dimensiones. Como Esquema jerárquico es un objeto visual de inteligencia artificial, puede usarlo para tareas de exploración improvisada y análisis de causa raíz.
 
-> El funcionamiento de las divisiones de IA consiste en considerar todos los campos disponibles y determinar en cuál de ellos profundizar para obtener el valor más alto o más bajo de la medida que se analiza. Puede usar los resultados de estas divisiones para averiguar en qué parte de los datos debe buscar a continuación.
+Agregue el objeto visual Esquema jerárquico al informe; para ello, seleccione el icono Esquema jerárquico en el panel Visualización. Después, en el campo Analizar, agregue la medida o el agregado que quiera analizar. En el apartado del campo Explicar por, agregue las dimensiones que quiera explorar en profundidad. En este caso, quiere analizar el campo Ventas y explorar en profundidad varias dimensiones, como País, Ciudad y Producto, como se muestra en la imagen siguiente.
+
+![image](https://user-images.githubusercontent.com/11634026/185762803-a8ef36a5-4727-4ed6-9e51-fd51afaeca2a.png)
+
+El objeto visual se actualiza según los campos agregados y muestra el resultado del resumen de análisis. En este caso, el valor de las ventas es de 13 499 680,00 USD. Puede seleccionar el signo (+), que presentará las opciones de exploración en profundidad que ha agregado. Puede seleccionar cualquiera de los campos de la lista desplegable para explorar en profundidad los datos y ver cómo ha contribuido al resultado global.
+
+En la parte superior de la lista de dimensiones que ha agregado, hay dos opciones adicionales marcadas con iconos de bombilla. Estas opciones se conocen como Divisiones de IA, y encontrarán los valores altos y bajos de los datos de forma automática.
+
+![image](https://user-images.githubusercontent.com/11634026/185762811-8bd01ed0-57c0-4053-bb56-af85c4715f8b.png)
+
+> _**El funcionamiento de las divisiones de IA consiste en considerar todos los campos disponibles y determinar en cuál de ellos profundizar para obtener el valor más alto o más bajo de la medida que se analiza. Puede usar los resultados de estas divisiones para averiguar en qué parte de los datos debe buscar a continuación.**_
+
 En la imagen siguiente se muestra el resultado de seleccionar la división de IA Valor alto.
 
 ![image](https://user-images.githubusercontent.com/11634026/183417492-095f72fc-fbe9-4a81-9a38-eb2461c6330e.png)
