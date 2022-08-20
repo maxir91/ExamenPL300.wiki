@@ -175,10 +175,6 @@ El nuevo campo de clúster se agrega al cubo del campo Leyenda del gráfico de d
 
 ![image](https://user-images.githubusercontent.com/11634026/183417193-2761b60e-e263-490a-ae4b-6c6dc011627e.png)
 
-# Data Insights through AI Visuals
-
-![image](https://user-images.githubusercontent.com/11634026/183417349-c7dab165-1ea4-4840-badf-b5e4f762d271.png)
-
 # Uso del objeto visual Preguntas y respuestas
 La característica Preguntas y respuestas de Power BI permite explorar los datos con las propias palabras de los usuarios, dado que admite la formulación de preguntas en lenguaje natural y, después, ofrece respuesta a esas preguntas.
 Power BI registra todas las preguntas que se le formulan, y se puede usar esta información para configurar la característica Preguntas y respuestas para que sea más eficaz. Si la característica Preguntas y respuestas responde a muchas preguntas, habrá menos usuarios que se dirijan a usted en busca de esas respuestas.
