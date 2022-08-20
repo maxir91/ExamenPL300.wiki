@@ -56,7 +56,7 @@ La _**Tabla**_ es una cuadrícula que contiene datos relacionados en una serie l
 
 ![image](https://user-images.githubusercontent.com/11634026/184102213-5a3ddae4-4d30-44b4-a0b6-51388c4d52d8.png)
 
-La visualización _**Matriz **_es similar a la de tabla, pero permite seleccionar uno o más elementos (filas, columnas, valores) en la matriz para resaltar otros objetos visuales en la página del informe.
+La visualización _**Matriz**_ es similar a la de tabla, pero permite seleccionar uno o más elementos (filas, columnas, valores) en la matriz para resaltar otros objetos visuales en la página del informe.
 
 ![image](https://user-images.githubusercontent.com/11634026/184102246-40ae8586-f2cf-45f3-8dc6-f984cb5a498a.png)
 
