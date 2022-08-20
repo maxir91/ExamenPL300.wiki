@@ -1,18 +1,22 @@
-# Advanced Analytics
-
-![image](https://user-images.githubusercontent.com/11634026/183416768-4a76f5f8-5350-48fd-b2da-6bf85dd30121.png)
-
 # Exploración del resumen estadístico
+A menudo, los datos se entrelazan con estadísticas, puesto que son una forma de explorarlos. Las estadísticas muestran la distribución de los datos y ayudan a identificar conclusiones importantes y tendencias clave, así como a determinar si existen valores atípicos.
 
 ## Funciones estadísticas
 Power BI Desktop tiene varias funciones DAX que puede usar para obtener estadísticas rápidas basadas en los datos.
 
 ![image](https://user-images.githubusercontent.com/11634026/183416829-9f0e1ee2-b453-43bc-8286-e72fdd53fd5c.png)
 
-> Pero para evitar problemas de rendimiento, es mejor crear manualmente las medidas estadísticas mediante funciones DAX para calcular el promedio, la suma, el valor mínimo o máximo, etc. 
+> _**Pero para evitar problemas de rendimiento, es mejor crear manualmente las medidas estadísticas mediante funciones DAX para calcular el promedio, la suma, el valor mínimo o máximo, etc. **_
 
 > Average Qty =
 > AVERAGE ( Sales[Order Qty] )
+
+## Histograma
+Los histogramas y las curvas de campana son la manera más común de mostrar estadísticas sobre los conjuntos de datos. En términos de Power BI, puede representar un histograma con uno de los objetos visuales de gráfico de barras o de columnas, y representar una curva de campana con un gráfico de áreas, como se muestra en la imagen siguiente. También puede usar el objeto visual Preguntas y respuestas para formular una pregunta directa sobre los elementos superiores o inferiores de una lista.
+
+![image](https://user-images.githubusercontent.com/11634026/185762944-76d5605a-714b-4942-9982-60188f621210.png)
+
+_**En Power BI, un gráfico de barras o de columnas típico relaciona dos puntos de datos: una medida y una dimensión. Un histograma se diferencia ligeramente de un gráfico de barras estándar en que solo visualiza un único punto de datos.**_
 
 ## Análisis N principales
 La función TOPN de DAX devuelve las N filas principales de una tabla especificada. El análisis N principales es una excelente manera de presentar los datos que pueden ser importantes, como los 10 productos más vendidos, los 10 equipos de mejor rendimiento de una organización o los 10 mejores clientes.
@@ -35,8 +39,8 @@ Superior N es una opción de filtrado que está disponible en el panel Filtros.
 
 También puede calcular los 10 productos más vendidos en DAX mediante la función TOPN. Esta opción puede resultar útil si quiere presentar los 10 principales en un contexto diferente, como la cantidad de los 10 productos más vendidos que han contribuido al total de ventas.
 
-Top 10 Products =
-SUMX ( TOPN ( 10, Product, Product[Total Sales]), [Total Sales] )
+> Top 10 Products =
+> SUMX ( TOPN ( 10, Product, Product[Total Sales]), [Total Sales] )
 
 En la imagen siguiente se muestra una comparación de los 10 productos principales con respecto a las ventas totales.
 
@@ -44,9 +48,10 @@ En la imagen siguiente se muestra una comparación de los 10 productos principal
 
 # Identificación de valores atípicos con objetos visuales de Power BI
 Un valor atípico es un tipo de anomalía en los datos, algo que no esperaba o que le ha sorprendido, según promedios o resultados históricos. Querrá identificar los valores atípicos para aislar los puntos de datos que difieran significativamente de otros y, luego, adoptar medidas para investigar el motivo de las diferencias.
+El proceso de identificación de valores atípicos implica segmentar los datos en dos grupos: uno son los datos del valor atípico y el otro no.
 
 ## Uso de un objeto visual para identificar valores atípicos
-El mejor objeto visual que puede usar para identificar valores atípicos es el gráfico de dispersión, el cual muestra la relación entre dos valores numéricos. Los gráficos de dispersión muestran patrones en grandes conjuntos de datos y, por tanto, resultan idóneos para mostrar valores atípicos.
+> _**El mejor objeto visual que puede usar para identificar valores atípicos es el gráfico de dispersión, el cual muestra la relación entre dos valores numéricos. Los gráficos de dispersión muestran patrones en grandes conjuntos de datos y, por tanto, resultan idóneos para mostrar valores atípicos.**_
 
 ![image](https://user-images.githubusercontent.com/11634026/183416880-39435b37-297b-4696-931e-02b1a2fc080a.png)
 
@@ -55,29 +60,36 @@ Ahora que puede identificar los valores atípicos en los datos, puede investigar
 ## Uso de DAX para identificar valores atípicos
 Puede usar DAX para crear una medida que identifique los valores atípicos de los datos.
 
-Outliers =
-CALCULATE 
-([Order Qty],
- FILTER (
-          VALUES ( Product[Product Name] ),
-          COUNTROWS ( FILTER ( Sales, [Order Qty] >= [Min Qty] ) ) > 0
-        )
-)
+> Outliers =
+> CALCULATE 
+> ([Order Qty],
+>  FILTER (
+>           VALUES ( Product[Product Name] ),
+>           COUNTROWS ( FILTER ( Sales, [Order Qty] >= [Min Qty] ) ) > 0
+>         )
+> )
+
+Una vez que ha creado una medida de valores atípicos, puede agrupar los productos en categorías mediante la característica de agrupación.
+Después, debe agregar un objeto visual de gráfico de dispersión (puesto que es la mejor opción de visualización para mostrar valores atípicos). 
+Cuando haya agregado el gráfico de dispersión, lo rellenará con los campos asociados a la fórmula DAX y la medida de valores atípicos.
+En el gráfico de dispersión, podrá identificar los valores atípicos en los datos. Después, puede investigar las causas de su existencia y tomar medidas correctivas.
+
+![image](https://user-images.githubusercontent.com/11634026/185763080-5b0bd36b-7044-44fa-aaa9-8e62e0c9d5d2.png)
 
 # Realización de análisis de series temporales
-El análisis de series temporales implica el análisis de una serie de datos en orden temporal, la identificación de información y tendencias significativas, y la realización de predicciones. El resultado del análisis de series temporales son los mejores datos que se pueden usar en actividades de previsión.
+_**El análisis de series temporales implica el análisis de una serie de datos en orden temporal, la identificación de información y tendencias significativas, y la realización de predicciones. El resultado del análisis de series temporales son los mejores datos que se pueden usar en actividades de previsión.**_
 A menudo, el análisis de series temporales implica el uso de objetos visuales como gráficos de Gantt, la planeación de proyectos y conjuntos de datos de movimiento de acciones. En Power BI, puede usar objetos visuales para ver el progreso de los datos en el tiempo, lo que a su vez permite realizar observaciones, como si se ha producido algún evento importante que haya interrumpido los datos.
 
-Para realizar un análisis de serie temporal en Power BI, debe usar un tipo de visualización adecuado para mostrar tendencias y cambios en el tiempo, como los gráficos de líneas, de área o de dispersión. También puede importar un objeto visual personalizado de serie temporal en Power BI Desktop desde Microsoft AppSource. En el ejemplo siguiente se usa un gráfico de dispersión estándar.
+Para realizar un análisis de serie temporal en Power BI, debe usar un tipo de visualización adecuado para mostrar tendencias y cambios en el tiempo, como los gráficos de líneas, de área o de dispersión. _**También puede importar un objeto visual personalizado de serie temporal en Power BI Desktop desde Microsoft AppSource**_. En el ejemplo siguiente se usa un gráfico de dispersión estándar.
 
-Además del intervalo de objetos visuales personalizados de serie temporal, Microsoft AppSource tiene un objeto visual personalizado de animación denominado Eje de reproducción que funciona como una segmentación dinámica y es una manera atractiva de mostrar tendencias y patrones temporales en los datos, sin interacción del usuario.
+Además del intervalo de objetos visuales personalizados de serie temporal, _**Microsoft AppSource tiene un objeto visual personalizado de animación denominado Eje de reproducción que funciona como una segmentación dinámica y es una manera atractiva de mostrar tendencias y patrones temporales en los datos, sin interacción del usuario.**_
 
 ![image](https://user-images.githubusercontent.com/11634026/183416908-84927d1f-2b6c-4649-b913-e142f3b4c29b.png)
 
 # Uso de la característica Analizar
 La característica Analizar proporciona análisis adicionales generados por Power BI para un punto de datos seleccionado. Es posible que quiera usar esta característica para determinar si Power BI ha encontrado algo que no había visto antes, o bien para que Power BI le proporcione otras conclusiones de los datos. Esta característica es especialmente útil para analizar por qué la distribución de datos tiene el aspecto que tiene.
 
-> Esta característica no funciona si tiene filtros no numéricos aplicados al objeto visual o si tiene filtros de medida aplicados.
+> _**Esta característica no funciona si tiene filtros no numéricos aplicados al objeto visual o si tiene filtros de medida aplicados.**_
 
 En lugar de explorar los datos manualmente, puede usar la característica Analizar para obtener análisis descriptivos, rápidos y automatizados de los datos.
 
@@ -87,15 +99,17 @@ En el ejemplo, se selecciona la opción Explicación del aumento y se muestra un
 
 ![image](https://user-images.githubusercontent.com/11634026/184316161-7db56a8e-cdd2-4af5-b801-3f250dd2b814.png)
 
-## Uso de objetos visuales personalizados de análisis avanzado
-Además de las visualizaciones integradas que se ven en Power BI Desktop, Microsoft AppSource ofrece una amplia biblioteca de objetos visuales personalizados que se pueden importar a Power BI Desktop.
+# Uso de objetos visuales personalizados de análisis avanzado
+Además de las visualizaciones integradas que se ven en Power BI Desktop, _**Microsoft AppSource**_ ofrece una amplia biblioteca de objetos visuales personalizados que se pueden importar a Power BI Desktop.
+
+> _**Algunas organizaciones prefieren no usar objetos visuales personalizados o solo permiten algunos concretos, por motivos de seguridad u otras razones.**_
 
 ![image](https://user-images.githubusercontent.com/11634026/183416986-0ddea08b-78f3-4115-adcd-93c8f4a2abc0.png)
 
 # Revisión de Conclusiones rápidas
 La característica Conclusiones rápidas de Power BI usa algoritmos de aprendizaje automático para analizar todo el conjunto de datos y generar conclusiones (resultados) de forma rápida.
 
-> Esta característica solo está disponible en el servicio web de Power BI. Además, no funciona con DirectQuery; solo con los datos importados a Power BI.
+> _**Esta característica solo está disponible en el servicio web de Power BI. Además, no funciona con DirectQuery; solo con los datos importados a Power BI.**_
 
 ## Obtención de conclusiones rápidas sobre el conjunto de datos
 Para obtener conclusiones rápidas sobre el conjunto de datos, abra el servicio web de Power BI y seleccione la pestaña Contenido
@@ -108,9 +122,9 @@ Para obtener conclusiones rápidas sobre el conjunto de datos, abra el servicio 
 Si ve una tarjeta de conclusiones especialmente interesante, puede agregarla al panel. En la página Conclusiones rápidas, mantenga el puntero sobre la tarjeta y, después, seleccione el icono de anclaje.
 
 # Agrupación y discretización de datos para el análisis
-Al crear objetos visuales, Power BI Desktop agrega los datos a grupos, en función de los valores que encuentra en los datos subyacentes. Puede refinar la presentación de esos grupos predeterminados. También puede crear grupos si agrupa dos o más puntos de datos en un objeto visual o si coloca valores en grupos del mismo tamaño (discretización).
+Al crear objetos visuales, Power BI Desktop agrega los datos a grupos, en función de los valores que encuentra en los datos subyacentes. Puede refinar la presentación de esos grupos predeterminados. También puede crear grupos si agrupa dos o más puntos de datos en un objeto visual o si coloca valores en grupos del mismo tamaño (_**discretización**_).
 
-> La agrupación se usa para las categorías de datos. La discretización es similar a la agrupación, pero se usa para agrupar campos continuos, como números y fechas.
+> _**La agrupación se usa para las categorías de datos. La discretización es similar a la agrupación, pero se usa para agrupar campos continuos, como números y fechas.**_
 
 ## Creación de un grupo
 En la imagen siguiente se muestra un gráfico de barras en el que Power BI ha segmentado automáticamente los datos de la forma que ha considerado más útil: Ventas totales por estado. Pero usted quiere agrupar algunas de las barras (estados) para poder verlas como una categoría, lo que ayudará al equipo de ventas a identificar las ciudades donde las ventas son mayores.
@@ -129,7 +143,7 @@ Haga clic con el botón derecho en el campo del grupo en el cubo Leyenda o en el
 ![image](https://user-images.githubusercontent.com/11634026/184313019-1ce5b7a8-401a-43f0-a34e-fda61f97b8d3.png)
 
 ## Creación de grupos de discretización
-El proceso de discretización permite agrupar los datos de campos numéricos y de tiempo en "rangos" del mismo tamaño. Este enfoque permite visualizar e identificar tendencias en los datos de maneras más descriptivas. La discretización permite ajustar el tamaño de los datos que muestra Power BI Desktop.
+_**El proceso de discretización permite agrupar los datos de campos numéricos y de tiempo en "rangos" del mismo tamaño. Este enfoque permite visualizar e identificar tendencias en los datos de maneras más descriptivas. La discretización permite ajustar el tamaño de los datos que muestra Power BI Desktop.**_
 
 Para empezar, en el panel Campos, haga clic con el botón derecho en el campo Order Qty para el que quiera crear las discretizaciones y, luego, seleccione Nuevo grupo. En la ventana Grupos que se muestra, establezca Tamaño de la discretización en el tamaño que quiera, ajuste otras opciones según sea necesario y, después, seleccione Aceptar.
 
@@ -138,13 +152,16 @@ Para empezar, en el panel Campos, haga clic con el botón derecho en el campo Or
 ![image](https://user-images.githubusercontent.com/11634026/183417123-581600d4-0710-4690-8631-92a3ccd1cfb7.png)
 
 # Aplicación de técnicas de agrupación en clústeres
-La agrupación en clústeres permite identificar un segmento (clúster) de datos similares entre sí pero diferentes al resto de los datos. 
+_**La agrupación en clústeres permite identificar un segmento (clúster) de datos similares entre sí pero diferentes al resto de los datos.**_ 
 La característica de agrupación en clústeres de Power BI permite encontrar rápidamente grupos de puntos de datos similares en un subconjunto de los datos. Analiza el conjunto de datos para identificar similitudes y diferencias en los valores de atributos y, después, separa los que tienen similitudes en un subconjunto de los datos. Estos subconjuntos de datos se denominan clústeres.
+
 Por ejemplo, es posible que quiera buscar patrones en los datos de ventas, como el comportamiento general de los clientes. Puede segmentar los clientes en clústeres en función de sus similitudes, como la edad o la ubicación.
+
+Para empezar, agregue la visualización Gráfico de dispersión al informe y, después, los campos obligatorios al objeto visual. En este ejemplo, agregará el campo Cantidad de pedidos al eje X, Ventas al eje Y, y Precio unitario al campo Valores. La imagen siguiente muestra muchos datos en el gráfico de dispersión, por lo que es difícil discernir grupos naturales.
 
 ![image](https://user-images.githubusercontent.com/11634026/183417158-9cb5cf66-11ff-4a5c-99ed-d016be353683.png)
 
-Para aplicar la agrupación en clústeres al gráfico de dispersión, seleccione Más opciones (…) en la esquina superior derecha del objeto visual y, después, seleccione Buscar clústeres automáticamente.
+Para aplicar la agrupación en clústeres al gráfico de dispersión, seleccione Más opciones (…) en la esquina superior derecha del objeto visual y, después, seleccione _**Buscar clústeres automáticamente**_.
 
 En la imagen siguiente se muestra que el cuadro Número de clústeres está vacío de forma predeterminada, lo que significa que Power BI busca automáticamente el número de clústeres que considera que tiene más sentido para los datos.
 
@@ -211,7 +228,7 @@ Imagine que ahora quiere agregar análisis de texto al contenido del campo Comen
 
 ![image](https://user-images.githubusercontent.com/11634026/183417424-a18ee6d6-e41c-4132-9356-99bbbebf351f.png)
 
-> Para usar las opciones Text Analytics y Visión, se requiere una capacidad Premium.
+> _**Para usar las opciones Text Analytics y Visión, se requiere una capacidad Premium.**_
 
 En la pestaña Agregar columna, la opción de Conclusiones de IA más relevante para este ejemplo es Text Analytics. Esta opción incluye modelos de Cognitive Services de Azure, como Análisis de sentimiento, Extracción de frases clave y Detección de idioma, que derivan significado o fragmentos específicos del lenguaje de los datos de texto. Puede usar la opción Análisis de sentimiento o Extracción de frases clave para determinar las opiniones de los clientes en los vales de ayuda y mostrar visualmente los resultados en Power BI.
 
