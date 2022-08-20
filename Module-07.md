@@ -533,48 +533,53 @@ Si ha realizado cambios necesarios para optimizar el rendimiento del informe y h
 
 # Adición de botones, marcadores y selecciones
 
-* Marcadores: capturan la vista configurada actualmente de una página del informe, de modo que pueda volver rápidamente a ella más adelante. Puede usar marcadores por distintos motivos. Por ejemplo, puede usarlos para hacer un seguimiento de su propio progreso al crear informes. También puede usarlos para crear una presentación con un estilo parecido a PowerPoint que recorra los marcadores en orden, lo cual permite exponer el contenido a modo de historia.
+* _**Marcadores**_: capturan la vista configurada actualmente de una página del informe, de modo que pueda volver rápidamente a ella más adelante. Puede usar marcadores por distintos motivos. Por ejemplo, puede usarlos para hacer un seguimiento de su propio progreso al crear informes. También puede usarlos para crear una presentación con un estilo parecido a PowerPoint que recorra los marcadores en orden, lo cual permite exponer el contenido a modo de historia.
 
-* Botones: crean una experiencia más interactiva para los usuarios de informes. Mediante la adición de botones con acciones asignadas, el informe se comporta de forma similar a una aplicación, donde los usuarios pueden pasar el cursor por el contenido, seleccionarlo e interactuar con él.
+* _**Botones**_: crean una experiencia más interactiva para los usuarios de informes. Mediante la adición de botones con acciones asignadas, el informe se comporta de forma similar a una aplicación, donde los usuarios pueden pasar el cursor por el contenido, seleccionarlo e interactuar con él.
 
-* Selecciones: permiten determinar qué elementos del informe son visibles y qué elementos están ocultos. Las selecciones se usan junto con los marcadores y los botones.
+* _**Selecciones**_: permiten determinar qué elementos del informe son visibles y qué elementos están ocultos. Las selecciones se usan junto con los marcadores y los botones.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410937-6ca249d4-02f7-4cd7-b67d-7f4737e63033.png)
 
 ## Adición de marcadores
 Al agregar un marcador, se guardan con él los siguientes elementos:
 
-* Página actual
+> * Página actual
 
-* Filtros
+> * Filtros
 
-* Segmentaciones de datos, incluidos el tipo de segmentación de datos (por ejemplo, desplegable o lista) y el estado de la segmentación de datos
+> * Segmentaciones de datos, incluidos el tipo de segmentación de datos (por ejemplo, desplegable o lista) y el estado de la segmentación de datos
 
-* Estado de selección visual (por ejemplo, filtros de resaltado cruzado)
+> * Estado de selección visual (por ejemplo, filtros de resaltado cruzado)
 
-* Criterio de ordenación
+> * Criterio de ordenación
 
-* Ubicación de detalles
+> * Ubicación de detalles
 
-* Visibilidad de un objeto (mediante el panel  Selección )
+> * Visibilidad de un objeto (mediante el panel  Selección )
 
-* Modos Destacado o Foco sobre cualquier objeto visible
+> * Modos Destacado o Foco sobre cualquier objeto visible
+
+Cuando haya agregado todos los objetos visuales y otros elementos de la página y les haya dado formato, podrá agregar un marcador para que capture una instantánea de la página en su estado actual.
 
 ## Adición de botones
-Puede usar botones con muchos fines, como para cambiar entre dos objetos visuales de un informe.
+Puede usar botones con muchos fines, como para cambiar entre dos objetos visuales de un informe, para explorar en profundidad los datos de un objeto visual o para desplazarse de una página del informe a otra.
+
+Se pueden agregar acciones a los botones.
+
 Acciones:
 
-* Atrás: devuelve al usuario a la página anterior del informe. Esta opción es útil para las páginas de obtención de detalles o para aquellas a las que se accede desde una página principal.
+* _**Atrás**_: devuelve al usuario a la página anterior del informe. Esta opción es útil para las páginas de obtención de detalles o para aquellas a las que se accede desde una página principal.
 
-* Marcador: presenta la página del informe que está asociada a un marcador definido para el informe actual.
+* _**Marcador**_: presenta la página del informe que está asociada a un marcador definido para el informe actual.
 
-* Obtención de detalles: proporciona al usuario una página de obtención de detalles filtrada por su selección sin usar marcadores.
+* _**Obtención de detalles**_: proporciona al usuario una página de obtención de detalles filtrada por su selección sin usar marcadores.
 
-* Navegación de páginas: lleva al usuario a una página diferente del informe, también sin usar marcadores, por lo que es una forma eficaz de crear una experiencia de navegación para los usuarios del informe. Este tipo de botón se describe más adelante en este módulo.
+* _**Navegación de páginas**_: lleva al usuario a una página diferente del informe, también sin usar marcadores, por lo que es una forma eficaz de crear una experiencia de navegación para los usuarios del informe. Este tipo de botón se describe más adelante en este módulo.
 
-* Preguntas y respuestas: abre una ventana del buscador de preguntas y respuestas, donde los usuarios pueden escribir preguntas para encontrar rápidamente la información que buscan y especificar el tipo de objetos visuales en los que quieren ver dicha información. Esta opción puede ser útil si quiere ahorrar espacio en el informe, pero quiere seguir ofreciendo una funcionalidad de preguntas y respuestas a los usuarios.
+> * _**Preguntas y respuestas**_: abre una ventana del buscador de preguntas y respuestas, donde los usuarios pueden escribir preguntas para encontrar rápidamente la información que buscan y especificar el tipo de objetos visuales en los que quieren ver dicha información. Esta opción puede ser útil si quiere ahorrar espacio en el informe, pero quiere seguir ofreciendo una funcionalidad de preguntas y respuestas a los usuarios.
 
-* Dirección URL web: abre un sitio web en una nueva ventana del explorador. Por ejemplo, puede que quiera proporcionar a los usuarios un acceso rápido al sitio web o la intranet de su organización desde un informe.
+* _**Dirección URL web**_: abre un sitio web en una nueva ventana del explorador. Por ejemplo, puede que quiera proporcionar a los usuarios un acceso rápido al sitio web o la intranet de su organización desde un informe.
 
 ![image](https://user-images.githubusercontent.com/11634026/183410974-7311f7e5-44a4-400d-8e9e-fa2059ccd77c.png)
 
