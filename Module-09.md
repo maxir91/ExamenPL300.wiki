@@ -1,4 +1,4 @@
-# Paginated Report Overview
+# Introducción a los informes paginados
 
 Los informes paginados permiten a los desarrolladores de informes crear artefactos de Power BI con requisitos de representación estrechamente controlados. Los informes paginados son ideales para crear facturas de ventas, recibos, pedidos de compra y datos tabulares.
 
@@ -11,19 +11,20 @@ Además, puede usar los informes paginados si prevé imprimir el informe en pape
 
 Los informes paginados de Power BI también pueden mostrar todos los datos en un único elemento de informe, como una tabla. Si tiene 25 000 registros y quiere que los informes se impriman en 100 páginas, puede hacerlo. Si quiere que cada tercer registro se imprima con un fondo rosa claro, también puede hacerlo.
 
-Los informes paginados de Power BI no se crean en Power BI Desktop, sino que se compilan mediante el Generador de informes de Power BI. Los informes paginados de Power BI son una característica de Power BI Premium.
+> _**Los informes paginados de Power BI no se crean en Power BI Desktop, sino que se compilan mediante el Generador de informes de Power BI.**_ 
+> _**Los informes paginados de Power BI son una característica de Power BI Premium.**_
 
 ![image](https://user-images.githubusercontent.com/11634026/183415942-ad756659-cdc3-4b1b-a602-3d3f11ead11c.png)
 
-# Creating Paginated Reports
+# Crear Reportes Paginados
 
 ## Obtención de datos
 
 ![image](https://user-images.githubusercontent.com/11634026/183416041-a39659ce-0c05-4ca0-a9cb-9e84f6402702.png)
 
 El primer paso en la creación de un informe consiste en obtener datos de un origen de datos. Aunque es posible que este proceso parezca similar a la obtención de datos en Power BI, es diferente. Los informes paginados de Power BI no utilizan Power Query al conectarse a los orígenes de datos.
-La obtención de datos en un informe paginado de Power BI no implica pasos de limpieza de datos. De hecho, los datos no se almacenan en un conjunto de datos de informe paginado de Power BI. Cuando se actualizan los datos en el informe, se recuperan del origen de datos en un formato sin modificar, según la consulta que se ha usado para recuperarlos.
-Se pueden recopilar datos de varios orígenes de datos, como Microsoft Excel, Oracle, SQL Server y muchos más. Sin embargo, una vez recopilados, los distintos orígenes de datos no se pueden combinar en un único modelo de datos. Cada origen debe usarse para un propósito diferente. 
+_**La obtención de datos en un informe paginado de Power BI no implica pasos de limpieza de datos**_. De hecho, los datos no se almacenan en un conjunto de datos de informe paginado de Power BI. Cuando se actualizan los datos en el informe, se recuperan del origen de datos en un formato sin modificar, según la consulta que se ha usado para recuperarlos.
+Se pueden recopilar datos de varios orígenes de datos, como Microsoft Excel, Oracle, SQL Server y muchos más. Sin embargo, una vez recopilados, _**los distintos orígenes de datos no se pueden combinar en un único modelo de datos**_. Cada origen debe usarse para un propósito diferente. 
 Los informes paginados de Power BI pueden utilizar un conjunto de datos del servicio Power BI. Estos conjuntos de datos han usado Power Query para limpiar y modificar los datos. La diferencia está en que este trabajo se ha realizado en Power BI Desktop o SQL Server Data Tools antes de usar el Generador de informes de Power BI, que no dispone de esa herramienta en la interfaz de usuario.
 
 ### Creación y configuración de un origen de datos
@@ -97,7 +98,7 @@ Para publicar el informe, seleccione Archivo > Guardar como y Servicio Power BI.
 
 ![image](https://user-images.githubusercontent.com/11634026/183416132-b4e47a63-a791-4052-9737-98541522e6fb.png)
 
-### Procedimientos recomendados
+## Procedimientos recomendados
 La creación de un informe está pensada para informar e impulsar la acción por parte del usuario del informe. No basta con crear un informe con información de ventas; el autor del informe siempre debe plantearse varias preguntas:
 
 * ¿Cuál es el propósito de este informe?
@@ -118,6 +119,8 @@ La creación de un informe está pensada para informar e impulsar la acción por
 
 * ¿Se proporciona toda la información que el usuario espera ver en el informe?
 
+Crear buenos _**encabezados y pies de página**_ es una excelente manera de ayudar al usuario a interpretar el informe. Se puede proporcionar una guía al usuario documentando el motivo por el que se ha creado este informe. Agregar una _**fecha y hora de implementación del informe**_ es una práctica excelente. En ocasiones, los informes se ejecutan y, luego, se guardan. Las personas que examinen un informe no sabrán que están examinando una versión anterior, a menos que el dato se resalte en un pie de página.
+
 Los autores de informes deben plantearse las siguientes preguntas para probar el formato de entrega adecuado y asegurarse de que el informe se representa correctamente en ese formato:
 
 * ¿El usuario quiere que se le envíe el informe en un mensaje de correo electrónico?
@@ -125,6 +128,8 @@ Los autores de informes deben plantearse las siguientes preguntas para probar el
 * ¿El usuario quiere el informe en un formato imprimible?
 
 * ¿El usuario lee el informe en un explorador web?
+
+Preste atención al alto y ancho de la página del informe. Compruebe que el informe no se está ejecutando fuera de la página cuando se representa para el usuario.
 
 ![image](https://user-images.githubusercontent.com/11634026/183416159-972286bd-ccc5-480a-9c7b-84dd426ef4cc.png)
 
