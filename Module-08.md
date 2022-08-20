@@ -52,8 +52,6 @@ Para ver un panel en la vista para dispositivos móviles, seleccione la flecha d
 
 ![image](https://user-images.githubusercontent.com/11634026/183414040-fffd07a7-a1d6-4b4a-a2ee-a0343af933b5.png)
 
-Como alternativa, también puede optimizar los paneles en la vista para dispositivos móviles en el servicio Power BI. Para ver un panel en la vista para dispositivos móviles, seleccione la flecha desplegable de edición y elija Diseño para móviles, tal y como se muestra en el siguiente panel Sales.
-
 # Configuración de un panel en tiempo real
 Los datos de streaming pueden proceder de una serie de orígenes, entre los que se incluyen redes sociales, sensores de fábrica, métricas de uso del servicio y otros orígenes que contienen una transmisión constante de puntos de datos.
 
