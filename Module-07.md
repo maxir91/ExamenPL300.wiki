@@ -540,10 +540,6 @@ En cuanto a las segmentaciones, las cuales permiten filtrar en el lienzo los dat
 Al publicar el informe en el servicio web de Power BI, los consumidores del informe pueden agregar comentarios. Los comentarios pueden ser útiles para los aspectos personales o para iniciar una conversación sobre un elemento del informe con sus compañeros. 
 Los comentarios también están disponibles para los informes paginados, paneles y objetos visuales. Cualquier usuario con los permisos adecuados puede ver esos comentarios. Al agregar un comentario a un determinado objeto visual en lugar del informe en su totalidad, el contexto del comentario es más claro y actúa como un marcador personal.
 
-Si descubre que los objetos visuales no son la causa del problema de rendimiento, examine detenidamente los resultados de la consulta DAX que se muestran en el panel Analizador de rendimiento y analícelos en profundidad. Por ejemplo, puede que necesite examinar otros elementos del modelo de datos, como las relaciones y las columnas.
-
-Si ha realizado cambios necesarios para optimizar el rendimiento del informe y ha determinado que el informe funciona bien, pero algunos usuarios siguen experimentando un rendimiento deficiente, el rendimiento podría verse afectado por otros factores. Entre ellos se incluyen el ancho de banda, el servidor, el firewall y otros factores externos que no se pueden controlar.
-
 ![image](https://user-images.githubusercontent.com/11634026/183410899-a7e09598-d4b7-4289-a753-c116f7aedaaf.png)
 
 # Adición de botones, marcadores y selecciones
@@ -610,7 +606,8 @@ Los indicadores clave de rendimiento (KPI) son excelentes para ayudarle a realiz
 ![image](https://user-images.githubusercontent.com/11634026/183411001-9d118e56-8a71-4934-894b-6340c50c4221.png)
 
 # Publicación y exportación de informes
-Cuando haya terminado de diseñar el informe, puede publicarlo en el área de trabajo del servicio Power BI. También hay opciones para exportarlo a Microsoft Excel.
+Cuando haya terminado de diseñar el informe, puede publicarlo en el área de trabajo del servicio Power BI. 
+También hay opciones para exportarlo a Microsoft Excel.
 
 ## Publicación de informes
 Al publicar un informe, Power BI Desktop empaqueta el informe y los datos (incluidas todas las visualizaciones, las consultas y las medidas personalizadas) y los carga en el servicio Power BI.
