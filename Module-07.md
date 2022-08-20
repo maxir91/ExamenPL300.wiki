@@ -228,7 +228,7 @@ Los objetos visuales personalizados que están disponibles en _**Microsoft AppSo
 
 ![image](https://user-images.githubusercontent.com/11634026/183410252-f3f90e08-3bfc-417a-8d6e-97e81e8a469c.png)
 
-#Adición de un objeto visual de R o Python
+# Adición de un objeto visual de R o Python
 Si usa el lenguaje de programación R o Python, puede utilizarlos para visualizar los datos en Power BI Desktop. Power BI Desktop tiene una opción de visualización integrada para R y Python a la que puede acceder en el panel Visualizaciones y el proceso para crear estos objetos visuales es casi el mismo. También puede importar un objeto visual de R o Python personalizado desde Microsoft AppSource.
 
 > _**Si decide utilizar un objeto visual de R o Python, y quiere actualizar los datos en el servicio Power BI, tendrá que usar una puerta de enlace personal.**_
