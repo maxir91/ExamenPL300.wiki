@@ -52,7 +52,7 @@ En función del tipo de datos de los campos seleccionados, puede que una o varia
 ![image](https://user-images.githubusercontent.com/11634026/183410174-40b9cc3b-fd38-4673-86f9-0fa6fc10524d.png)
 
 ## Visualizaciones de tabla y matriz
-La _**Tabla**_es una cuadrícula que contiene datos relacionados en una serie lógica de filas y columnas. La tabla admite dos dimensiones y también puede contener encabezados y una fila para los totales.
+La _**Tabla**_ es una cuadrícula que contiene datos relacionados en una serie lógica de filas y columnas. La tabla admite dos dimensiones y también puede contener encabezados y una fila para los totales.
 
 ![image](https://user-images.githubusercontent.com/11634026/184102213-5a3ddae4-4d30-44b4-a0b6-51388c4d52d8.png)
 
