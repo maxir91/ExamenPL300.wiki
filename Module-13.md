@@ -1,4 +1,4 @@
-# Security in Power BI
+# Seguridad en Power BI
 
 ![image](https://user-images.githubusercontent.com/11634026/183422420-5f3d9f5e-132f-4569-8539-4602b8a75a57.png)
 
