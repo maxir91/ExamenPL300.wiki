@@ -8,6 +8,16 @@ Link:
 
 https://learndatainsights.com/data-analyst/analysing-data-with-microsoft-power-bi-da-100%e2%80%8b/
 
+# Examtopics
+
+https://www.examtopics.com/exams/microsoft/da-100/view/
+
+# Testpreptraining
+
+Link:
+
+https://www.testpreptraining.com/analyzing-data-with-microsoft-power-bi-da-100-free-test
+
 # Microsoft PL-300 Exam Topics
 
 ![image](https://user-images.githubusercontent.com/11634026/183422820-761d3762-bcd4-4213-922c-e4b6619df79e.png)
