@@ -6,8 +6,7 @@ Preguntas separadas por temas.
 
 Link:
 
-[![image](https://user-images.githubusercontent.com/11634026/185791513-a4cd6a18-0743-42e3-82c2-ddc9cda27cc4.png)](https://learndatainsights.com/data-analyst/analysing-data-with-microsoft-power-bi-da-100%e2%80%8b/)
-
+https://learndatainsights.com/data-analyst/analysing-data-with-microsoft-power-bi-da-100%e2%80%8b/
 
 # Microsoft PL-300 Exam Topics
 
