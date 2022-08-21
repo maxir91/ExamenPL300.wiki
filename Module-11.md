@@ -170,13 +170,13 @@ Es fundamental conocer el uso y el rendimiento del área de trabajo por las razo
 
 * Centra los esfuerzos en la mejora. Si sabe dónde se experimenta el peor rendimiento, puede concentrar sus esfuerzos de mejora en esas áreas.
 
-* Cuantifica el impacto de los informes. Las métricas de uso ayudan a determinar la eficacia de los informes.
+* Cuantifica el impacto de los informes. _**Las métricas de uso ayudan a determinar la eficacia de los informes**_.
 
 Estas métricas de rendimiento y de uso son características que se pueden usar en un área de trabajo. Gracias a ellas, puede ver quién usa sus informes, qué acciones se realizan en los informes y qué problemas de rendimiento existen.
 
-# Configuración y vista de informes de métricas de uso
+## Configuración y vista de informes de métricas de uso
 
-> Los informes de métricas de uso están disponibles para los usuarios de Power BI Pro y solo pueden acceder a ellos los usuarios con los tipos de roles de Administrador, Miembro o Colaborador.
+> Los informes de métricas de uso están disponibles para los usuarios de Power BI Pro y solo pueden acceder a ellos los usuarios con los tipos de roles de _**Administrador, Miembro o Colaborador**_.
 
 Para ver los informes de métricas de uso, vaya al área de trabajo pertinente. Busque el informe o el panel cuyas métricas de uso quiere ver. Por ejemplo, si quiere ver el informe de métricas de uso de los datos de ventas, seleccione el botón de puntos suspensivos (…) y, luego, elija Ver informe de métricas de uso en el menú desplegable.
 
@@ -184,13 +184,13 @@ Para ver los informes de métricas de uso, vaya al área de trabajo pertinente. 
 
 Cuando el informe de métricas de uso esté listo para su visualización, recibirá un mensaje que le indicará que vaya a un panel. En la pestaña Uso de informes, puede ver detalles como los siguientes:
 
-* Gráficos de Viewers per day (Visores al día), Unique viewers per day (Visores únicos al día), que no incluye a los usuarios que vuelven a los mismos informes varias veces, y Shares per day (Recursos compartidos al día).
+* _**Gráficos de Viewers per day (Visores al día), Unique viewers per day (Visores únicos al día)**_, que no incluye a los usuarios que vuelven a los mismos informes varias veces, y _**Shares per day (Recursos compartidos al día)**_.
 
-* Tarjetas de indicador clave de rendimiento de Número total de vistas, Total Viewers (Número total de visores) y Total Shares (Total de recursos compartidos).
+* Tarjetas de indicador clave de rendimiento de _**Número total de vistas, Total Viewers (Número total de visores) y Total Shares (Total de recursos compartidos)**_.
 
-* Total views and shares ranking (Clasificación por número total de vistas y recursos compartidos) (compara el comportamiento del informe con el de otros informes de la aplicación).
+* _**Total views and shares ranking (Clasificación por número total de vistas y recursos compartidos)**_ (compara el comportamiento del informe con el de otros informes de la aplicación).
 
-* Views by Users (Vistas por usuarios) (incluye detalles sobre cada usuario específico que vio el panel).
+*_** Views by Users (Vistas por usuarios)**_ (incluye detalles sobre cada usuario específico que vio el panel).
 
 También puede filtrar por el método de distribución del informe (por ejemplo, mediante uso compartido o directamente en el área de trabajo) y el tipo de plataforma (por ejemplo, móvil o web).
 
@@ -200,73 +200,74 @@ También puede ver las métricas de rendimiento en la pestaña Report performanc
 
 ![image](https://user-images.githubusercontent.com/11634026/184983849-74117ef6-0b56-46ae-8ba8-15f1ee732790.png)
 
-En la pestaña Report performance (Rendimiento del informe), puede ver métricas como las siguientes:
+En la pestaña _**Report performance (Rendimiento del informe)**_, puede ver métricas como las siguientes:
 
-* Typical opening time (Tiempo de apertura típico): cuánto se tarda, en el percentil 50, en abrir el informe.
+* _**Typical opening time (Tiempo de apertura típico)**_: cuánto se tarda, en el percentil 50, en abrir el informe.
 
-* Opening time trend (Tendencia de tiempo de apertura): cómo cambia el tiempo de apertura típico a lo largo del tiempo. Esta métrica puede indicar cómo funciona el informe a medida que el número de usuarios comienza a crecer.
+* _**Opening time trend (Tendencia de tiempo de apertura)**_: cómo cambia el tiempo de apertura típico a lo largo del tiempo. Esta métrica puede indicar cómo funciona el informe a medida que el número de usuarios comienza a crecer.
 
-* Gráficos Daily/7-Day Performance (Rendimiento diario/en 7 días): se resalta el rendimiento del 10 %, el 50 % y el 90 % de las acciones de apertura de informes a diario y durante un período de siete días.
+* _**Gráficos Daily/7-Day Performance (Rendimiento diario/en 7 días)**_: se resalta el rendimiento del 10 %, el 50 % y el 90 % de las acciones de apertura de informes a diario y durante un período de siete días.
 
 * Se filtran por fecha, para que puede ver cómo cambia el rendimiento según el día.
 
 # Recomendación de una estrategia de ciclo de vida de desarrollo
 El proceso de desarrollo es iterativo; normalmente, es necesario crear una solución inicial, probarla en un entorno diferente, volver atrás para realizar revisiones según sea necesario y, por último, lanzar un producto final. Este proceso se conoce como ciclo de vida de desarrollo. Puede tener lugar de muchas maneras diferentes y en entornos distintos.
 
-# Canalización de implementación (Premium)
-
-La característica de canalización de implementación de Power BI administra el contenido de los paneles, los informes y los conjuntos de datos entre distintos entornos del ciclo de vida de desarrollo. Con esta característica, puede desarrollar y probar el contenido de Power BI en una ubicación centralizada y optimizar el proceso antes de implementar el contenido final en los usuarios. Esta característica de Power BI Premium requiere que sea administrador de capacidades.
+## Canalización de implementación (Premium)
+La característica de canalización de implementación de Power BI administra el contenido de los paneles, los informes y los conjuntos de datos entre distintos entornos del ciclo de vida de desarrollo. Con esta característica, puede desarrollar y probar el contenido de Power BI en una ubicación centralizada y optimizar el proceso antes de implementar el contenido final en los usuarios. _**Esta característica de Power BI Premium requiere que sea administrador de capacidades**_.
 
 Estas son las ventajas de usar la canalización de implementación:
 
-* Mayor productividad: mediante esta característica, puede reutilizar canalizaciones de implementación anteriores asegurándose de que los esfuerzos no se dupliquen.
+* _**Mayor productividad**_: mediante esta característica, puede reutilizar canalizaciones de implementación anteriores asegurándose de que los esfuerzos no se dupliquen.
 
-* Entrega de contenido más rápida: el desarrollo de informes se vuelve más simplificado, lo que significa que tarda menos en llegar a producción.
+* _**Entrega de contenido más rápida**_: el desarrollo de informes se vuelve más simplificado, lo que significa que tarda menos en llegar a producción.
 
-* Menor intervención humana requerida: al tener la posibilidad de reutilizar las canalizaciones de implementación, existe una menor posibilidad de que se produzca un error al trasladar contenido de un entorno a otro.
+* _**Menor intervención humana requerida**_: al tener la posibilidad de reutilizar las canalizaciones de implementación, existe una menor posibilidad de que se produzca un error al trasladar contenido de un entorno a otro.
 
-# Entornos de desarrollo
+## Entornos de desarrollo
 Normalmente, el desarrollo y la colaboración se producen en fases diferentes. Los informes y los paneles se integran y se recorren en iteración en una serie de fases controladas, o entornos, donde se realizan varias tareas.
 
-* Desarrollo: lugar en el que los desarrolladores de paneles o modeladores de datos pueden crear contenido con otros desarrolladores. Esta fase es la primera de la canalización de implementación.
+* _**Desarrollo**_: lugar en el que los desarrolladores de paneles o modeladores de datos pueden crear contenido con otros desarrolladores. Esta fase es la primera de la canalización de implementación.
 
-* Prueba: fase en la que un pequeño grupo de usuarios y evaluadores de aceptación de usuarios pueden ver y revisar nuevos informes, proporcionar comentarios y probar los informes con conjuntos de datos más grandes en busca de errores e incoherencias en los datos antes de que pasen a producción.
+* _**Prueba**_: fase en la que un pequeño grupo de usuarios y evaluadores de aceptación de usuarios pueden ver y revisar nuevos informes, proporcionar comentarios y probar los informes con conjuntos de datos más grandes en busca de errores e incoherencias en los datos antes de que pasen a producción.
 
-* Producción: fase en la que un público más amplio de usuarios puede usar informes probados que sean confiables y precisos. Se trata de la fase final de la canalización de implementación.
+* _**Producción**_: fase en la que un público más amplio de usuarios puede usar informes probados que sean confiables y precisos. Se trata de la fase final de la canalización de implementación.
 
-# Fase de pruebas
-Después de colaborar con los equipos y de crear un informe preparado para pruebas, ya puede pasar a la fase de pruebas. Seleccione Implementación para pruebas, lo que creará un área de trabajo. De forma predeterminada, esta área de trabajo tiene el mismo nombre que el área de trabajo inicial, pero con el sufijo [Test].
-
-Las pruebas deben emular las condiciones que los objetos experimentarán una vez que se hayan implementado para los usuarios. Por lo tanto, Power BI permite cambiar el origen de datos que se usa durante las pruebas.
+## Fase de pruebas
+Después de colaborar con los equipos y de crear un informe preparado para pruebas, ya puede pasar a la fase de pruebas. Seleccione _**Implementación para pruebas**_, lo que creará un área de trabajo. De forma predeterminada, esta área de trabajo tiene el mismo nombre que el área de trabajo inicial, pero con el sufijo [Test].
+Las pruebas deben emular las condiciones que los objetos experimentarán una vez que se hayan implementado para los usuarios. 
+_**Por lo tanto, Power BI permite cambiar el origen de datos que se usa durante las pruebas.**_
 
 ![image](https://user-images.githubusercontent.com/11634026/184984776-1325a131-0722-411f-acf6-eaf5871f6706.png)
 
 En la ventana Configuración resultante, seleccione el conjunto de datos correcto. 
 
-> Para llevar a cabo esta tarea, cree parámetros en los parámetros de Power Query o agregue una nueva regla
+> Para llevar a cabo esta tarea, _**cree parámetros en los parámetros de Power Query o agregue una nueva regla**_.
 
-# Fase de producción
+## Fase de producción
 Está a punto de completar la canalización, que pasa del desarrollo a las pruebas y, finalmente, a la producción. 
-En esta fase, debe crear una regla de origen de datos para asegurarse de usar los datos de producción.
+En esta fase, _**debe crear una regla de origen de datos para asegurarse de usar los datos de producción**_.
 
 Después de realizar una actualización del conjunto de datos, el área de trabajo de producción estará lista. Puede empaquetar el área de trabajo como una aplicación, que estará disponible para los usuarios.
 
 ![image](https://user-images.githubusercontent.com/11634026/184985024-c02f83d4-cb50-4621-9c44-e902549bcd83.png)
 
 # Operaciones adicionales en la canalización de desarrollo
-Ha creado una canalización de implementación y ha empezado a colaborar con otros desarrolladores de informes. Recibe una notificación de que uno de los otros desarrolladores ha modificado un informe. Para ver los cambios de este informe, seleccione el botón Comparar.
+Ha creado una canalización de implementación y ha empezado a colaborar con otros desarrolladores de informes. Recibe una notificación de que uno de los otros desarrolladores ha modificado un informe. Para ver los cambios de este informe, seleccione el botón _**Comparar**_.
 
 ![image](https://user-images.githubusercontent.com/11634026/184985091-8e862a27-d955-4c78-bd15-574abd0197df.png)
 
 La diferencia se registra normalmente como objetos agregados o quitados. Si decide que los cambios no se deben implementar en la siguiente fase, puede optar por omitir los cambios.
 
-> Se recomienda usar canalizaciones de implementación en el servicio Power BI. Esta herramienta garantiza que se optimice el ciclo de vida de desarrollo y asegura que se pueda crear una ubicación centralizada para colaborar, realizar un seguimiento e implementar los informes.
+Utilice con cautela esta herramienta. _**Los informes dependen de sus conjuntos de datos**_. Si un conjunto de datos ha cambiado, pero no se implementa con un informe asociado, el informe no se comportará correctamente.
+
+> _**Se recomienda usar canalizaciones de implementación en el servicio Power BI**_. Esta herramienta garantiza que se optimice el ciclo de vida de desarrollo y asegura que se pueda crear una ubicación centralizada para colaborar, realizar un seguimiento e implementar los informes.
 
 # Solución de problemas de datos mediante la visualización de su linaje
 La característica de vista de Linaje de Power BI permite actualizar rápidamente los conjuntos de datos y ver las relaciones entre los artefactos de un área de trabajo y sus dependencias externas.
 
 ## Linaje de datos
-Linaje de datos hace referencia a la ruta de acceso que siguen los datos del origen de datos al destino.
+_**Linaje de datos hace referencia a la ruta de acceso que siguen los datos del origen de datos al destino.**_
 
 La característica de vista de Linaje de Power BI es fundamental porque:
 
@@ -276,7 +277,7 @@ La característica de vista de Linaje de Power BI es fundamental porque:
 
 * Ahorra tiempo al facilitar la tarea de identificar los informes y los paneles que no se han actualizado.
 
-> La vista de Linaje solo es accesible para los roles de Administrador, Colaborador y Miembro. Además, requiere una licencia de Power BI Pro y solo está disponible para las áreas de trabajo de la aplicación.
+> La vista de Linaje solo es accesible para los roles de _**Administrador, Colaborador y Miembro**_. Además, requiere una licencia de Power BI Pro y solo está disponible para las áreas de trabajo de la aplicación.
 
 ![image](https://user-images.githubusercontent.com/11634026/183419660-6a185978-a0c4-478d-ae8e-8956f67b8720.png)
 
