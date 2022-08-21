@@ -299,7 +299,7 @@ A medida que las empresas crecen, también lo hacen sus datos. A menudo, deben a
 * Use Microsoft Cloud App Security para supervisar e investigar actividades en Power BI.
 
 ## Etiquetas de confidencialidad
-Las etiquetas de confidencialidad especifican los datos que se pueden exportar. Estas etiquetas se configuran externamente para Power BI, que permite usarlas de forma rápida en los informes y paneles. Estas etiquetas permiten definir y proteger el contenido, incluso fuera de Power BI.
+_**Las etiquetas de confidencialidad especifican los datos que se pueden exportar.**_ Estas etiquetas se configuran externamente para Power BI, que permite usarlas de forma rápida en los informes y paneles. _**Estas etiquetas permiten definir y proteger el contenido, incluso fuera de Power BI**_.
 
 ![image](https://user-images.githubusercontent.com/11634026/183419709-09b6e2f5-e83f-4a98-829a-9322fbd39f8e.png)
 
