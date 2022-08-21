@@ -1,7 +1,3 @@
-# Parameters
-
-![image](https://user-images.githubusercontent.com/11634026/183421755-1048c2f8-e127-4d7d-9239-e62b60c42a8e.png)
-
 # Creación de informes dinámicos con parámetros
 Los informes dinámicos son aquellos en los que un desarrollador puede cambiar los datos de acuerdo con las especificaciones del usuario. Los informes dinámicos son valiosos, ya que un único informe se puede usar para varios propósitos. Si usa informes dinámicos, tendrá menos informes individuales que crear, lo que ahorrará tiempo y recursos de la organización.
 
@@ -61,8 +57,8 @@ Ahora debería poder ver los datos de las columnas que ha seleccionado para cada
 
 ![image](https://user-images.githubusercontent.com/11634026/184987690-d6986614-b564-4bde-be92-57f6765980f3.png)
 
-# Creación de parámetros de hipótesis
-Puede usar los parámetros de hipótesis para ejecutar escenarios y análisis de tipos de escenarios en los datos. Los parámetros e hipótesis son adiciones eficaces a los modelos de datos e informes de Power BI, ya que permiten consultar datos históricos para analizar los posibles resultados si se hubiera producido un escenario diferente.
+# Creación de parámetros de hipótesis (What-If)
+_**Puede usar los parámetros de hipótesis para ejecutar escenarios y análisis de tipos de escenarios en los datos.**_ Los parámetros e hipótesis son adiciones eficaces a los modelos de datos e informes de Power BI, ya que permiten consultar datos históricos para analizar los posibles resultados si se hubiera producido un escenario diferente.
 
 ## Creación de un parámetro de hipótesis
 En la pestaña Modelado
@@ -88,37 +84,37 @@ Después de haber creado un parámetro de hipótesis, el parámetro y la medida 
 ![image](https://user-images.githubusercontent.com/11634026/183421909-5bf18aa9-e333-4e95-aa83-f324e8c0f30a.png)
 
 # Configuración de una actualización de conjunto de datos programada
-La característica Actualización programada de Power BI permite definir la frecuencia y las franjas horarias para actualizar un conjunto de datos concreto. La programación de la actualización de los datos le permitirá ahorrar tiempo, ya que no tendrá que actualizarlos manualmente. También garantiza que los usuarios puedan acceder a los datos más actualizados.
+La característica _**Actualización programada de Power BI**_ permite definir la frecuencia y las franjas horarias para actualizar un conjunto de datos concreto. La programación de la actualización de los datos le permitirá ahorrar tiempo, ya que no tendrá que actualizarlos manualmente. También garantiza que los usuarios puedan acceder a los datos más actualizados.
 
 ![image](https://user-images.githubusercontent.com/11634026/183421996-ed54b5ae-b830-49c2-9bea-d7363770b067.png)
 
-> Aunque puede establecer una hora para la actualización, tenga en cuenta que es posible que la actualización no se lleve a cabo en ese momento exacto. Power BI inicia las actualizaciones programadas en cuanto puede. El objetivo es iniciar la actualización en un plazo de 15 minutos desde la franja de tiempo programada, pero se puede producir un retraso de hasta una hora si el servicio no puede asignar antes los recursos necesarios.
+> _**Aunque puede establecer una hora para la actualización, tenga en cuenta que es posible que la actualización no se lleve a cabo en ese momento exacto. Power BI inicia las actualizaciones programadas en cuanto puede. El objetivo es iniciar la actualización en un plazo de 15 minutos desde la franja de tiempo programada, pero se puede producir un retraso de hasta una hora si el servicio no puede asignar antes los recursos necesarios.**_
 
 # Configuración de opciones de actualización incremental
 La característica Actualización incremental de Power BI es popular porque permite actualizar rápidamente conjuntos de datos de gran tamaño y tan a menudo como sea necesario, sin tener que volver a cargar cada vez los datos históricos.
 
-> La actualización incremental solo se debe usar en orígenes de datos y consultas que admitan el plegado de consultas (Query Folding). Si no se admite el plegado de consultas, la actualización incremental podría dar lugar a una experiencia de usuario incorrecta porque, aunque todavía emitirá las consultas para las particiones pertinentes, extraerá todos los datos, potencialmente varias veces.
+> _**La actualización incremental solo se debe usar en orígenes de datos y consultas que admitan el plegado de consultas (Query Folding). Si no se admite el plegado de consultas, la actualización incremental podría dar lugar a una experiencia de usuario incorrecta porque, aunque todavía emitirá las consultas para las particiones pertinentes, extraerá todos los datos, potencialmente varias veces.**_
 
 La directiva de actualización se aplica al publicar en el servicio Power BI, que después se encarga de administrar particiones para cargas de datos optimizadas, lo que se traduce en las ventajas siguientes:
 
-* Actualizaciones más rápidas: solo se actualizan los datos que hay que cambiar. Por ejemplo, si tiene datos de 5 años y solo necesita actualizar los últimos 10 días, ya que estos son los únicos datos que han cambiado, la actualización incremental solo actualizará esos 10 días de datos. Como puede imaginar, el tiempo que se tarda en actualizar los datos de 10 días es mucho menor que los de 5 años.
+* _**Actualizaciones más rápidas**_: solo se actualizan los datos que hay que cambiar. Por ejemplo, si tiene datos de 5 años y solo necesita actualizar los últimos 10 días, ya que estos son los únicos datos que han cambiado, la actualización incremental solo actualizará esos 10 días de datos. Como puede imaginar, el tiempo que se tarda en actualizar los datos de 10 días es mucho menor que los de 5 años.
 
-* Actualizaciones más confiables: ya no hay que mantener abiertas conexiones de datos de larga duración para programar una actualización.
+* _**Actualizaciones más confiables**_: ya no hay que mantener abiertas conexiones de datos de larga duración para programar una actualización.
 
-* Reducción del consumo de recursos: como solo tiene que actualizar la cantidad de datos más pequeña, se reduce el consumo general de memoria y otros recursos.
+* _**Reducción del consumo de recursos**_: como solo tiene que actualizar la cantidad de datos más pequeña, se reduce el consumo general de memoria y otros recursos.
 
 Este proceso implica los siguientes pasos:
 
-* Definir los parámetros de filtro.
+* _**Definir los parámetros de filtro.**_
 
-* Usar los parámetros para aplicar un filtro.
+* _**Usar los parámetros para aplicar un filtro.**_
 
-* Definir la directiva de actualización incremental.
+* _**Definir la directiva de actualización incremental.**_
 
-* Publicar los cambios en el servicio Power BI.
+* _**Publicar los cambios en el servicio Power BI.**_
 
 ## Definición de los parámetros de filtro
-Con independencia de que use o no la actualización incremental, los grandes conjuntos de datos se suelen filtrar cuando se importan en Power BI Desktop, porque el archivo PBIX está limitado por los recursos de memoria disponibles en el equipo de escritorio. En la actualización incremental, los conjuntos de datos se filtran por dos parámetros de fecha y hora: RangeStart y RangeEnd. Estos parámetros tienen un doble propósito. En Power BI Desktop, son la ventana de filtrado, ya que restringen los datos usados al intervalo comprendido entre las fechas de inicio y de finalización. Una vez que se han publicado en el servicio, los parámetros se convierten en la ventana deslizante para determinar qué datos se van a extraer.
+Con independencia de que use o no la actualización incremental, los grandes conjuntos de datos se suelen filtrar cuando se importan en Power BI Desktop, porque el archivo PBIX está limitado por los recursos de memoria disponibles en el equipo de escritorio. En la actualización incremental, los conjuntos de datos se filtran por dos parámetros de fecha y hora: _**RangeStart y RangeEnd**_. Estos parámetros tienen un doble propósito. En Power BI Desktop, son la ventana de filtrado, ya que restringen los datos usados al intervalo comprendido entre las fechas de inicio y de finalización. Una vez que se han publicado en el servicio, los parámetros se convierten en la ventana deslizante para determinar qué datos se van a extraer.
 
 ![image](https://user-images.githubusercontent.com/11634026/184991645-76a275f5-285e-4525-9eb5-106ead36cf9a.png)
 
@@ -129,7 +125,7 @@ En la columna Fecha correspondiente, haga clic con el botón derecho en esa colu
 
 ## Definición de la directiva de actualización incremental
 Una vez filtrados los datos, puede definir la directiva de actualización incremental para la tabla de datos, que configura el proceso de actualización.
-Haga clic con el botón derecho en la tabla correspondiente y seleccione Actualización incremental.
+Haga clic con el botón derecho en la tabla correspondiente y seleccione _**Actualización incremental**_.
 
 ![image](https://user-images.githubusercontent.com/11634026/184991735-c5638ba9-1a91-4b5b-a234-6284d345534b.png)
 
@@ -146,33 +142,35 @@ Para asegurarse de que la organización tiene datos coherentes para tomar decisi
 
 Power BI ofrece dos maneras de aprobar los conjuntos de datos:
 
-* Promoción: promueva los conjuntos de datos cuando estén listos para usarse de forma generalizada. Los administradores de Power BI tienen permisos para promover conjuntos de datos.
+* _**Promoción**_: promueva los conjuntos de datos cuando estén listos para usarse de forma generalizada. _**Los administradores de Power BI tienen permisos para promover conjuntos de datos**_.
 
-* Certificación: solicite la certificación para un conjunto de datos promovido a un usuario administrador definido en la configuración de administrador de inquilinos de certificación del conjunto de datos. Esta certificación agrega otro nivel de seguridad para los conjuntos de datos. La certificación puede ser un proceso muy selectivo, por lo que solo se usan en la organización los conjuntos de datos realmente confiables y autoritativos.
+* _**Certificación**_: _**solicite la certificación para un conjunto de datos promovido a un usuario administrador definido en la configuración de administrador de inquilinos de certificación del conjunto de datos**_. Esta certificación agrega otro nivel de seguridad para los conjuntos de datos. La certificación puede ser un proceso muy selectivo, por lo que solo se usan en la organización los conjuntos de datos realmente confiables y autoritativos.
 
 ## Promoción de un conjunto de datos
 > Solo puede promover un conjunto de datos si es un usuario administrador de Power BI o el propietario de ese conjunto de datos.
 
 ## Certificación de un conjunto de datos
-> Solo puede certificar un conjunto de datos si aparece como usuario en la configuración del inquilino. La opción de certificación aparecerá atenuada para otros usuarios.
+
+> _**Solo puede certificar un conjunto de datos si aparece como usuario en la configuración del inquilino**_. La opción de certificación aparecerá atenuada para otros usuarios.
 
 ![image](https://user-images.githubusercontent.com/11634026/183422064-0e9a5048-b430-4cc2-9b6e-32f875a12d59.png)
 
 # Uso de una puerta de enlace de Power BI para conectarse a orígenes de datos locales
-El software de puerta de enlace actúa como un puente; permite que las organizaciones conserven bases de datos y otros orígenes de datos en sus redes locales y accedan a esos datos locales en servicios en la nube, como Power BI y Microsoft Azure Analysis Services.
+_**El software de puerta de enlace actúa como un puente; permite que las organizaciones conserven bases de datos y otros orígenes de datos en sus redes locales y accedan a esos datos locales en servicios en la nube, como Power BI y Microsoft Azure Analysis Services.**_
 Una puerta de enlace facilita la comunicación rápida en segundo plano y que fluye desde un usuario en la nube hasta el origen de datos local y luego vuelve a la nube.
 
 ![image](https://user-images.githubusercontent.com/11634026/183422097-7f210bb6-4403-4767-b094-5f9e46154599.png)
 
 Hay dos tipos de puerta de enlace local:
 
-* Modo de organización : permite que varios usuarios se conecten a varios orígenes de datos locales y es adecuado para escenarios complejos.
+* _**Modo de organización**_ : permite que varios usuarios se conecten a varios orígenes de datos locales y es adecuado para escenarios complejos.
 
-* Modo personal: permite que un usuario se conecte a los orígenes de datos. Este tipo de puerta de enlace solo se puede usar con Power BI y no se puede compartir con otros usuarios, por lo que es adecuado en aquellos casos en los que es el único de su organización que crea informes. 
+* _**Modo personal**_ : permite que un usuario se conecte a los orígenes de datos. Este tipo de puerta de enlace solo se puede usar con Power BI y no se puede compartir con otros usuarios, por lo que es adecuado en aquellos casos en los que es el único de su organización que crea informes. 
 Instalará la puerta de enlace en el equipo local, que debe permanecer en línea para que la puerta de enlace funcione.
 
 ## Uso de una puerta de enlace local
-Para poder conectarse al origen de datos local, tiene que [instalar la puerta de enlace de datos local](https://docs.microsoft.com/es-es/data-integration/gateway/service-gateway-install/) y, después, configurarla para que se adapte a las necesidades de la organización. Normalmente esta tarea la realiza un administrador de la organización.
+Para poder conectarse al origen de datos local, tiene que [instalar la puerta de enlace de datos local](https://docs.microsoft.com/es-es/data-integration/gateway/service-gateway-install/) y, después, configurarla para que se adapte a las necesidades de la organización. 
+Normalmente esta tarea la realiza un administrador de la organización.
 
 Cuando trabaja en la nube e interactúa con un elemento que está conectado a un origen de datos local, se producen las siguientes acciones:
 
@@ -194,13 +192,13 @@ Cuando trabaja en la nube e interactúa con un elemento que está conectado a un
 Con la característica Caché de consultas, puede usar los servicios de almacenamiento en caché locales del servicio Power BI para procesar los resultados de la consulta. En lugar de basarse en el conjunto de datos para calcular las consultas, lo que en caso de sobrecarga puede reducir el rendimiento, puede usar recursos en la nube en las capacidades Premium del servicio Power BI para cargar el informe y, por tanto, garantizar un rendimiento constante. 
 
 ## Almacenamiento en caché de consultas 
-Caché de consultas es una característica de almacenamiento en caché local que mantiene los resultados por usuario y por informe. Se trata de un servicio que solo está disponible para los usuarios con Power BI Premium o Power BI Embedded.  
+_**Caché de consultas es una característica de almacenamiento en caché local que mantiene los resultados por usuario y por informe. Se trata de un servicio que solo está disponible para los usuarios con Power BI Premium o Power BI Embedded.  **_
 
 Cuando se usa el almacenamiento en caché de consultas, los resultados de la consulta solo son específicos para el usuario, y solo se puede usar el almacenamiento en caché de consultas en una página específica de un informe. El uso de la caché de consultas tiene varias ventajas:  
 
-* Reduce el tiempo de carga y aumenta la velocidad de la consulta para mejorar el rendimiento de los informes, los paneles y los iconos del panel. Esto se acentúa principalmente en los conjuntos de datos que no se actualizan a menudo y a los que se accede con frecuencia.  
+* _**Reduce el tiempo de carga y aumenta la velocidad de la consulta para mejorar el rendimiento de los informes**_, los paneles y los iconos del panel. Esto se acentúa principalmente en los conjuntos de datos que no se actualizan a menudo y a los que se accede con frecuencia.  
 
-* Respeta los marcadores y los filtros predeterminados, por lo que, aunque la caché de consultas, los marcadores que haya creado todavía existirán. 
+* _**Respeta los marcadores y los filtros predeterminados**_, por lo que, aunque la caché de consultas, los marcadores que haya creado todavía existirán. 
 
 * Los resultados de la consulta en caché son específicos del usuario. 
 
@@ -208,9 +206,9 @@ Cuando se usa el almacenamiento en caché de consultas, los resultados de la con
 
 * Reduce la carga en la capacidad dedicada. 
 
-> Al pasar de  Activar a  Desactivar se borrarán todos los resultados de las consultas guardadas anteriores. Al deshabilitar la caché de consultas (ya sea a través de la opción predeterminada o la de  Desactivar), se producirá un pequeño retraso en la carga de las consultas, ya que las consultas del informe se ejecutan sobre el conjunto de datos, que no tiene consultas guardadas a las que revertir.
+> _**Al pasar de  Activar a  Desactivar se borrarán todos los resultados de las consultas guardadas anteriores. Al deshabilitar la caché de consultas (ya sea a través de la opción predeterminada o la de  Desactivar), se producirá un pequeño retraso en la carga de las consultas, ya que las consultas del informe se ejecutan sobre el conjunto de datos, que no tiene consultas guardadas a las que revertir**_.
 
-> Si se habilita la caché de consultas en muchos conjuntos de datos y se produce una actualización, es posible que se reduzca el rendimiento, ya que se procesan un gran número de consultas a la vez.  
+> _**Si se habilita la caché de consultas en muchos conjuntos de datos y se produce una actualización, es posible que se reduzca el rendimiento, ya que se procesan un gran número de consultas a la vez**_.  
 
 # Solución de problemas de conectividad del servicio
 Para los servicios en la nube, como SharePoint, no se necesita ninguna puerta de enlace, porque los datos ya están en la nube. Solo tiene que proporcionar las credenciales de autorización para configurar una conexión con un origen de datos.
