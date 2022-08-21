@@ -3,7 +3,28 @@
 ![image](https://user-images.githubusercontent.com/11634026/183422420-5f3d9f5e-132f-4569-8539-4602b8a75a57.png)
 
 # Configuración de la seguridad de nivel de fila con el método estático
-El método estático de la seguridad de nivel de fila (RLS) usa un valor fijo en el filtro DAX, mientras que el método dinámico usa una función DAX.
+
+> _**El método estático de la seguridad de nivel de fila (RLS) usa un valor fijo en el filtro DAX, mientras que el método dinámico usa una función DAX.**_
+
+La RLS implica varios pasos de configuración, que se deben completar en el orden siguiente:
+
+> _**1) Creación de un informe en Microsoft Power BI Desktop.**_
+
+>   _**a.Importación de los datos.**_
+
+>   _**b.Confirmación del modelo de datos entre ambas tablas.**_
+
+>   _**c.Creación de los objetos visuales de informe.**_
+
+> _**2) Creación de roles de RLS en Power BI Desktop mediante DAX.**_
+
+> _**3) Prueba de los roles en Power BI Desktop.**_
+
+> _**4) Implementación del informe en el servicio Microsoft Power BI.**_
+
+> _**5) Adición de miembros al rol en el servicio Power BI.**_
+
+> _**6) Prueba de los roles en el servicio Power BI.**_
 
 # Creación de roles de RLS en Power BI Desktop
 
@@ -11,12 +32,15 @@ El método estático de la seguridad de nivel de fila (RLS) usa un valor fijo en
 
 ![image](https://user-images.githubusercontent.com/11634026/184993100-682f469a-95a7-4e7b-995f-333ff302716f.png)
 
-La seguridad de nivel de fila (RLS) de Power BI usa DAX para controlar quién puede ver qué datos.
-En la página Administrar roles, cree un rol para cada departamento y, después, agréguele una expresión DAX. Por ejemplo, puede crear un rol denominado Juegos y, después, agregar la expresión DAX [department] = "Juegos". Luego, cada vez que un miembro de ese rol interactúe con el informe, Power BI agregará ese filtro a sus interacciones, con lo que se limitará lo que ve.
+La seguridad de nivel de fila (RLS) de Power BI usa DAX para _**controlar quién puede ver qué datos**_.
+En la página Administrar roles, cree un rol para cada departamento y, después, agréguele una expresión DAX. 
+Por ejemplo, puede crear un rol denominado Juegos y, después, agregar la expresión DAX [department] = "Juegos". Luego, cada vez que un miembro de ese rol interactúe con el informe, Power BI agregará ese filtro a sus interacciones, con lo que se limitará lo que ve.
 
 ![image](https://user-images.githubusercontent.com/11634026/184993173-7ffc4bde-1015-4202-89aa-35d092f3c6ea.png)
 
-Observe cómo se aplica el filtro DAX en la tabla de dimensiones. La seguridad de nivel de fila funciona mejor cuando los datos se organizan en un esquema de estrella. Aplique el filtro DAX a una tabla de dimensiones, como se ha hecho con la tabla de productos.
+_**> Observe cómo se aplica el filtro DAX en la tabla de dimensiones. **_
+_**> La seguridad de nivel de fila funciona mejor cuando los datos se organizan en un esquema de estrella. **_
+_**> Aplique el filtro DAX a una tabla de dimensiones, como se ha hecho con la tabla de productos.**_
 
 El filtro DAX se aplica a todas las interacciones, segmentaciones y filtros que aplique el usuario. Si tiene un filtro DAX con un rendimiento bajo, la experiencia del usuario se verá afectada de manera negativa. Por tanto, intente que el filtro DAX sea lo más sencillo posible.
 
