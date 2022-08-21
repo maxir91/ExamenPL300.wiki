@@ -1,3 +1,14 @@
+# Quiz
+
+Preguntas separadas por temas.
+
+![image](https://user-images.githubusercontent.com/11634026/185791528-d8133f94-2fff-434f-8ef8-6448d6a7e504.png)
+
+Link:
+
+[![image](https://user-images.githubusercontent.com/11634026/185791513-a4cd6a18-0743-42e3-82c2-ddc9cda27cc4.png)](https://learndatainsights.com/data-analyst/analysing-data-with-microsoft-power-bi-da-100%e2%80%8b/)
+
+
 # Microsoft PL-300 Exam Topics
 
 ![image](https://user-images.githubusercontent.com/11634026/183422820-761d3762-bcd4-4213-922c-e4b6619df79e.png)
