@@ -103,6 +103,16 @@ Leer los datos almacenados en los flujos de trabajo del área de trabajo | ✔�
 </body>
 </html>
 
+1: Los _**colaboradores**_ pueden [actualizar la aplicación asociada al área de trabajo](https://docs.microsoft.com/es-es/power-bi/collaborate-share/service-create-the-new-workspaces#allow-contributors-to-update-the-app), si el administrador del área de trabajo delega este permiso en ellos. Sin embargo, no pueden publicar una nueva aplicación ni cambiar quién tiene permiso para ello.
+
+2: Los usuarios con los roles _**Colaborador**_ y _**Visor**_ también pueden compartir elementos en un área de trabajo si tienen permisos para volver a compartir.
+
+3: Para copiar un informe en otra área de trabajo, y para crearlo en un área de trabajo en función de un conjunto de datos de esta área de trabajo, necesita el [permiso de compilación para el conjunto de datos](https://docs.microsoft.com/es-es/power-bi/connect-data/service-datasets-build-permissions). En el caso de los conjuntos de datos del área de trabajo original, si tiene al menos el rol _**Colaborador**_, tendrá automáticamente permiso de compilación mediante el rol de área de trabajo. Vea [Copia de informes desde otras áreas de trabajo](https://docs.microsoft.com/es-es/power-bi/connect-data/service-datasets-copy-reports) para obtener más información.
+
+4: Tenga en cuenta que también necesita permisos en la puerta de enlace. Estos permisos se administran en otro lugar, independientemente de los roles y los permisos del área de trabajo. Vea [Administración de una puerta de enlace local](https://docs.microsoft.com/es-ES/data-integration/gateway/service-gateway-manage) para más información.
+
+5: Incluso aunque no tenga una licencia de Power BI Pro, puede ver los elementos e interactuar con ellos en el servicio Power BI si los elementos están en un área de trabajo de una capacidad Premium.
+
 # Creación y configuración de una aplicación
 Después de crear el área de trabajo de la aplicación y de asignar los roles específicos de los colaboradores, le interesa agregar contenido al área de trabajo. El contenido puede estar en forma de informes, paneles, conjuntos de datos, flujos de datos, etc. Una aplicación es una ventana de solo lectura publicada para ver los datos que permite la distribución y la visualización masivas. Cuando esté listo para compartir aplicaciones con los usuarios, puede publicar la aplicación. Este proceso requiere una licencia de Power BI Pro. La utilización y la visualización de una aplicación requieren una licencia de Pro o una capacidad Premium que las respalden.
 
