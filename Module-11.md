@@ -1,7 +1,3 @@
-# Creating Workspaces
-
-![image](https://user-images.githubusercontent.com/11634026/183419233-ba565327-f2e0-43a3-87e5-c92a4aa481b7.png)
-
 # Crear un área de trabajo
 
 ![image](https://user-images.githubusercontent.com/11634026/183419326-8002e334-e6ab-4781-8b64-ae5bfaa719c2.png)
