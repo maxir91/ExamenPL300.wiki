@@ -1,4 +1,23 @@
 # Crear un área de trabajo
+La primera tarea consiste en crear un área de trabajo mediante estos pasos:
+
+1) Vaya al [servicio Power BI](https://powerbi.microsoft.com/).
+
+2) Seleccione el menú desplegable Áreas de trabajo.
+
+3) Seleccione el botón Crear un área de trabajo en la parte inferior del panel resultante.
+
+![image](https://user-images.githubusercontent.com/11634026/185786897-d5d3a154-5aaf-4624-9be4-7eefb60b2df7.png)
+
+4) En la ventana Crear un área de trabajo, escriba la información en los campos Nombre del área de trabajo y Descripción y, luego, cargue una Imagen del área de trabajo.
+
+![image](https://user-images.githubusercontent.com/11634026/185786906-d14e25ea-fe89-4920-a34e-6739d161e5aa.png)
+
+5) En el menú desplegable Avanzado, puede crear una lista de contactos de usuarios que recibirán notificaciones en caso de que se produzcan problemas con el área de trabajo.
+
+De forma predeterminada, estos usuarios son los administradores del área de trabajo, pero también puede agregar usuarios específicos. También puede agregar esta área de trabajo a una instancia concreta de OneDrive y elegir si esta área de trabajo formará parte de una capacidad dedicada. Las capacidades dedicadas son características de _**Power BI Premium**_ que garantizan que el área de trabajo tenga sus propios recursos computacionales, en lugar de compartir recursos con otros usuarios.
+
+6) Una vez que haya rellenado los campos correspondientes en la ventana Crear un área de trabajo, seleccione Guardar.
 
 ![image](https://user-images.githubusercontent.com/11634026/183419326-8002e334-e6ab-4781-8b64-ae5bfaa719c2.png)
 
@@ -51,7 +70,38 @@ Entre las capacidades de los tipos de roles en un área de trabajo se incluyen l
 
 * Puede leer los datos almacenados en flujos de datos del área de trabajo
 
-> Si el área de trabajo está respaldada por una capacidad Premium, un usuario que no sea de Pro puede ver el contenido dentro del área de trabajo en el rol de Visor.
+> _**Si el área de trabajo está respaldada por una capacidad Premium, un usuario que no sea de Pro puede ver el contenido dentro del área de trabajo en el rol de Visor.**_
+
+<html>
+<body>
+<!--StartFragment-->
+
+Funcionalidad | Administrador | Miembro | Colaborador | Visor
+-- | -- | -- | -- | --
+Actualizar y eliminar el área de trabajo. | ✔️ |   |   |  
+Agregar o quitar usuarios, incluidos otros administradores. | ✔️ |   |   |  
+Permitir que los colaboradores actualicen la aplicación para esta área de trabajo | ✔️ |   |   |  
+Agregar miembros u otros usuarios con permisos inferiores. | ✔️ | ✔️ |   |  
+Publicar, anular la publicación y cambiar los permisos de una aplicación | ✔️ | ✔️ |   |  
+Actualizar una aplicación. | ✔️ | ✔️ | Si se permite 1 |  
+Compartir un elemento o una aplicación.2 | ✔️ | ✔️ |   |  
+Permitir que otros usuarios vuelvan a compartir elementos.2 | ✔️ | ✔️ |   |  
+Destacar aplicaciones en la página principal de los compañeros | ✔️ | ✔️ |   |  
+Administrar los permisos de conjunto de datos.3 | ✔️ | ✔️ |   |  
+Destacar paneles e informes en la página principal de los compañeros | ✔️ | ✔️ | ✔️ |  
+Cree, edite y elimine contenido, como informes, en el área de trabajo. | ✔️ | ✔️ | ✔️ |  
+Publicar informes en el área de trabajo, eliminar contenido. | ✔️ | ✔️ | ✔️ |  
+Crear un informe en otra área de trabajo en función de un conjunto de datos de esta área de trabajo.3 | ✔️ | ✔️ | ✔️ |  
+Copiar un informe.3 | ✔️ | ✔️ | ✔️ |  
+Cree métricas basadas en un conjunto de datos del área de trabajo. 3 | ✔️ | ✔️ | ✔️ |  
+Programar las actualizaciones de datos a través de la puerta de enlace local.4 | ✔️ | ✔️ | ✔️ |  
+Modificar la configuración de la conexión de la puerta de enlace.4 | ✔️ | ✔️ | ✔️ |  
+Ver un elemento e interactuar con él.5 | ✔️ | ✔️ | ✔️ | ✔️
+Leer los datos almacenados en los flujos de trabajo del área de trabajo | ✔️ | ✔️ | ✔️ | ✔️
+
+<!--EndFragment-->
+</body>
+</html>
 
 # Creación y configuración de una aplicación
 Después de crear el área de trabajo de la aplicación y de asignar los roles específicos de los colaboradores, le interesa agregar contenido al área de trabajo. El contenido puede estar en forma de informes, paneles, conjuntos de datos, flujos de datos, etc. Una aplicación es una ventana de solo lectura publicada para ver los datos que permite la distribución y la visualización masivas. Cuando esté listo para compartir aplicaciones con los usuarios, puede publicar la aplicación. Este proceso requiere una licencia de Power BI Pro. La utilización y la visualización de una aplicación requieren una licencia de Pro o una capacidad Premium que las respalden.
