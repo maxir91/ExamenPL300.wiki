@@ -16,6 +16,62 @@ https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-grouping-and-bi
 # Deploying a personal data gateway
 https://docs.microsoft.com/en-us/power-bi/connect-data/refresh-data
 
+# Funciones DAX
+## RELATED 
+https://interactivechaos.com/es/dax/function/related
+
+## RELATEDTABLE
+https://interactivechaos.com/es/dax/function/relatedtable
+
+## CALCULATE
+https://interactivechaos.com/es/dax/function/calculate
+
+## SUMX
+https://interactivechaos.com/es/dax/function/sumx
+
+## TOPN
+https://interactivechaos.com/es/dax/function/topn
+
+## DIVIDE
+https://interactivechaos.com/es/dax/function/divide
+
+## DATESQTD
+https://interactivechaos.com/es/dax/function/datesqtd
+
+## IF
+https://interactivechaos.com/es/dax/function/if
+
+## ISFILTERED
+https://interactivechaos.com/es/dax/function/isfiltered
+
+## KEEPFILTERS
+https://interactivechaos.com/es/dax/function/keepfilters
+
+> KEEPFILTERS, por su parte, añade el filtro indicado sin modificar el contexto de filtro existente. Esto significa que si en el contexto actual, por ejemplo, se está imponiendo la condición Country="Spain" y se añade mediante la función KEEPFILTERS la condición Country="France", ambas condiciones se considerarán en el contexto de filtro (es decir, solo los registros que satisfagan ambas condiciones serán incluidos en el cálculo).
+
+## ALL
+https://interactivechaos.com/es/dax/function/all
+
+> La función ALL es útil para realizar un cálculo que afecte a todas las filas de una tabla con independencia del contexto del cálculo. Suele utilizarse como función intermedia en un cálculo (normalmente como argumento en una función [CALCULATE](https://interactivechaos.com/es/dax/function/calculate)) para modificar el conjunto de filas sobre el que se quiere realizar. En la práctica -usada como argumento en una función CALCULATE- elimina el filtro del contexto.
+> Tanto tabla como los argumentos column deben ser referencias a una tabla o a columnas. No es posible utilizar expresiones que devuelvan una tabla o una columna.
+> El funcionamiento de esta función depende de la sintaxis que se esté usando:
+> * Si se está incluyendo como argumento una tabla, la función ALL devuelve la tabla completa, con independencia de los filtros que se estuviesen aplicando.
+> * Si se está incluyendo como argumento una o varias columnas, la función ALL devuelve los valores únicos de la columna o columnas en cuestión, ignorando los filtros que se estuviesen aplicando, con formato de tabla. Todas las columnas incluidas como argumentos deberán provenir de la misma tabla.
+
+## ALLSELECTED
+https://interactivechaos.com/es/dax/function/allselected
+
+## ALLEXCEPT
+https://interactivechaos.com/es/dax/function/allexcept
+
+## CROSSFILTER
+https://interactivechaos.com/es/dax/function/crossfilter
+
+## REMOVEFILTERS
+https://interactivechaos.com/es/dax/function/removefilters
+
+> REMOVEFILTERS es un alias de la función [ALL](https://interactivechaos.com/es/dax/function/all). Sin embargo, al contrario que ésta, REMOVEFILTERS solo puede ser usada como argumento de [CALCULATE](https://interactivechaos.com/es/dax/function/calculate).
+
 # Quiz
 Preguntas separadas por temas.
 
