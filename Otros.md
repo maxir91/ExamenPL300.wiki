@@ -1,6 +1,6 @@
 # Tipos de Licencia PBI
 
-https://gravitar.biz/bi/power-bi-licencias/
+https://dataloop.dev/caracteristicas-y-tipos-de-licenciamiento-de-power-bi/
 
 # Quiz
 
