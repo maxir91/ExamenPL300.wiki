@@ -1,5 +1,4 @@
 # Tipos de Licencia PBI
-
 https://dataloop.dev/caracteristicas-y-tipos-de-licenciamiento-de-power-bi/
 
 # Perfiles de datos
@@ -22,16 +21,13 @@ Preguntas separadas por temas.
 
 ![image](https://user-images.githubusercontent.com/11634026/185791528-d8133f94-2fff-434f-8ef8-6448d6a7e504.png)
 
-Link:
-https://learndatainsights.com/data-analyst/analysing-data-with-microsoft-power-bi-da-100%e2%80%8b/
+Link: https://learndatainsights.com/data-analyst/analysing-data-with-microsoft-power-bi-da-100%e2%80%8b/
 
 # Examtopics
 https://www.examtopics.com/exams/microsoft/da-100/view/
 
 # Testpreptraining
-Link:
-
-https://www.testpreptraining.com/analyzing-data-with-microsoft-power-bi-da-100-free-test
+Link: https://www.testpreptraining.com/analyzing-data-with-microsoft-power-bi-da-100-free-test
 
 # Microsoft PL-300 Exam Topics
 
