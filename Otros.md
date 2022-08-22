@@ -1,3 +1,7 @@
+# Tipos de Licencia PBI
+
+https://gravitar.biz/bi/power-bi-licencias/
+
 # Quiz
 
 Preguntas separadas por temas.
