@@ -2,22 +2,33 @@
 
 https://dataloop.dev/caracteristicas-y-tipos-de-licenciamiento-de-power-bi/
 
-# Quiz
+# Perfiles de datos
+https://powerbidocs.com/2021/03/02/column-quality-column-distribution-column-profile/
 
+# Función percentil (DAX)
+https://dash-intel.com/powerbi/statistical_functions_percentile.php
+
+# Power Apps en Power BI
+https://docs.microsoft.com/en-us/power-apps/maker/canvas-apps/powerapps-custom-visual
+
+# Group type to Bin / Group type to List
+https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-grouping-and-binning
+
+# Deploying a personal data gateway
+https://docs.microsoft.com/en-us/power-bi/connect-data/refresh-data
+
+# Quiz
 Preguntas separadas por temas.
 
 ![image](https://user-images.githubusercontent.com/11634026/185791528-d8133f94-2fff-434f-8ef8-6448d6a7e504.png)
 
 Link:
-
 https://learndatainsights.com/data-analyst/analysing-data-with-microsoft-power-bi-da-100%e2%80%8b/
 
 # Examtopics
-
 https://www.examtopics.com/exams/microsoft/da-100/view/
 
 # Testpreptraining
-
 Link:
 
 https://www.testpreptraining.com/analyzing-data-with-microsoft-power-bi-da-100-free-test
