@@ -26,6 +26,9 @@ https://interactivechaos.com/es/dax/function/relatedtable
 ## CALCULATE
 https://interactivechaos.com/es/dax/function/calculate
 
+## TREATAS
+https://interactivechaos.com/es/dax/function/treatas
+
 ## SUMX
 https://interactivechaos.com/es/dax/function/sumx
 
