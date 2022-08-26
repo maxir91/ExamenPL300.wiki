@@ -64,7 +64,7 @@ Con las visualizaciones e interacciones adecuadas, puede proporcionar un informe
 Un aspecto importante de la visualización de datos es el diseño y la creación de informes para la accesibilidad. A medida que crea informes, es importante pensar en las personas que van a acceder a ellos y leerlos.
 
 ## Análisis
-_**La tarea de análisis es el paso importante de entender e interpretar la información que se muestra en el informe. **_En su rol como analista de datos, debe comprender las funciones analíticas de Power BI y usarlas para buscar conclusiones, identificar patrones y tendencias, predecir resultados y, después, comunicar esas conclusiones de una forma comprensible para todos.
+_**La tarea de análisis es el paso importante de entender e interpretar la información que se muestra en el informe.**_ En su rol como analista de datos, debe comprender las funciones analíticas de Power BI y usarlas para buscar conclusiones, identificar patrones y tendencias, predecir resultados y, después, comunicar esas conclusiones de una forma comprensible para todos.
 
 ## Administración
 Power BI consta de muchos componentes, como informes, paneles, áreas de trabajo, conjuntos de datos y mucho más. Como analista de datos, es responsable de administrar estos recursos de Power BI, de supervisar el uso compartido y la distribución de elementos como informes y paneles, y de garantizar la seguridad de los recursos de Power BI.
