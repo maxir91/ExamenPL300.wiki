@@ -56,7 +56,7 @@ _**La preparación de datos consiste en tomar datos sin procesar y convertirlos 
 Las garantías de privacidad y seguridad también son importantes. Estas pueden incluir la anonimización de los datos para evitar que se compartan en exceso o impedir que los usuarios vean información de identificación personal cuando no es necesario.
 
 ## Modelado
-Cuando los datos están en un estado correcto, están listos para modelarse. E_**l modelado de datos es el proceso de determinar cómo se relacionan las tablas entre sí.**_ Este proceso se realiza mediante la definición y creación de relaciones entre las tablas. A partir de ahí, puede mejorar el modelo si define métricas y agrega cálculos personalizados para enriquecer los datos.
+Cuando los datos están en un estado correcto, están listos para modelarse. _**El modelado de datos es el proceso de determinar cómo se relacionan las tablas entre sí.**_ Este proceso se realiza mediante la definición y creación de relaciones entre las tablas. A partir de ahí, puede mejorar el modelo si define métricas y agrega cálculos personalizados para enriquecer los datos.
 El modelo es otro componente importante que tiene un efecto directo en el rendimiento del informe y el análisis de datos global. Un modelo mal diseñado puede tener un impacto drásticamente negativo en la precisión general y el rendimiento del informe. Por el contrario, un modelo bien diseñado con datos bien preparados garantizará un informe eficaz y de confianza.
 
 ## Visualización
