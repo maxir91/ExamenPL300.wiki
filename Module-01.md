@@ -36,7 +36,7 @@ _**Un analista de datos permite a las empresas maximizar el valor de sus recurso
 También es responsable de administrar los recursos de Power BI, incluidos los informes, paneles, áreas de trabajo y los conjuntos de datos subyacentes que se usan en los informes.
 
 ## Ingeniero de datos
-_**Los ingenieros de datos aprovisionan y configuran las tecnologías de plataforma de datos locales y en la nube.**_
+_**Los ingenieros de datos aprovisionan y configuran las tecnologías de plataforma de datos locales y en la nube.**_ 
 Administran y protegen el flujo de datos estructurados y no estructurados procedentes de múltiples orígenes.
 Entre sus responsabilidades principales se incluye el uso de servicios datos locales y en la nube, y herramientas para la ingesta, la salida y la transformación de datos procedentes de múltiples orígenes.
 
