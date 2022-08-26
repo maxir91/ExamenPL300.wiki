@@ -7,7 +7,7 @@ A menudo, las organizaciones exportan y almacenan datos en archivos. Uno de los 
 
 ![image](https://user-images.githubusercontent.com/11634026/183395612-732bfa53-1913-4482-ba34-7e9ab2a218a9.png)
 
-Ubicación del archivo plano
+### Ubicación del archivo plano
 El primer paso es determinar qué ubicación de archivo desea utilizar para exportar y almacenar los datos.
 
 Puede haber archivos de Excel en las siguientes ubicaciones:
