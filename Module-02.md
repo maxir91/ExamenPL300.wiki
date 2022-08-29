@@ -172,11 +172,11 @@ Si la opción Ver consulta nativa no está disponible (es decir, no se muestra e
 
 Las consultas nativas no son posibles para las transformaciones siguientes:
 
-* Agregar una columna de índice
+> * _**Agregar una columna de índice**_
 
-* Combinar y anexar columnas de tablas diferentes con dos orígenes diferentes
+> * _**Combinar y anexar columnas de tablas diferentes con dos orígenes diferentes**_
 
-* Cambiar el tipo de datos de una columna
+> * _**Cambiar el tipo de datos de una columna**_
 
 Una buena pauta que conviene recordar es que, si se puede traducir una transformación en una instrucción SQL Select, que incluya operadores y cláusulas como GROUP BY, SORT BY, WHERE, UNION ALL y JOIN, se puede usar el plegado de consultas.
 
