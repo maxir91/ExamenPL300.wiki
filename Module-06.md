@@ -259,7 +259,7 @@ La primera parada es el origen de datos. Tendrá que optimizar la base de datos 
 
 Considere la posibilidad de usar los siguientes procedimientos estándar de base de datos que se aplican a la mayoría de las situaciones:
 
-* Evite el uso de columnas calculadas complejas porque la expresión de cálculo se insertará en las consultas de origen. Es más eficaz volver a insertar la expresión en el origen porque evita la desactivación. También puede considerar la posibilidad de agregar columnas de clave suplente a tablas de tipo de dimensión.
+* Evite el uso de columnas calculadas complejas porque la expresión de cálculo se insertará en las consultas de origen. Es más eficaz volver a insertar la expresión en el origen porque evita la desactivación. También puede considerar la posibilidad de agregar columnas de clave suplente _**(Clave Subrogada)**_ a tablas de tipo de dimensión.
 
 * Revise los índices y compruebe que la indexación actual es correcta. Si tiene que crear índices, asegúrese de que sean adecuados.
 
