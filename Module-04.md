@@ -99,7 +99,7 @@ A diferencia de otros sistemas de administración de bases de datos, Power BI ti
 ## Relaciones
 A continuación se muestran diferentes tipos de relaciones que encontrará en Power BI.
 
-* Relación de varios a uno (*:1) o de uno a varios (1: *)
+> Relación de varios a uno (*:1) o de uno a varios (1: *)
 
 * Describe una relación en la que se tienen muchas instancias de un valor en una columna que están relacionadas con una sola instancia correspondiente en otra columna.
 
@@ -111,19 +111,19 @@ Un ejemplo de una relación de uno a varios sería entre las tablas CountryName 
 
 ![image](https://user-images.githubusercontent.com/11634026/183769629-6b0edb60-b56c-4556-be71-56a46831694f.png)
 
-* Relación uno a uno (1:1):
+> Relación uno a uno (1:1):
 
 * Describe una relación en la que solo una instancia de un valor es común entre dos tablas.
 
 * Requiere valores únicos en las dos tablas.
 
-* No se recomienda porque esta relación almacena información redundante y sugiere que el modelo no está diseñado correctamente. Se recomienda combinar las tablas.
+* No se recomienda porque esta relación almacena información redundante y sugiere que el modelo no está diseñado correctamente. _**Se recomienda combinar las tablas.**_
 
 Un ejemplo de relación uno a uno sería si tuviera productos e identificadores de producto en dos tablas diferentes. La creación de una relación uno a uno es redundante y estas dos tablas se deben combinar.
 
 ![image](https://user-images.githubusercontent.com/11634026/183769689-cb2cbea7-0cf5-44d3-be3b-ecee5d99e12f.png)
 
-* Relación de varios a varios (.):
+> Relación de varios a varios (*.*):
 
 * Describe una relación en la que muchos valores son comunes entre dos tablas.
 
