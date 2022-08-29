@@ -128,7 +128,7 @@ Los tipos de datos incorrectos impedirán la creación de determinados cálculos
 
 Por ejemplo, si se intenta calcular la cantidad de pedidos del año hasta la fecha se obtendrá el error siguiente, que indica que el tipo de datos de la columna OrderDate no es de fecha, lo cual es necesario en los cálculos basados en el tiempo.
 
-Quantity of Orders YTD = TOTALYTD(SUM('Sales'[OrderQty]), 'Sales'[OrderDate])
+> Quantity of Orders YTD = TOTALYTD(SUM('Sales'[OrderQty]), 'Sales'[OrderDate])
 
 ![image](https://user-images.githubusercontent.com/11634026/185406699-ffc9a9bc-5d33-48ec-87fe-b9712606932c.png)
 
