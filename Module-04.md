@@ -37,7 +37,7 @@ En la pestaña General, puede:
 
 * Editar el nombre y la descripción de la columna.
 
-* _**Agregar sinónimos que se pueden usar para identificar la columna cuando se use la característica Preguntas y respuestas.**_
+> * _**Agregar sinónimos que se pueden usar para identificar la columna cuando se use la característica Preguntas y respuestas.**_
 
 * Agregar una columna a una carpeta para organizar aún más la estructura de las tablas.
 
