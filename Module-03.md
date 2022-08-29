@@ -43,7 +43,7 @@ También puede seleccionar las columnas que quiere mantener y, después, en la p
 
 ![image](https://user-images.githubusercontent.com/11634026/185403364-cbc0905c-8fd7-44a5-9727-a1a2fd64a72e.png)
 
-# Anulación de dinamización de columnas
+# Anulación de dinamización de columnas (Unpivot columns)
 La anulación de dinamización es una característica útil de Power BI. Se puede usar esta característica con datos de cualquier origen de datos, pero lo más frecuente es usarlo al importar datos desde Excel. En el ejemplo siguiente se muestra un documento de Excel de ejemplo con datos de ventas.
 
 ![image](https://user-images.githubusercontent.com/11634026/185404080-24dd9b09-def1-4e50-b623-a697da7b61b0.png)
