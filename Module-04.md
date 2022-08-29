@@ -123,7 +123,7 @@ Un ejemplo de relación uno a uno sería si tuviera productos e identificadores 
 
 ![image](https://user-images.githubusercontent.com/11634026/183769689-cb2cbea7-0cf5-44d3-be3b-ecee5d99e12f.png)
 
-> Relación de varios a varios (*.*):
+> Relación de varios a varios ( * . * ):
 
 * Describe una relación en la que muchos valores son comunes entre dos tablas.
 
