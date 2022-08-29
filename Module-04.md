@@ -94,7 +94,7 @@ Al seleccionar Marcar como tabla de fechas se quitarán las jerarquías generada
 # Uso de relaciones y cardinalidad
 A diferencia de otros sistemas de administración de bases de datos, Power BI tiene el concepto de direccionalidad para una relación. Esta direccionalidad desempeña un papel importante en el filtrado de datos entre varias tablas.
 
-![image](https://user-images.githubusercontent.com/11634026/185418308-9f67e4cf-86e7-42f9-8d27-556d4683c3fa.png
+![image](https://user-images.githubusercontent.com/11634026/185418308-9f67e4cf-86e7-42f9-8d27-556d4683c3fa.png)
 
 ## Relaciones
 A continuación se muestran diferentes tipos de relaciones que encontrará en Power BI.
