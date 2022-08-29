@@ -62,7 +62,7 @@ Puede cambiar el nombre de la columna Attribute a Year y la columna Value a Sale
 
 La anulación de dinamización simplifica el proceso de creación de medidas DAX en los datos posteriormente. Al completar este proceso, ahora ha creado una forma más sencilla de segmentar los datos con las columnas Year y Month.
 
-# Columnas dinámicas 
+# Columnas dinámicas (Pivot columns)
 Si los datos a los que se van a dar forma son planos (es decir, tienen mucho detalle pero no se organizan ni agrupan de ninguna manera), la falta de estructura puede complicar la capacidad de identificar patrones en estos datos.
 
 Puede usar la característica Columna dinámica para convertir los datos planos en una tabla que contenga un valor agregado para cada valor único de una columna. Por ejemplo, tal vez se quiera usar esta característica para resumir los datos mediante funciones matemáticas diferentes, como  Recuento, Mínimo, Máximo, Mediana, Media o Suma. 
