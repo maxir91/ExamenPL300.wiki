@@ -200,7 +200,7 @@ Existen otras maneras de optimizar el rendimiento de las consultas en Power BI, 
 
 * _**Usar consultas SQL nativas**_. Cuando use DirectQuery para las bases de datos SQL, como el caso de nuestro escenario, asegúrese de no extraer datos de procedimientos almacenados o expresiones de tabla común (CTE).
 
-* _**Separar la fecha y la hora, si están enlazadas**_. Si alguna de las tablas tiene columnas que combinan la fecha y la hora, asegúrese de separarlas en columnas distintas antes de importarlas en Power BI. De esta manera, aumentarán las capacidades de compresión.
+> * _**Separar la fecha y la hora, si están enlazadas**_. Si alguna de las tablas tiene columnas que combinan la fecha y la hora, asegúrese de separarlas en columnas distintas antes de importarlas en Power BI. De esta manera, aumentarán las capacidades de compresión.
 
 ![image](https://user-images.githubusercontent.com/11634026/183396212-2d2d7705-4e1a-460f-badb-ebc22b0c7a35.png)
 
