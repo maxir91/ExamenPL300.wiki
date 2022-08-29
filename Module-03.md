@@ -137,7 +137,7 @@ Otra incidencia con el hecho de tener un tipo de datos incorrecto aplicado en un
 ![image](https://user-images.githubusercontent.com/11634026/185406762-32a3eca8-b6cd-4907-8f3e-684bae413426.png)
 
 ## Cambio del tipo de datos de columna
-El tipo de datos de una columna se puede cambiar en dos lugares: en el Editor de Power Query y en la vista Informe de Power BI Desktop mediante las herramientas de columna. Es mejor cambiar el tipo de datos en el Editor de Power Query antes de cargar los datos.
+El tipo de datos de una columna se puede cambiar en dos lugares: en el Editor de Power Query y en la vista Informe de Power BI Desktop mediante las herramientas de columna. _**Es mejor cambiar el tipo de datos en el Editor de Power Query antes de cargar los datos.**_
 
 ### Cambio en el Editor de Power Query
 En el Editor de Power Query, se puede cambiar el tipo de datos de columna de dos maneras. Una forma consiste en seleccionar la columna en la que ocurre la incidencia, luego Tipo de datos en la pestaña Transformar y, por último, el tipo de datos correcto en la lista.
