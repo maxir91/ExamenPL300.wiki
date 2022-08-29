@@ -109,7 +109,7 @@ La obtención de datos de cubos de Azure Analysis Services es similar a la obten
 
 Las principales diferencias entre los cubos de Azure Analysis Services y SQL Server son estas:
 
-* Los cubos de Analysis Services ya tienen cálculos.
+* _**Los cubos de Analysis Services ya tienen cálculos.**_
 
 * Si no necesita una tabla completa, puede consultar los datos directamente. En lugar de usar Transact-SQL (T-SQL) para consultar los datos, como haría en SQL Server, puede usar expresiones multidimensionales (MDX) o expresiones de análisis de datos (DAX).
 
