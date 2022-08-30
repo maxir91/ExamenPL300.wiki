@@ -29,12 +29,12 @@ Para acceder a la configuración de la página, seleccione el espacio en blanco 
 Es posible que quiera usar una combinación de objetos visuales en el informe, como tarjetas, gráficos, tablas, segmentaciones, etc. Es importante usar el número correcto de objetos visuales en una página y, luego, ajustar su tamaño y colocarlos estratégicamente.
 
 ## Número de objetos visuales
-Tenga en cuenta el número de objetos visuales (incluidas las segmentaciones) que quiere usar en cada página del informe. El uso de más objetos visuales puede tener un efecto opuesto al que intenta conseguir. Un mayor número de objetos visuales puede hacer que el informe parezca abarrotado y que los usuarios se vean abrumados porque no saben dónde centrar la atención. Además, los objetos visuales son un factor clave del rendimiento del informe, ya que contribuyen a los problemas de rendimiento. Cuantos menos objetos visuales use, mejor será el rendimiento.
+Tenga en cuenta el número de objetos visuales (incluidas las segmentaciones) que quiere usar en cada página del informe. El uso de más objetos visuales puede tener un efecto opuesto al que intenta conseguir. Un mayor número de objetos visuales puede hacer que el informe parezca abarrotado y que los usuarios se vean abrumados porque no saben dónde centrar la atención. Además, los objetos visuales son un factor clave del rendimiento del informe, ya que contribuyen a los problemas de rendimiento. _**Cuantos menos objetos visuales use, mejor será el rendimiento**_.
 Es mejor limitar el número de objetos visuales que se usa en una página. Examine cada objeto visual y pregúntese si es necesario. Si un objeto visual no agrega valor para el público, no debería usarlo en el informe.
 En lugar de usar varios objetos visuales, puede proporcionar la información de otras formas, como páginas de obtención de detalles e información sobre herramientas de la página del informe.
 
 ## Colocación de objetos visuales
-Se recomienda colocar el objeto visual más importante en la esquina superior izquierda del informe, ya que los usuarios del informe probablemente van a leer de izquierda a derecha y de arriba abajo. También es posible que quiera colocar el logotipo de la organización en esta área o cerca de ella. Luego puede organizar los demás objetos visuales en consecuencia.
+_**Se recomienda colocar el objeto visual más importante en la esquina superior izquierda del informe**_, ya que los usuarios del informe probablemente van a leer de izquierda a derecha y de arriba abajo. También es posible que quiera colocar el logotipo de la organización en esta área o cerca de ella. Luego puede organizar los demás objetos visuales en consecuencia.
 
 ## Tamaño de los objetos visuales
 Al agregar un objeto visual a un informe, Power BI determina su tamaño de forma predeterminada. Puede cambiar el tamaño del objeto visual para asegurarse de que presenta la información mostrada de forma óptima.
