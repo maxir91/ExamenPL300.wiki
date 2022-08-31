@@ -1,4 +1,4 @@
-# Introducción a los paneles
+# Introducción a los paneles (Dashboards)
 Los paneles de Microsoft Power BI son diferentes de los informes de Power BI. 
 Los _**paneles**_ permiten a los consumidores de los informes crear un único artefacto de datos dirigidos que se personaliza solo para ellos. Los paneles pueden constar de objetos visuales anclados que se toman de informes distintos. 
 Donde _**un informe de Power BI usa datos de un único conjunto de datos**_, _**un panel de Power BI puede contener objetos visuales de distintos conjuntos de datos**_.
