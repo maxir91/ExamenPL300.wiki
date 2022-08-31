@@ -90,13 +90,16 @@ Link: https://www.testpreptraining.com/analyzing-data-with-microsoft-power-bi-da
 
 # Microsoft PL-300 Exam Topics
 
-![image](https://user-images.githubusercontent.com/11634026/183422820-761d3762-bcd4-4213-922c-e4b6619df79e.png)
+![image](https://user-images.githubusercontent.com/11634026/187781239-c46cd5c2-a282-4b4e-8d61-30f682f783be.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183422849-e40bd5fd-2f7d-448e-a101-e86257bb4441.png)
+![image](https://user-images.githubusercontent.com/11634026/187781276-2b117883-9d93-4152-b0e1-0458f141a64f.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183422888-ea6ff4cd-5cde-4de9-9f31-29ed13bb03dd.png)
+![image](https://user-images.githubusercontent.com/11634026/187781305-50817093-51b0-4708-a6da-a393f10f4ba4.png)
 
-![image](https://user-images.githubusercontent.com/11634026/183422923-e42a97ac-217a-4026-a360-b40533d3da55.png)
+![image](https://user-images.githubusercontent.com/11634026/187781338-f493a70e-6dc3-4ad1-976d-0feb6c2d8ec1.png)
 
-Referencia
-https://www.study4exam.com/microsoft/syllabus/pl-300
+![image](https://user-images.githubusercontent.com/11634026/187781374-c00d82ba-ffe9-45f7-950e-3f0cf00db1ba.png)
+
+![image](https://user-images.githubusercontent.com/11634026/187781400-900da68f-d6f0-4b32-83a2-0e67da5ef347.png)
+
+Link: https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RWREll
