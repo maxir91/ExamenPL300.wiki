@@ -107,7 +107,7 @@ Leer los datos almacenados en los flujos de trabajo del área de trabajo | ✔�
 
 2: Los usuarios con los roles _**Colaborador**_ y _**Visor**_ también pueden compartir elementos en un área de trabajo si tienen permisos para volver a compartir.
 
-3: Para copiar un informe en otra área de trabajo, y para crearlo en un área de trabajo en función de un conjunto de datos de esta área de trabajo, necesita el [permiso de compilación para el conjunto de datos](https://docs.microsoft.com/es-es/power-bi/connect-data/service-datasets-build-permissions). En el caso de los conjuntos de datos del área de trabajo original, si tiene al menos el rol _**Colaborador**_, tendrá automáticamente permiso de compilación mediante el rol de área de trabajo. Vea [Copia de informes desde otras áreas de trabajo](https://docs.microsoft.com/es-es/power-bi/connect-data/service-datasets-copy-reports) para obtener más información.
+3: Para copiar un informe en otra área de trabajo, y para crearlo en un área de trabajo en función de un conjunto de datos de esta área de trabajo, necesita el [permiso de compilación para el conjunto de datos](https://docs.microsoft.com/es-es/power-bi/connect-data/service-datasets-build-permissions). En el caso de los conjuntos de datos del área de trabajo original, si tiene al menos el rol _**Colaborador**_, tendrá automáticamente permiso de compilación mediante el rol de área de trabajo.
 
 4: Tenga en cuenta que también necesita permisos en la puerta de enlace. Estos permisos se administran en otro lugar, independientemente de los roles y los permisos del área de trabajo. Vea [Administración de una puerta de enlace local](https://docs.microsoft.com/es-ES/data-integration/gateway/service-gateway-manage) para más información.
 
