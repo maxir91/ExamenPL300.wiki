@@ -192,7 +192,7 @@ Cuando trabaja en la nube e interactúa con un elemento que está conectado a un
 Con la característica Caché de consultas, puede usar los servicios de almacenamiento en caché locales del servicio Power BI para procesar los resultados de la consulta. En lugar de basarse en el conjunto de datos para calcular las consultas, lo que en caso de sobrecarga puede reducir el rendimiento, puede usar recursos en la nube en las capacidades Premium del servicio Power BI para cargar el informe y, por tanto, garantizar un rendimiento constante. 
 
 ## Almacenamiento en caché de consultas 
-_**Caché de consultas es una característica de almacenamiento en caché local que mantiene los resultados por usuario y por informe. Se trata de un servicio que solo está disponible para los usuarios con Power BI Premium o Power BI Embedded.  **_
+_**Caché de consultas es una característica de almacenamiento en caché local que mantiene los resultados por usuario y por informe. Se trata de un servicio que solo está disponible para los usuarios con Power BI Premium o Power BI Embedded.**_
 
 Cuando se usa el almacenamiento en caché de consultas, los resultados de la consulta solo son específicos para el usuario, y solo se puede usar el almacenamiento en caché de consultas en una página específica de un informe. El uso de la caché de consultas tiene varias ventajas:  
 
