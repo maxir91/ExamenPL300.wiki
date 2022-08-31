@@ -189,7 +189,7 @@ Cuando el informe de métricas de uso esté listo para su visualización, recibi
 
 * _**Total views and shares ranking (Clasificación por número total de vistas y recursos compartidos)**_ (compara el comportamiento del informe con el de otros informes de la aplicación).
 
-*_** Views by Users (Vistas por usuarios)**_ (incluye detalles sobre cada usuario específico que vio el panel).
+* _**Views by Users (Vistas por usuarios)**_ (incluye detalles sobre cada usuario específico que vio el panel).
 
 También puede filtrar por el método de distribución del informe (por ejemplo, mediante uso compartido o directamente en el área de trabajo) y el tipo de plataforma (por ejemplo, móvil o web).
 
