@@ -124,6 +124,52 @@ https://support.microsoft.com/en-us/office/pivot-columns-power-query-abc9c8da-3b
 ## Anexar (Append) o Combinar (Merge) consultas.
 https://biist.pro/__trashed-2
 
+## Perfil, Calidad y Distribucion de los datos
+https://www.thepoweruser.com/es/2019/08/13/perfil-calidad-y-distribucion-de-datos-en-power-bi-power-query/
+
+## Cardinalidad / Direccion de filtros cruzados
+https://www.kaitsconsulting.com/administrar-relacion-en-power-bi-desktop/
+
+## Dimensiones realizadoras de roles (Role-playing dimensions)	
+https://docs.microsoft.com/es-es/power-bi/guidance/star-schema#role-playing-dimensions
+
+## Contexto
+https://interactivechaos.com/es/manual/tutorial-de-power-bi/el-contexto
+
+## Creación de medidas de suma parcial (Additive, Semi-Additive and No-Additive Measures)
+https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/
+
+https://medium.com/@gdceccarini/what-are-additive-semi-additive-and-non-additive-measures-8c2eb50759f3
+
+## DAX
+
+### Time Intelligence 
+https://interactivechaos.com/es/recursos-educativos/funciones-dax?title=&field_funcion_dax_categoria_value%5B%5D=Funciones+de+inteligencia+de+tiempo
+
+### Filtros
+https://interactivechaos.com/es/recursos-educativos/funciones-dax?title=&field_funcion_dax_categoria_value%5B%5D=Funciones+de+filtro
+
+https://cartasdax.com/categorias/
+
+## Clave subrogadas
+https://www.businessintelligence.info/serie-dwh/claves-subrogadas.html#:~:text=Una%20clave%20subrogada%20es%20un,Preferiblemente%2C%20un%20entero%20autoincremental.
+
+## Interacción de Relaciones (Filtrar, Resaltar o Ninguno)
+https://docs.microsoft.com/es-es/power-bi/create-reports/service-reports-visual-interactions?tabs=powerbi-desktop#enable-the-visual-interaction-controls
+
+## Tipo y Uso de distintos graficos
+https://docs.microsoft.com/es-es/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a
+
+## Jerarquias
+https://docs.microsoft.com/es-es/power-bi/consumer/end-user-drill
+
+# Guia Power BI
+https://interactivechaos.com/es/manual/tutorial-de-power-bi
+
+
+
+
+
 
 
 
