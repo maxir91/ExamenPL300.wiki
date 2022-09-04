@@ -103,3 +103,27 @@ Link: https://www.testpreptraining.com/analyzing-data-with-microsoft-power-bi-da
 ![image](https://user-images.githubusercontent.com/11634026/187781400-900da68f-d6f0-4b32-83a2-0e67da5ef347.png)
 
 Link: https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RWREll
+
+# Material adicional
+
+## Import Vs. DirectQuery Vs. Dual Vs. Live
+https://vandalytic.com/tutorial-power-bi-importar-vs-direct-query-live/
+
+## Plegado de COnsultas (Query Folding)
+https://www.thepoweruser.com/es/2019/03/19/lazy-evaluation-query-folding-in-power-bi-power-query/
+
+## Pivot y Unpivot
+https://aprendebi.wordpress.com/2017/07/31/pivot-and-unpivot-con-power-bi/
+
+### Unpivot
+https://support.microsoft.com/en-us/office/unpivot-columns-power-query-0f7bad4b-9ea1-49c1-9d95-f588221c7098
+
+### Pivot
+https://support.microsoft.com/en-us/office/pivot-columns-power-query-abc9c8da-3be9-44c4-886e-0be331ab387a
+
+## Anexar (Append) o Combinar (Merge) consultas.
+https://biist.pro/__trashed-2
+
+
+
+
