@@ -118,7 +118,7 @@ Al seleccionar Analysis Services, se le solicitará la dirección del servidor y
 
 ![image](https://user-images.githubusercontent.com/11634026/185244288-8c9dd53c-afd0-4f2e-841d-7c694ceb70fb.png)
 
-El uso de la opción Conectar en directo ayuda a mantener los datos y los cálculos de DAX en su ubicación original, sin necesidad de importarlos todos en Power BI. Azure Analysis Services puede tener una programación de actualización rápida, lo que significa que, cuando se actualizan los datos en el servicio, los informes de Power BI se actualizan de inmediato, sin que haya que iniciar una programación de actualización de Power BI. Este proceso puede mejorar la pertinencia de los datos del informe.
+El uso de la opción Conectar en directo ayuda a mantener los datos y los cálculos de DAX en su ubicación original, sin necesidad de importarlos todos en Power BI. _**Azure Analysis Services puede tener una programación de actualización rápida, lo que significa que, cuando se actualizan los datos en el servicio, los informes de Power BI se actualizan de inmediato, sin que haya que iniciar una programación de actualización de Power BI**_. Este proceso puede mejorar la pertinencia de los datos del informe.
 
 ![image](https://user-images.githubusercontent.com/11634026/183395888-4f73a8fc-f649-473c-8e8f-50f4d69042a2.png)
 
