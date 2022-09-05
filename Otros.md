@@ -1,3 +1,6 @@
+# Intro PL - 300
+https://docs.microsoft.com/es-es/shows/exam-readiness-zone/preparing-for-pl-300-prepare-the-data-1-of-4
+
 # Tipos de Licencia PBI
 https://dataloop.dev/caracteristicas-y-tipos-de-licenciamiento-de-power-bi/
 
@@ -207,12 +210,3 @@ https://docs.microsoft.com/es-es/power-bi/enterprise/service-admin-rls
 
 # Guia Power BI
 https://interactivechaos.com/es/manual/tutorial-de-power-bi
-
-
-
-
-
-
-
-
-
