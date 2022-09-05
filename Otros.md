@@ -178,11 +178,36 @@ https://docs.microsoft.com/es-es/power-bi/paginated-reports/paginated-reports-do
 
 https://docs.microsoft.com/es-es/power-bi/report-server/quickstart-create-paginated-report
 
+## Roles Area de trabajo
+[Análisis de series temporales](https://docs.microsoft.com/es-es/power-bi/collaborate-share/service-roles-new-workspaces#workspace-roles)
 
+## Metricas de uso
+https://docs.microsoft.com/es-es/power-bi/collaborate-share/service-modern-usage-metrics#which-metrics-are-reported
 
+## Canalizacion de implementacion
+https://docs.microsoft.com/es-es/power-bi/create-reports/deployment-pipelines-process
+
+## Etiquetas de confidencialidad
+https://docs.microsoft.com/es-es/power-bi/enterprise/service-security-apply-data-sensitivity-labels
+
+## Parametros
+https://evamarcote.com/como-usar-los-parametros-en-power-bi/
+
+## Parametro What-If
+https://blogvisionarios.com/articulos-data/como-crear-parametros-what-if-en-power-bi/
+
+## Promocion y Certificacion de Conjuntos de Datos
+https://aglaia.es/blog/power-bi/certificar-y-promocionar-contenido/
+
+## GateWay Personal Vs. OnPremise
+https://powerbidocs.com/2021/02/22/personal-vs-on-premises-data-gateway-standard/
+
+## RLS
+https://docs.microsoft.com/es-es/power-bi/enterprise/service-admin-rls
 
 # Guia Power BI
 https://interactivechaos.com/es/manual/tutorial-de-power-bi
+
 
 
 
