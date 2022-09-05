@@ -163,6 +163,24 @@ https://docs.microsoft.com/es-es/power-bi/visuals/power-bi-visualization-types-f
 ## Jerarquias
 https://docs.microsoft.com/es-es/power-bi/consumer/end-user-drill
 
+## Diferencia entre Informes y Paneles (Dashboard)
+https://powerbibogota.wordpress.com/2020/11/29/powerbi-servicio-diferencias-entre-informe-y-panel/
+
+https://sumamoos.com/blog/power-bi-paneles-e-informes/#:~:text=Un%20panel%20permite%20anclar%20p%C3%A1ginas,ofrece%20el%20uso%20de%20filtros.
+
+## Alertas de Datos
+https://docs.microsoft.com/es-es/power-bi/consumer/end-user-alerts
+
+## Reportes Paginados
+https://www.abd.es/2021/10/power-bi-y-los-informes-paginados/
+
+https://docs.microsoft.com/es-es/power-bi/paginated-reports/paginated-reports-download-rdl?source=recommendations
+
+https://docs.microsoft.com/es-es/power-bi/report-server/quickstart-create-paginated-report
+
+
+
+
 # Guia Power BI
 https://interactivechaos.com/es/manual/tutorial-de-power-bi
 
