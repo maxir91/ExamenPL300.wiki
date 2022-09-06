@@ -25,12 +25,12 @@ Usar el lenguaje SQL es una forma eficaz de crear una columna, ya que de este mo
 
 * Cree una columna calculada con DAX en Power BI Desktop.
 
-Las columnas calculadas se materializan en la extensión de archivo. pbix de Power BI, lo que significa que cada vez que se agrega una columna calculada, se aumenta el tamaño del archivo global. 
-Tener demasiadas columnas calculadas ralentizará el rendimiento y hará que se alcance antes el tamaño máximo de archivo de Power BI.
-Cuando se crea una columna calculada mediante DAX, no es necesario actualizar el conjunto de datos para ver la nueva columna. En el resto de métodos, necesitaría una actualización para ver los cambios.
-La columna calculada DAX no se comprime tan bien como los otros métodos. Los demás tipos de columna se comprimen, lo que hace que el archivo. pbix sea más pequeño y el rendimiento normalmente sea mejor.
-Además, una manera de evitar el uso de una columna calculada es usar una de las funciones X, como SUMX, COUNTX, MINX.
-Estas funciones permiten crear medidas que son conscientes de los datos de filas individuales y calculan los totales en función de los totales de la fila. Estas funciones se denominan funciones de iterador porque, aunque se usan en medidas, recorren en iteración las filas individuales para realizar los cálculos. _**Una función X funcionará mejor y usará menos espacio en disco que una columna calculada.**_
+> Las columnas calculadas se materializan en la extensión de archivo. pbix de Power BI, lo que significa que cada vez que se agrega una columna calculada, se aumenta el tamaño del archivo global. 
+> Tener demasiadas columnas calculadas ralentizará el rendimiento y hará que se alcance antes el tamaño máximo de archivo de Power BI.
+> Cuando se crea una columna calculada mediante DAX, no es necesario actualizar el conjunto de datos para ver la nueva columna. En el resto de métodos, necesitaría una actualización para ver los cambios.
+> La columna calculada DAX no se comprime tan bien como los otros métodos. Los demás tipos de columna se comprimen, lo que hace que el archivo. pbix sea más pequeño y el rendimiento normalmente sea mejor.
+> Además, una manera de evitar el uso de una columna calculada es usar una de las funciones X, como SUMX, COUNTX, MINX.
+> Estas funciones permiten crear medidas que son conscientes de los datos de filas individuales y calculan los totales en función de los totales de la fila. Estas funciones se denominan funciones de iterador porque, aunque se usan en medidas, recorren en iteración las filas individuales para realizar los cálculos. _**Una función X funcionará mejor y usará menos espacio en disco que una columna calculada.**_
 
 # Diferencias entre una columna calculada y una medida
 _**La diferencia fundamental entre una columna calculada y una medida es que una columna calculada crea un valor para cada fila de una tabla.**_ Por ejemplo, si la tabla tiene 1000 filas, tendrá 1000 valores en la columna calculada. Los valores de las columna calculada se almacenan en el archivo .pbix de Power BI. Cada columna calculada aumentará el espacio que se usa en ese archivo y, potencialmente, aumentará el tiempo de actualización.
