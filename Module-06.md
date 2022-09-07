@@ -229,7 +229,7 @@ Un procedimiento recomendado consiste en importar los datos en Power BI Desktop,
 ## Comportamiento de las conexiones de DirectQuery
 Cuando se usa DirectQuery para conectarse a los datos de Power BI Desktop, la conexión se comporta de esta forma:
 
-* Al usar inicialmente la característica Obtener datos de Power BI Desktop, se selecciona el origen. Si se conecta a un origen relacional, puede seleccionar un conjunto de tablas y cada una de ellas definirá una consulta que devuelve un conjunto de datos de forma lógica. Si selecciona un origen multidimensional, como SAP BW, solo puede seleccionar el origen.
+* Al usar inicialmente la característica Obtener datos de Power BI Desktop, se selecciona el origen. Si se conecta a un origen relacional, puede seleccionar un conjunto de tablas y cada una de ellas definirá una consulta que devuelve un conjunto de datos de forma lógica. _**Si selecciona un origen multidimensional, como SAP BW, solo puede seleccionar el origen.**_
 
 * _**Al cargar los datos, no se importan en Power BI Desktop; solo se carga el esquema**_. Al crear un objeto visual dentro de Power BI Desktop, se envían consultas al origen subyacente para recuperar los datos necesarios. El tiempo que se tarda en actualizar el objeto visual depende del rendimiento del origen de datos subyacente.
 
