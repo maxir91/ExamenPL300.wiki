@@ -141,13 +141,13 @@ Entre las opciones de Power Query se incluyen las siguientes:
 
 > 1) _**Calidad de columnas**_: determina qué porcentaje de elementos de la columna son válidos, tienen errores o están vacíos. Si el porcentaje válido no es 100, debe investigar el motivo, corregir los errores y rellenar los valores vacíos.
 
-> 2) _**Distribución de columnas**_: identifica el número de elementos distintos que tiene y el número de elementos únicos. Esta información es útil cuando se quiere identificar la cardinalidad de una columna. Lo investigará más adelante en este módulo.
+> 2) _**Distribución de columnas**_: identifica el número de elementos distintos que tiene y el número de elementos únicos. Esta información es útil cuando se quiere identificar la cardinalidad de una columna.
 
 > 3) _**Perfil de columna**_: muestra más estadísticas de la columna y un gráfico en el que se muestra la distribución de los elementos únicos.
 
 ![image](https://user-images.githubusercontent.com/11634026/185497533-536dbf7f-dd1c-437e-affc-ad3a744d4f18.png)
 
-Otros metadatos que debe tener en cuenta son la información sobre la totalidad del modelo de datos, como el tamaño de archivo y las frecuencias de actualización de los datos. Estos metadatos se pueden encontrar en el archivo de Power BI Desktop asociado (.pbix). Los datos que se cargan en Power BI Desktop se comprimen y almacenan en el disco mediante el motor de almacenamiento VertiPaq. El tamaño del modelo de datos tiene un impacto directo sobre su rendimiento; un modelo de datos de menor tamaño usa menos recursos (memoria) y aumenta la velocidad de las actualizaciones de datos, los cálculos y la representación de los objetos visuales en los informes.
+Otros metadatos que debe tener en cuenta son la información sobre la totalidad del modelo de datos, como el _**tamaño de archivo**_ y las _**frecuencias de actualización de los datos**_. Estos metadatos se pueden encontrar en el archivo de Power BI Desktop asociado (.pbix). _**Los datos que se cargan en Power BI Desktop se comprimen y almacenan en el disco mediante el motor de almacenamiento VertiPaq**_. El tamaño del modelo de datos tiene un impacto directo sobre su rendimiento; un modelo de datos de menor tamaño usa menos recursos (memoria) y aumenta la velocidad de las actualizaciones de datos, los cálculos y la representación de los objetos visuales en los informes.
 
 # Característica Fecha y hora automáticas
 Otro elemento que se debe tener en cuenta al optimizar el rendimiento es la opción Fecha y hora automáticas de Power BI Desktop. De forma predeterminada, esta característica está habilitada globalmente, lo que significa que _**Power BI Desktop crea automáticamente una tabla calculada oculta para cada columna de fecha, siempre que se cumplan determinadas condiciones. Las nuevas tablas ocultas se agregan a las que ya existen en el conjunto de datos**_.
