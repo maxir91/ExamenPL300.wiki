@@ -6,7 +6,7 @@ Power BI Desktop tiene varias funciones DAX que puede usar para obtener estadís
 
 ![image](https://user-images.githubusercontent.com/11634026/183416829-9f0e1ee2-b453-43bc-8286-e72fdd53fd5c.png)
 
-> _** Pero para evitar problemas de rendimiento, es mejor crear manualmente las medidas estadísticas mediante funciones DAX para calcular el promedio, la suma, el valor mínimo o máximo, etc.**_
+> _**Pero para evitar problemas de rendimiento, es mejor crear manualmente las medidas estadísticas mediante funciones DAX para calcular el promedio, la suma, el valor mínimo o máximo, etc.**_
 
 > Average Qty =
 > AVERAGE ( Sales[Order Qty] )
