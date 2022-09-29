@@ -213,3 +213,6 @@ https://interactivechaos.com/es/manual/tutorial-de-power-bi
 
 # Large datasets in Power BI Premium
 https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-large-models
+
+# Testing Power BI Premium Features With Power BI Embedded
+https://blog.crossjoin.co.uk/2018/10/14/testing-power-bi-premium-features-with-power-bi-embedded/
