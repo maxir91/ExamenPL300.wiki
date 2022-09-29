@@ -210,3 +210,6 @@ https://docs.microsoft.com/es-es/power-bi/enterprise/service-admin-rls
 
 # Guia Power BI
 https://interactivechaos.com/es/manual/tutorial-de-power-bi
+
+# Large datasets in Power BI Premium
+https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-large-models
