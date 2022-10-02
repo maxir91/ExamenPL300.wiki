@@ -216,3 +216,6 @@ https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-large-mode
 
 # Testing Power BI Premium Features With Power BI Embedded
 https://blog.crossjoin.co.uk/2018/10/14/testing-power-bi-premium-features-with-power-bi-embedded/
+
+# Format Date
+https://www.linkedin.com/posts/helenrmwall_powerbi-dax-cheatsheet-activity-6982176495393796096-PC8o?utm_source=share&utm_medium=member_desktop
