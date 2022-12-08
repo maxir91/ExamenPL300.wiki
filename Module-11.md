@@ -21,8 +21,6 @@ De forma predeterminada, _**estos usuarios son los administradores del área de 
 
 ![image](https://user-images.githubusercontent.com/11634026/183419326-8002e334-e6ab-4781-8b64-ae5bfaa719c2.png)
 
-De forma predeterminada, estos usuarios son los administradores del área de trabajo, pero también puede agregar usuarios específicos. También puede agregar esta área de trabajo a una instancia concreta de OneDrive y elegir si esta área de trabajo formará parte de una capacidad dedicada. Las capacidades dedicadas son características de Power BI Premium que garantizan que el área de trabajo tenga sus propios recursos computacionales, en lugar de compartir recursos con otros usuarios.
-
 # Asignación de roles de área de trabajo
 Los roles del área de trabajo le permiten designar quién puede hacer lo que se encuentra dentro de un área de trabajo.
 
