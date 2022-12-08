@@ -54,11 +54,11 @@ Al importar los datos en Power Query, tendrán un aspecto similar al de la image
 
 ![image](https://user-images.githubusercontent.com/11634026/185404240-5250dff0-3a41-4ad7-9469-d55e60347f2c.png)
 
-Después, cambie el nombre de la primera columna a Month. No se ha etiquetado correctamente el nombre de esta columna porque el encabezado de Excel etiquetaba las columnas 2018 y 2019. Resalte las columnas 2018 y 2019, seleccione la pestaña Transformar en Power Query y, después, Anular dinamización.
+Después, cambie el nombre de la primera columna a Month. No se ha etiquetado correctamente el nombre de esta columna porque el encabezado de Excel etiquetaba las columnas 2018 y 2019. _**Resalte las columnas 2018 y 2019, seleccione la pestaña Transformar en Power Query y, después, Anular dinamización.**_
 
 ![image](https://user-images.githubusercontent.com/11634026/185404333-754a56c7-c30b-4035-832a-24979fd08f53.png)
 
-Puede cambiar el nombre de la columna Attribute a Year y la columna Value a SalesAmount.
+_**Puede cambiar el nombre de la columna Attribute a Year y la columna Value a SalesAmount.**_
 
 La anulación de dinamización simplifica el proceso de creación de medidas DAX en los datos posteriormente. Al completar este proceso, ahora ha creado una forma más sencilla de segmentar los datos con las columnas Year y Month.
 
