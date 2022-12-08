@@ -90,8 +90,8 @@ Después de seleccionar Anclar elemento activo, se le redirigirá a una ventana 
 
 ![image](https://user-images.githubusercontent.com/11634026/183414166-df510cc1-9105-443c-bafb-4170fd7899fc.png)
 
-Cualquier cambio que realice en el informe de vales se mostrará automáticamente en el panel cuando se actualice la página. En Power BI Desktop, se pueden realizar cambios en los objetos visuales o datos según sea necesario y, después, implementarlos en el archivo adecuado del área de trabajo, que actualizará el informe y también el panel de forma simultánea.
-Ahora ha obtenido información sobre cómo anclar objetos visuales como iconos individuales y como páginas de informe activas completas. 
+_**Cualquier cambio que realice en el informe de vales se mostrará automáticamente en el panel cuando se actualice la página. En Power BI Desktop, se pueden realizar cambios en los objetos visuales o datos según sea necesario y, después, implementarlos en el archivo adecuado del área de trabajo, que actualizará el informe y también el panel de forma simultánea.**_
+_**Ahora ha obtenido información sobre cómo anclar objetos visuales como iconos individuales y como páginas de informe activas completas.**_
 
 > _**Advertencia: Los paneles están diseñados para ser una colección de varios orígenes, no solo como un "panel de inicio" para los informes. Se recomienda anclar, sobre todo, en el nivel de icono y, si es necesario, también se puede anclar la página de informe completa.**_
 
