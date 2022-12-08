@@ -82,7 +82,7 @@ La primera tarea para marcar la tabla como la tabla de fechas oficial consiste e
 
 ![image](https://user-images.githubusercontent.com/11634026/183767083-ff4089fe-7cf2-4089-939c-810c97df4e41.png)
 
-_**Al marcar la tabla como una tabla de fechas, Power BI realiza validaciones para asegurarse de que los datos no contienen valores NULL, son únicos y contienen valores de fecha continuos a lo largo de un período. **_
+_**Al marcar la tabla como una tabla de fechas, Power BI realiza validaciones para asegurarse de que los datos no contienen valores NULL, son únicos y contienen valores de fecha continuos a lo largo de un período.**_
 También puede elegir columnas específicas de la tabla para marcarlas como la fecha, lo que puede resultar útil si tiene muchas columnas dentro de la tabla. Haga clic con el botón derecho en la tabla, seleccione Marcar como tabla de fechas y después Configuración de la tabla de fechas.
 
 ![image](https://user-images.githubusercontent.com/11634026/183767132-1f24e978-457a-4162-913f-e3b1db4dd57d.png)
