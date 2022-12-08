@@ -15,7 +15,7 @@ La primera tarea consiste en crear un área de trabajo mediante estos pasos:
 
 5) En el menú desplegable Avanzado, puede crear una lista de contactos de usuarios que recibirán notificaciones en caso de que se produzcan problemas con el área de trabajo.
 
-De forma predeterminada, estos usuarios son los administradores del área de trabajo, pero también puede agregar usuarios específicos. También puede agregar esta área de trabajo a una instancia concreta de OneDrive y elegir si esta área de trabajo formará parte de una capacidad dedicada. Las capacidades dedicadas son características de _**Power BI Premium**_ que garantizan que el área de trabajo tenga sus propios recursos computacionales, en lugar de compartir recursos con otros usuarios.
+De forma predeterminada, _**estos usuarios son los administradores del área de trabajo**_, pero también puede agregar usuarios específicos. También puede agregar esta área de trabajo a una instancia concreta de OneDrive y elegir si esta área de trabajo formará parte de una capacidad dedicada. Las capacidades dedicadas son características de _**Power BI Premium**_ que garantizan que el área de trabajo tenga sus propios recursos computacionales, en lugar de compartir recursos con otros usuarios.
 
 6) Una vez que haya rellenado los campos correspondientes en la ventana Crear un área de trabajo, seleccione Guardar.
 
