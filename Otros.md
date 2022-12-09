@@ -16,130 +16,178 @@ Link: https://www.testpreptraining.com/analyzing-data-with-microsoft-power-bi-da
 
 # Material adicional
 
-# Tipos de Licencia PBI
+
+Tipos Licencia PBI
 https://dataloop.dev/caracteristicas-y-tipos-de-licenciamiento-de-power-bi/
 
-# Perfiles de datos
-https://powerbidocs.com/2021/03/02/column-quality-column-distribution-column-profile/
-
+Perfil de los datos
 https://www.thepoweruser.com/es/2019/08/13/perfil-calidad-y-distribucion-de-datos-en-power-bi-power-query/
 
-# Función percentil (DAX)
+Funcion Percentil (Dax y la funcion Analitica del grafico)
 https://dash-intel.com/powerbi/statistical_functions_percentile.php
 
-# Power Apps en Power BI
-https://docs.microsoft.com/en-us/power-apps/maker/canvas-apps/powerapps-custom-visual
+Power Apps en Power BI
+https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/powerapps-custom-visual
 
-# Group type to Bin / Group type to List
-https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-grouping-and-binning
+Modo de conexion (Import, DirectQuery, Live y Dual)
+https://powerbibogota.wordpress.com/2021/02/05/powerbi-direct-query-import-query-live-conecction-compuesto-cual-metodo-de-conexion-de-datos-utilizar/
 
-# Deploying a personal data gateway
-https://docs.microsoft.com/en-us/power-bi/connect-data/refresh-data
+https://www.kaitsconsulting.com/conexion-power/
 
-## Import Vs. DirectQuery Vs. Dual Vs. Live
 https://vandalytic.com/tutorial-power-bi-importar-vs-direct-query-live/
 
-## Plegado de Consultas (Query Folding)
+Plega de consultas (Query Folding)
 https://www.thepoweruser.com/es/2019/03/19/lazy-evaluation-query-folding-in-power-bi-power-query/
 
-## Pivot y Unpivot
+https://powerbi.microsoft.com/en-us/blog/incremental-refresh-query-folding/ 
+
+Pivot y Unpivot Columns
 https://aprendebi.wordpress.com/2017/07/31/pivot-and-unpivot-con-power-bi/
 
-### Unpivot
-https://support.microsoft.com/en-us/office/unpivot-columns-power-query-0f7bad4b-9ea1-49c1-9d95-f588221c7098
-
-### Pivot
-https://support.microsoft.com/en-us/office/pivot-columns-power-query-abc9c8da-3be9-44c4-886e-0be331ab387a
-
-## Anexar (Append) o Combinar (Merge) consultas.
+Anexar y combinar Tablas
 https://biist.pro/__trashed-2
 
-## Cardinalidad / Direccion de filtros cruzados
+Cardinalidad y Filtros cruzados
 https://www.kaitsconsulting.com/administrar-relacion-en-power-bi-desktop/
 
-## Dimensiones realizadoras de roles (Role-playing dimensions)	
-https://docs.microsoft.com/es-es/power-bi/guidance/star-schema#role-playing-dimensions
-
-## Contexto
-https://interactivechaos.com/es/manual/tutorial-de-power-bi/el-contexto
-
-## Creación de medidas de suma parcial (Additive, Semi-Additive and No-Additive Measures)
-https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/
-
+What are additive, semi-additive and non-additive measures
 https://medium.com/@gdceccarini/what-are-additive-semi-additive-and-non-additive-measures-8c2eb50759f3
 
-## DAX
+Interacion de objetos
+https://learn.microsoft.com/es-es/power-bi/create-reports/service-reports-visual-interactions?tabs=powerbi-desktop#enable-the-visual-interaction-controls
 
-### Time Intelligence 
+Tipos Visualizaciones PBI
+https://learn.microsoft.com/es-es/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a
+
+Explorar en Profundidad (Jerarquias)
+https://learn.microsoft.com/es-es/power-bi/consumer/end-user-drill
+
+Proceso de implementacion (Premium)
+https://learn.microsoft.com/es-es/power-bi/create-reports/deployment-pipelines-process
+
+Etiquetas de confidencialidad
+https://learn.microsoft.com/es-es/power-bi/enterprise/service-security-apply-data-sensitivity-labels
+
+Parametros PBI
+https://evamarcote.com/como-usar-los-parametros-en-power-bi/
+
+https://blogvisionarios.com/articulos-data/como-crear-parametros-what-if-en-power-bi/
+
+Promocion y Certificacion
+https://aglaia.es/blog/power-bi/certificar-y-promocionar-contenido/
+
+Personal Vs On-premises data gateway(standard)
+Deploy an On-premises data gateway in personal mode
+https://powerbidocs.com/2021/02/22/personal-vs-on-premises-data-gateway-standard/
+
+RLS
+https://learn.microsoft.com/es-es/power-bi/enterprise/service-admin-rls
+
+Large datasets in Power BI Premium
+https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-large-models
+
+Formato de Fechas
+https://learn.microsoft.com/en-us/dax/format-function-dax#custom-datetime-format-examples
+
+https://www.linkedin.com/posts/helenrmwall_powerbi-dax-cheatsheet-activity-6982176495393796096-PC8o/?utm_source=share&utm_medium=member_desktop
+
+DAX
+Funciones que vi en el examen
+https://interactivechaos.com/es/dax/function/calendar
+https://interactivechaos.com/es/dax/function/calendarauto
+https://interactivechaos.com/es/dax/function/date
+https://interactivechaos.com/es/dax/function/datediff
+https://interactivechaos.com/es/dax/function/eomonth
+https://interactivechaos.com/es/dax/function/today
+https://interactivechaos.com/es/dax/function/dateadd
+https://interactivechaos.com/es/dax/function/datesbetween
+https://interactivechaos.com/es/dax/function/datesytd
+https://interactivechaos.com/es/dax/function/datesmtd
+https://interactivechaos.com/es/dax/function/endofmonth
+https://interactivechaos.com/es/dax/function/lastdate
+https://interactivechaos.com/es/dax/function/parallelperiod
+https://interactivechaos.com/es/dax/function/previousday
+https://interactivechaos.com/es/dax/function/previousmonth
+https://interactivechaos.com/es/dax/function/sameperiodlastyear
+https://interactivechaos.com/es/dax/function/totalmtd
+https://interactivechaos.com/es/dax/function/totalytd
+https://interactivechaos.com/es/dax/function/all
+https://interactivechaos.com/es/dax/function/allexcept
+https://interactivechaos.com/es/dax/function/allselected
+https://interactivechaos.com/es/dax/function/calculate
+https://interactivechaos.com/es/dax/function/calculatetable
+https://interactivechaos.com/es/dax/function/crossfilter
+https://interactivechaos.com/es/dax/function/distinct-columna
+https://interactivechaos.com/es/dax/function/distinct-tabla
+https://interactivechaos.com/es/dax/function/filter
+https://interactivechaos.com/es/dax/function/filters
+https://interactivechaos.com/es/dax/function/keepfilters
+https://interactivechaos.com/es/dax/function/related
+https://interactivechaos.com/es/dax/function/relatedtable
+https://interactivechaos.com/es/dax/function/removefilters
+https://interactivechaos.com/es/dax/function/selectedvalue
+https://interactivechaos.com/es/dax/function/userelationship
+https://interactivechaos.com/es/dax/function/values
+https://interactivechaos.com/es/dax/function/username
+https://interactivechaos.com/es/dax/function/path
+https://interactivechaos.com/es/dax/function/pathitem
+https://interactivechaos.com/es/dax/function/count
+https://interactivechaos.com/es/dax/function/counta
+https://interactivechaos.com/es/dax/function/countax
+https://interactivechaos.com/es/dax/function/countblank
+https://interactivechaos.com/es/dax/function/countrows
+https://interactivechaos.com/es/dax/function/rankx
+https://interactivechaos.com/es/dax/function/sum
+https://interactivechaos.com/es/dax/function/sumx
+https://interactivechaos.com/es/dax/function/topn
+https://interactivechaos.com/es/dax/function/divide
+https://interactivechaos.com/es/dax/function/not
+
 https://interactivechaos.com/es/recursos-educativos/funciones-dax?title=&field_funcion_dax_categoria_value%5B%5D=Funciones+de+inteligencia+de+tiempo
-
-### Filtros
-https://interactivechaos.com/es/recursos-educativos/funciones-dax?title=&field_funcion_dax_categoria_value%5B%5D=Funciones+de+filtro
 
 https://cartasdax.com/categorias/
 
-## Clave subrogadas
-https://www.businessintelligence.info/serie-dwh/claves-subrogadas.html#:~:text=Una%20clave%20subrogada%20es%20un,Preferiblemente%2C%20un%20entero%20autoincremental.
+Contexto
+https://interactivechaos.com/es/manual/tutorial-de-power-bi/el-contexto
 
-## Interacción de Relaciones (Filtrar, Resaltar o Ninguno)
-https://docs.microsoft.com/es-es/power-bi/create-reports/service-reports-visual-interactions?tabs=powerbi-desktop#enable-the-visual-interaction-controls
-
-## Tipo y Uso de distintos graficos
-https://docs.microsoft.com/es-es/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a
-
-## Jerarquias
-https://docs.microsoft.com/es-es/power-bi/consumer/end-user-drill
-
-## Diferencia entre Informes y Paneles (Dashboard)
+Diferencia entre Informe/ Reporte y Dashboard
 https://powerbibogota.wordpress.com/2020/11/29/powerbi-servicio-diferencias-entre-informe-y-panel/
 
-https://sumamoos.com/blog/power-bi-paneles-e-informes/#:~:text=Un%20panel%20permite%20anclar%20p%C3%A1ginas,ofrece%20el%20uso%20de%20filtros.
+https://sumamoos.com/blog/power-bi-paneles-e-informes/#:~:text=Un%20panel%20permite%20anclar%20p%C3%A1ginas,ofrece%20el%20uso%20de%20filtros
 
-## Alertas de Datos
-https://docs.microsoft.com/es-es/power-bi/consumer/end-user-alerts
+Alertas Servicio Power BI
+https://learn.microsoft.com/es-es/power-bi/consumer/end-user-alerts
 
-## Reportes Paginados
+Informes paginados
+Se crean en Report Builder y se compilan en el Generador de Informes.	
 https://www.abd.es/2021/10/power-bi-y-los-informes-paginados/
 
-https://docs.microsoft.com/es-es/power-bi/paginated-reports/paginated-reports-download-rdl?source=recommendations
+Crear un SSRS a partir de un informe o Conjunto de datos de Power BI
+https://learn.microsoft.com/es-es/power-bi/paginated-reports/paginated-reports-download-rdl?source=recommendations
 
-https://docs.microsoft.com/es-es/power-bi/report-server/quickstart-create-paginated-report
+Crear SSRS en Report Builder
+https://learn.microsoft.com/es-es/power-bi/report-server/quickstart-create-paginated-report
 
-## Roles Area de trabajo
-[Análisis de series temporales](https://docs.microsoft.com/es-es/power-bi/collaborate-share/service-roles-new-workspaces#workspace-roles)
+Roles area de trabajo
+https://learn.microsoft.com/es-es/power-bi/collaborate-share/service-roles-new-workspaces#workspace-roles
 
-## Metricas de uso
-https://docs.microsoft.com/es-es/power-bi/collaborate-share/service-modern-usage-metrics#which-metrics-are-reported
+Split Query
+https://yodalearning.com/tutorials/learn-how-split-queries-in-power-query/#:~:text=To%20split%20the%20queries%2C%20right-click%20on%20the%20Applied,Power%20query%20will%20split%20the%20queries%20into%20two.
 
-## Canalizacion de implementacion
-https://docs.microsoft.com/es-es/power-bi/create-reports/deployment-pipelines-process
+Use AI Insights in Power BI Desktop
+https://docs.microsoft.com/en-us/power-bi/transform-model/desktop-ai-insights
 
-## Etiquetas de confidencialidad
-https://docs.microsoft.com/es-es/power-bi/enterprise/service-security-apply-data-sensitivity-labels
+Columna condicional
+https://learn.microsoft.com/es-es/power-query/add-conditional-column
+	
+Microsoft Power BI Desktop (Optimized for Power BI Report Server)
+	Buscar la diferenecia con Report Builder.
 
-## Parametros
-https://evamarcote.com/como-usar-los-parametros-en-power-bi/
+Storage Mode
+Este apartado explica un ejemplo que toman en el examen, que te dan distintas tablas (Fact y de hechos), preguntan que aplica a cada una, si Import, DirectQuery, ...
+El ejemplo esta en este link https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-storage-mode#storage-mode-usage-example
 
-## Parametro What-If
-https://blogvisionarios.com/articulos-data/como-crear-parametros-what-if-en-power-bi/
-
-## Promocion y Certificacion de Conjuntos de Datos
-https://aglaia.es/blog/power-bi/certificar-y-promocionar-contenido/
-
-## GateWay Personal Vs. OnPremise
-https://powerbidocs.com/2021/02/22/personal-vs-on-premises-data-gateway-standard/
-
-## RLS
-https://docs.microsoft.com/es-es/power-bi/enterprise/service-admin-rls
-
-# Guia Power BI
-https://interactivechaos.com/es/manual/tutorial-de-power-bi
-
-# Large datasets in Power BI Premium
-https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-large-models
-
-# Testing Power BI Premium Features With Power BI Embedded
-https://blog.crossjoin.co.uk/2018/10/14/testing-power-bi-premium-features-with-power-bi-embedded/
-
-# Format Date
-https://www.linkedin.com/posts/helenrmwall_powerbi-dax-cheatsheet-activity-6982176495393796096-PC8o?utm_source=share&utm_medium=member_desktop
+https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-storage-mode	
+	
+Group type to Bin / Group type to List
+https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-grouping-and-binning
