@@ -15,7 +15,8 @@ https://www.examtopics.com/exams/microsoft/da-100/view/
 Link: https://www.testpreptraining.com/analyzing-data-with-microsoft-power-bi-da-100-free-test
 
 # Material adicional
-Tipos Licencia PBI
+
+### Tipos Licencia PBI
 https://dataloop.dev/caracteristicas-y-tipos-de-licenciamiento-de-power-bi/
 
 ### Perfil de los datos
@@ -75,8 +76,8 @@ https://blogvisionarios.com/articulos-data/como-crear-parametros-what-if-en-powe
 https://aglaia.es/blog/power-bi/certificar-y-promocionar-contenido/
 
 ### Personal Vs On-premises data gateway(standard)
-Deploy an On-premises data gateway in personal mode
 https://powerbidocs.com/2021/02/22/personal-vs-on-premises-data-gateway-standard/
+Deploy an On-premises data gateway in personal mode
 
 ### RLS
 https://learn.microsoft.com/es-es/power-bi/enterprise/service-admin-rls
@@ -90,7 +91,6 @@ https://learn.microsoft.com/en-us/dax/format-function-dax#custom-datetime-format
 https://www.linkedin.com/posts/helenrmwall_powerbi-dax-cheatsheet-activity-6982176495393796096-PC8o/?utm_source=share&utm_medium=member_desktop
 
 ### DAX
-Funciones que vi en el examen
 https://interactivechaos.com/es/dax/function/calendar
 https://interactivechaos.com/es/dax/function/calendarauto
 https://interactivechaos.com/es/dax/function/date
@@ -157,8 +157,8 @@ https://sumamoos.com/blog/power-bi-paneles-e-informes/#:~:text=Un%20panel%20perm
 https://learn.microsoft.com/es-es/power-bi/consumer/end-user-alerts
 
 ### Informes paginados
-Se crean en Report Builder y se compilan en el Generador de Informes.	
 https://www.abd.es/2021/10/power-bi-y-los-informes-paginados/
+Se crean en Report Builder y se compilan en el Generador de Informes.
 
 ### Crear un SSRS a partir de un informe o Conjunto de datos de Power BI
 https://learn.microsoft.com/es-es/power-bi/paginated-reports/paginated-reports-download-rdl?source=recommendations
