@@ -1,6 +1,21 @@
 # Intro PL - 300
 https://docs.microsoft.com/es-es/shows/exam-readiness-zone/preparing-for-pl-300-prepare-the-data-1-of-4
 
+# Quiz
+Preguntas separadas por temas.
+
+![image](https://user-images.githubusercontent.com/11634026/185791528-d8133f94-2fff-434f-8ef8-6448d6a7e504.png)
+
+Link: https://learndatainsights.com/data-analyst/analysing-data-with-microsoft-power-bi-da-100%e2%80%8b/
+
+# Examtopics
+https://www.examtopics.com/exams/microsoft/da-100/view/
+
+# Testpreptraining
+Link: https://www.testpreptraining.com/analyzing-data-with-microsoft-power-bi-da-100-free-test
+
+# Material adicional
+
 # Tipos de Licencia PBI
 https://dataloop.dev/caracteristicas-y-tipos-de-licenciamiento-de-power-bi/
 
@@ -20,21 +35,6 @@ https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-grouping-and-bi
 
 # Deploying a personal data gateway
 https://docs.microsoft.com/en-us/power-bi/connect-data/refresh-data
-
-# Quiz
-Preguntas separadas por temas.
-
-![image](https://user-images.githubusercontent.com/11634026/185791528-d8133f94-2fff-434f-8ef8-6448d6a7e504.png)
-
-Link: https://learndatainsights.com/data-analyst/analysing-data-with-microsoft-power-bi-da-100%e2%80%8b/
-
-# Examtopics
-https://www.examtopics.com/exams/microsoft/da-100/view/
-
-# Testpreptraining
-Link: https://www.testpreptraining.com/analyzing-data-with-microsoft-power-bi-da-100-free-test
-
-# Material adicional
 
 ## Import Vs. DirectQuery Vs. Dual Vs. Live
 https://vandalytic.com/tutorial-power-bi-importar-vs-direct-query-live/
