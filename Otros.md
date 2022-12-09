@@ -15,8 +15,6 @@ https://www.examtopics.com/exams/microsoft/da-100/view/
 Link: https://www.testpreptraining.com/analyzing-data-with-microsoft-power-bi-da-100-free-test
 
 # Material adicional
-
-
 Tipos Licencia PBI
 https://dataloop.dev/caracteristicas-y-tipos-de-licenciamiento-de-power-bi/
 
@@ -181,7 +179,7 @@ Columna condicional
 https://learn.microsoft.com/es-es/power-query/add-conditional-column
 	
 Microsoft Power BI Desktop (Optimized for Power BI Report Server)
-	Buscar la diferenecia con Report Builder.
+Buscar la diferenecia con Report Builder.
 
 Storage Mode
 Este apartado explica un ejemplo que toman en el examen, que te dan distintas tablas (Fact y de hechos), preguntan que aplica a cada una, si Import, DirectQuery, ...
