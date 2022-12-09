@@ -7,6 +7,8 @@ https://dataloop.dev/caracteristicas-y-tipos-de-licenciamiento-de-power-bi/
 # Perfiles de datos
 https://powerbidocs.com/2021/03/02/column-quality-column-distribution-column-profile/
 
+https://www.thepoweruser.com/es/2019/08/13/perfil-calidad-y-distribucion-de-datos-en-power-bi-power-query/
+
 # Función percentil (DAX)
 https://dash-intel.com/powerbi/statistical_functions_percentile.php
 
@@ -18,65 +20,6 @@ https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-grouping-and-bi
 
 # Deploying a personal data gateway
 https://docs.microsoft.com/en-us/power-bi/connect-data/refresh-data
-
-# Funciones DAX
-## RELATED 
-https://interactivechaos.com/es/dax/function/related
-
-## RELATEDTABLE
-https://interactivechaos.com/es/dax/function/relatedtable
-
-## CALCULATE
-https://interactivechaos.com/es/dax/function/calculate
-
-## TREATAS
-https://interactivechaos.com/es/dax/function/treatas
-
-## SUMX
-https://interactivechaos.com/es/dax/function/sumx
-
-## TOPN
-https://interactivechaos.com/es/dax/function/topn
-
-## DIVIDE
-https://interactivechaos.com/es/dax/function/divide
-
-## DATESQTD
-https://interactivechaos.com/es/dax/function/datesqtd
-
-## IF
-https://interactivechaos.com/es/dax/function/if
-
-## ISFILTERED
-https://interactivechaos.com/es/dax/function/isfiltered
-
-## KEEPFILTERS
-https://interactivechaos.com/es/dax/function/keepfilters
-
-> KEEPFILTERS, por su parte, añade el filtro indicado sin modificar el contexto de filtro existente. Esto significa que si en el contexto actual, por ejemplo, se está imponiendo la condición Country="Spain" y se añade mediante la función KEEPFILTERS la condición Country="France", ambas condiciones se considerarán en el contexto de filtro (es decir, solo los registros que satisfagan ambas condiciones serán incluidos en el cálculo).
-
-## ALL
-https://interactivechaos.com/es/dax/function/all
-
-> La función ALL es útil para realizar un cálculo que afecte a todas las filas de una tabla con independencia del contexto del cálculo. Suele utilizarse como función intermedia en un cálculo (normalmente como argumento en una función [CALCULATE](https://interactivechaos.com/es/dax/function/calculate)) para modificar el conjunto de filas sobre el que se quiere realizar. En la práctica -usada como argumento en una función CALCULATE- elimina el filtro del contexto.
-> Tanto tabla como los argumentos column deben ser referencias a una tabla o a columnas. No es posible utilizar expresiones que devuelvan una tabla o una columna.
-> El funcionamiento de esta función depende de la sintaxis que se esté usando:
-> * Si se está incluyendo como argumento una tabla, la función ALL devuelve la tabla completa, con independencia de los filtros que se estuviesen aplicando.
-> * Si se está incluyendo como argumento una o varias columnas, la función ALL devuelve los valores únicos de la columna o columnas en cuestión, ignorando los filtros que se estuviesen aplicando, con formato de tabla. Todas las columnas incluidas como argumentos deberán provenir de la misma tabla.
-
-## ALLSELECTED
-https://interactivechaos.com/es/dax/function/allselected
-
-## ALLEXCEPT
-https://interactivechaos.com/es/dax/function/allexcept
-
-## CROSSFILTER
-https://interactivechaos.com/es/dax/function/crossfilter
-
-## REMOVEFILTERS
-https://interactivechaos.com/es/dax/function/removefilters
-
-> REMOVEFILTERS es un alias de la función [ALL](https://interactivechaos.com/es/dax/function/all). Sin embargo, al contrario que ésta, REMOVEFILTERS solo puede ser usada como argumento de [CALCULATE](https://interactivechaos.com/es/dax/function/calculate).
 
 # Quiz
 Preguntas separadas por temas.
@@ -91,28 +34,12 @@ https://www.examtopics.com/exams/microsoft/da-100/view/
 # Testpreptraining
 Link: https://www.testpreptraining.com/analyzing-data-with-microsoft-power-bi-da-100-free-test
 
-# Microsoft PL-300 Exam Topics
-
-![image](https://user-images.githubusercontent.com/11634026/187781239-c46cd5c2-a282-4b4e-8d61-30f682f783be.png)
-
-![image](https://user-images.githubusercontent.com/11634026/187781276-2b117883-9d93-4152-b0e1-0458f141a64f.png)
-
-![image](https://user-images.githubusercontent.com/11634026/187781305-50817093-51b0-4708-a6da-a393f10f4ba4.png)
-
-![image](https://user-images.githubusercontent.com/11634026/187781338-f493a70e-6dc3-4ad1-976d-0feb6c2d8ec1.png)
-
-![image](https://user-images.githubusercontent.com/11634026/187781374-c00d82ba-ffe9-45f7-950e-3f0cf00db1ba.png)
-
-![image](https://user-images.githubusercontent.com/11634026/187781400-900da68f-d6f0-4b32-83a2-0e67da5ef347.png)
-
-Link: https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RWREll
-
 # Material adicional
 
 ## Import Vs. DirectQuery Vs. Dual Vs. Live
 https://vandalytic.com/tutorial-power-bi-importar-vs-direct-query-live/
 
-## Plegado de COnsultas (Query Folding)
+## Plegado de Consultas (Query Folding)
 https://www.thepoweruser.com/es/2019/03/19/lazy-evaluation-query-folding-in-power-bi-power-query/
 
 ## Pivot y Unpivot
@@ -126,9 +53,6 @@ https://support.microsoft.com/en-us/office/pivot-columns-power-query-abc9c8da-3b
 
 ## Anexar (Append) o Combinar (Merge) consultas.
 https://biist.pro/__trashed-2
-
-## Perfil, Calidad y Distribucion de los datos
-https://www.thepoweruser.com/es/2019/08/13/perfil-calidad-y-distribucion-de-datos-en-power-bi-power-query/
 
 ## Cardinalidad / Direccion de filtros cruzados
 https://www.kaitsconsulting.com/administrar-relacion-en-power-bi-desktop/
