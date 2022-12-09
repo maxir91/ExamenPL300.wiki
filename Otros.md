@@ -77,6 +77,7 @@ https://aglaia.es/blog/power-bi/certificar-y-promocionar-contenido/
 
 ### Personal Vs On-premises data gateway(standard)
 https://powerbidocs.com/2021/02/22/personal-vs-on-premises-data-gateway-standard/
+
 Deploy an On-premises data gateway in personal mode
 
 ### RLS
@@ -158,6 +159,7 @@ https://learn.microsoft.com/es-es/power-bi/consumer/end-user-alerts
 
 ### Informes paginados
 https://www.abd.es/2021/10/power-bi-y-los-informes-paginados/
+
 Se crean en Report Builder y se compilan en el Generador de Informes.
 
 ### Crear un SSRS a partir de un informe o Conjunto de datos de Power BI
@@ -183,6 +185,7 @@ Buscar la diferenecia con Report Builder.
 
 ### Storage Mode
 Este apartado explica un ejemplo que toman en el examen, que te dan distintas tablas (Fact y de hechos), preguntan que aplica a cada una, si Import, DirectQuery, ...
+
 El ejemplo esta en este link https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-storage-mode#storage-mode-usage-example
 
 https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-storage-mode	
