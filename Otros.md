@@ -31,9 +31,10 @@ https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/powerapps-custom-
 ### Modo de conexion (Import, DirectQuery, Live y Dual)
 https://powerbibogota.wordpress.com/2021/02/05/powerbi-direct-query-import-query-live-conecction-compuesto-cual-metodo-de-conexion-de-datos-utilizar/
 
-https://www.kaitsconsulting.com/conexion-power/
-
 https://vandalytic.com/tutorial-power-bi-importar-vs-direct-query-live/
+
+### Compresion Vertipaq
+https://powerbibogota.wordpress.com/2020/09/07/powerbi-manejo-de-memoria-compresion-y-limitacion/
 
 ### Plega de consultas (Query Folding)
 https://www.thepoweruser.com/es/2019/03/19/lazy-evaluation-query-folding-in-power-bi-power-query/
