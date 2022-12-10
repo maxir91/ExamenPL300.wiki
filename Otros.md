@@ -42,6 +42,9 @@ https://www.thepoweruser.com/es/2019/03/19/lazy-evaluation-query-folding-in-powe
 https://powerbi.microsoft.com/en-us/blog/incremental-refresh-query-folding/ 
 
 ### Pivot y Unpivot Columns
+
+Es el mismo ejemplo que las preguntas del examen
+
 https://aprendebi.wordpress.com/2017/07/31/pivot-and-unpivot-con-power-bi/
 
 ### Anexar y combinar Tablas
