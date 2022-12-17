@@ -199,3 +199,6 @@ https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-grouping-and-bi
 
 ### Smart Narrative
 https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-smart-narrative
+
+### Anomaly Detection
+https://docs.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-anomaly-detection
