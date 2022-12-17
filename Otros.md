@@ -196,3 +196,6 @@ https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-storage-mode
 	
 ### Group type to Bin / Group type to List
 https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-grouping-and-binning
+
+### Smart Narrative
+https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-smart-narrative
