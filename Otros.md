@@ -202,3 +202,6 @@ https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-smart-
 
 ### Anomaly Detection
 https://docs.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-anomaly-detection
+
+### Forecast in chart
+https://spreadsheeto.com/power-bi-forecasting/#intro
