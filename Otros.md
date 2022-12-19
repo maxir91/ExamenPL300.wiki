@@ -205,3 +205,6 @@ https://docs.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-anomaly
 
 ### Forecast in chart
 https://spreadsheeto.com/power-bi-forecasting/#intro
+
+### Permisos Data SET
+https://learn.microsoft.com/es-es/power-bi/connect-data/service-datasets-permissions
